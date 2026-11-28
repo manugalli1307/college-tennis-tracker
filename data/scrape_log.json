@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:07:46+00:00",
+ "updated": "2026-11-28T22:01:27+00:00",
  "atp": [
   {
    "step": "event",
@@ -229,7 +229,7 @@
    "name": "Monastir 2 Challenger",
    "status": "current",
    "entries": 16,
-   "matches": 23,
+   "matches": 24,
    "data": true
   },
   {
@@ -282,27 +282,27 @@
    "id": "te-chisinau-2-challenger-2026",
    "name": "Chisinau 2 Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 15,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
    "id": "te-hersonissos-7-challenger-2026",
    "name": "Hersonissos 7 Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 10,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
    "id": "te-soma-bay-2-challenger-2026",
    "name": "Soma Bay 2 Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 9,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
@@ -318,9 +318,9 @@
    "id": "te-trnava-challenger-2026",
    "name": "Trnava Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 9,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
@@ -333,7 +333,7 @@
   },
   {
    "step": "profiles opened",
-   "count": 56
+   "count": 20
   }
  ],
  "ranks": [

@@ -49842,6 +49842,39 @@
    "name": "Carles Hernandez",
    "country": "ESP",
    "seed": "6",
+   "winner": true,
+   "roster": [
+    "alumni-mississippi-state-carles-hernandez"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "6(6)",
+    "7"
+   ],
+   [
+    "1",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-esp-2026-046",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Sergi Perez Contri",
+   "country": "ESP",
+   "seed": "3",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Carles Hernandez",
+   "country": "ESP",
+   "seed": "6",
    "winner": false,
    "roster": [
     "alumni-mississippi-state-carles-hernandez"
@@ -50256,22 +50289,22 @@
    "name": "Sebastiano Cocola",
    "country": "ITA",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "6(7)",
+    "7"
    ],
    [
-    "",
-    ""
+    "6",
+    "4"
    ],
    [
-    "",
-    ""
+    "2",
+    "6"
    ]
   ],
   "live": false
@@ -51378,7 +51411,7 @@
    "name": "Daniel Siniakov",
    "country": "CZE",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -51390,19 +51423,19 @@
     "alumni-tennessee-filip-pieczonka"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "3",
+    "6"
    ],
    [
-    "",
-    ""
+    "6",
+    "4"
    ],
    [
-    "",
-    ""
+    "6",
+    "1"
    ]
   ],
   "live": true
@@ -65876,6 +65909,34 @@
    ]
   ],
   "live": false
+ },
+ {
+  "tournament": "te-monastir-2-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Gabriel Debru",
+   "country": "France",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "university-of-texas-at-austin-gabriel-debru"
+   ],
+   "rank": 554,
+   "slot": 14
+  },
+  "p2": {
+   "name": "Kimmer Coppejans",
+   "country": "Belgium",
+   "seed": "1",
+   "winner": false,
+   "roster": [],
+   "rank": 216,
+   "slot": 0
+  },
+  "winner": 0,
+  "sets": [],
+  "live": true
  },
  {
   "tournament": "te-monastir-2-challenger-2026",
