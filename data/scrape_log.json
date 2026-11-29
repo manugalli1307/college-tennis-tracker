@@ -1,15 +1,6 @@
 {
- "updated": "2026-11-28T22:01:27+00:00",
+ "updated": "2026-11-29T12:07:55+00:00",
  "atp": [
-  {
-   "step": "event",
-   "id": "te-stockholm-2026",
-   "name": "Stockholm ATP",
-   "status": "past",
-   "entries": 0,
-   "matches": 18,
-   "data": true
-  },
   {
    "step": "event",
    "id": "te-brisbane-4-challenger-2026",
@@ -220,7 +211,7 @@
    "name": "Hersonissos 6 Challenger",
    "status": "current",
    "entries": 13,
-   "matches": 21,
+   "matches": 22,
    "data": true
   },
   {
@@ -247,7 +238,7 @@
    "name": "San Salvador Challenger",
    "status": "current",
    "entries": 26,
-   "matches": 32,
+   "matches": 34,
    "data": true
   },
   {
@@ -273,9 +264,9 @@
    "id": "te-bogota-challenger-2026",
    "name": "Bogotá Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 11,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
@@ -309,9 +300,9 @@
    "id": "te-temuco-challenger-2026",
    "name": "Temuco Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 11,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
@@ -333,7 +324,7 @@
   },
   {
    "step": "profiles opened",
-   "count": 20
+   "count": 93
   }
  ],
  "ranks": [
