@@ -119844,24 +119844,20 @@
     "name": "Carles Hernandez",
     "country": "ESP",
     "seed": "6",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-mississippi-state-carles-hernandez"
     ]
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "4",
+     "6"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6(5)",
+     "7"
     ]
    ],
    "live": false
@@ -120873,22 +120869,22 @@
     "name": "Sebastiano Cocola",
     "country": "ITA",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "2"
     ],
     [
-     "",
-     ""
+     "6(6)",
+     "7"
     ],
     [
-     "",
-     ""
+     "1",
+     "6"
     ]
    ],
    "live": false
@@ -124924,7 +124920,7 @@
     "name": "Tadeas Paroulek",
     "country": "CZE",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -124934,19 +124930,19 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "7",
+     "6(2)"
     ],
     [
-     "",
-     ""
+     "5",
+     "7"
     ],
     [
-     "",
-     ""
+     "6",
+     "4"
     ]
    ],
    "live": true
@@ -154102,6 +154098,44 @@
   {
    "tournament": "te-monastir-2-challenger-2026",
    "draw": "Main Draw",
+   "round": "Final",
+   "p1": {
+    "name": "Giorgio Tabacco",
+    "country": "Italy",
+    "seed": "",
+    "winner": true,
+    "roster": [],
+    "rank": 612,
+    "key": "Q",
+    "slot": 27
+   },
+   "p2": {
+    "name": "Gabriel Debru",
+    "country": "France",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "university-of-texas-at-austin-gabriel-debru"
+    ],
+    "rank": 554,
+    "slot": 14
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "7",
+     "5"
+    ],
+    [
+     "6",
+     "3"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-monastir-2-challenger-2026",
+   "draw": "Main Draw",
    "round": "Semifinals",
    "p1": {
     "name": "Giorgio Tabacco",
@@ -157591,6 +157625,49 @@
   {
    "tournament": "te-san-salvador-challenger-2026",
    "draw": "Main Draw",
+   "round": "Final",
+   "p1": {
+    "name": "Luis Carlos Alvarez Valdes",
+    "country": "Mexico",
+    "seed": "",
+    "winner": true,
+    "roster": [
+     "alumni-university-of-oklahoma-luis-carlos-alvarez"
+    ],
+    "rank": 562,
+    "slot": 19
+   },
+   "p2": {
+    "name": "Timo Legout",
+    "country": "France",
+    "seed": "1",
+    "winner": false,
+    "roster": [
+     "alumni-university-of-texas-at-austin-timo-legout"
+    ],
+    "rank": 330,
+    "slot": 0
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "7",
+     "6(5)"
+    ],
+    [
+     "5",
+     "7"
+    ],
+    [
+     "6",
+     "3"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-san-salvador-challenger-2026",
+   "draw": "Main Draw",
    "round": "Semifinals",
    "p1": {
     "name": "Timo Legout",
@@ -161043,6 +161120,41 @@
   }
  ],
  "te-florianopolis-challenger-2026": [
+  {
+   "tournament": "te-florianopolis-challenger-2026",
+   "draw": "Main Draw",
+   "round": "Final",
+   "p1": {
+    "name": "Felipe Meligeni Rodrigues Alves",
+    "country": "Brazil",
+    "seed": "",
+    "winner": true,
+    "roster": [],
+    "rank": 322,
+    "slot": 27
+   },
+   "p2": {
+    "name": "La Serna",
+    "country": "",
+    "seed": "4",
+    "winner": false,
+    "roster": [],
+    "rank": null,
+    "slot": 8
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "0"
+    ],
+    [
+     "6",
+     "2"
+    ]
+   ],
+   "live": false
+  },
   {
    "tournament": "te-florianopolis-challenger-2026",
    "draw": "Main Draw",
@@ -164534,8 +164646,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "Queiroz Miguel",
-    "country": "Brazil",
+    "name": "Barranco Cosano",
+    "country": "",
     "seed": "",
     "winner": false,
     "roster": [],
