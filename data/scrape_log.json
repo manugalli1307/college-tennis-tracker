@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:40:06+00:00",
+ "updated": "2026-11-30T22:23:03+00:00",
  "atp": [
   {
    "step": "event",
@@ -201,8 +201,8 @@
    "id": "te-bogota-challenger-2026",
    "name": "Bogotá Challenger",
    "status": "current",
-   "entries": 11,
-   "matches": 3,
+   "entries": 13,
+   "matches": 8,
    "data": true
   },
   {
@@ -237,8 +237,8 @@
    "id": "te-temuco-challenger-2026",
    "name": "Temuco Challenger",
    "status": "current",
-   "entries": 11,
-   "matches": 8,
+   "entries": 15,
+   "matches": 11,
    "data": true
   },
   {
@@ -247,7 +247,7 @@
    "name": "Trnava Challenger",
    "status": "current",
    "entries": 10,
-   "matches": 4,
+   "matches": 6,
    "data": true
   },
   {
@@ -261,14 +261,14 @@
   },
   {
    "step": "profiles opened",
-   "count": 98
+   "count": 3
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
    "searched": 400,
-   "matched": 356
+   "matched": 388
   }
  ]
 }
