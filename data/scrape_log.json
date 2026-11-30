@@ -1,69 +1,6 @@
 {
- "updated": "2026-11-29T22:06:42+00:00",
+ "updated": "2026-11-30T16:40:06+00:00",
  "atp": [
-  {
-   "step": "event",
-   "id": "te-brisbane-4-challenger-2026",
-   "name": "Brisbane 4 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 32,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-hersonissos-5-challenger-2026",
-   "name": "Hersonissos 5 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 18,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-knoxville-challenger-2026",
-   "name": "Knoxville Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 46,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-lima-3-challenger-2026",
-   "name": "Lima 3 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 9,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-matsuyama-challenger-2026",
-   "name": "Matsuyama Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 6,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-monastir-challenger-2026",
-   "name": "Monastir Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 18,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-orleans-challenger-2026",
-   "name": "Orleans Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 13,
-   "data": true
-  },
   {
    "step": "event",
    "id": "te-masters-cup-atp-2026",
@@ -200,8 +137,8 @@
    "step": "event",
    "id": "te-ankara-challenger-2026",
    "name": "Ankara Challenger",
-   "status": "current",
-   "entries": 9,
+   "status": "past",
+   "entries": 0,
    "matches": 14,
    "data": true
   },
@@ -209,8 +146,8 @@
    "step": "event",
    "id": "te-hersonissos-6-challenger-2026",
    "name": "Hersonissos 6 Challenger",
-   "status": "current",
-   "entries": 13,
+   "status": "past",
+   "entries": 0,
    "matches": 22,
    "data": true
   },
@@ -218,8 +155,8 @@
    "step": "event",
    "id": "te-monastir-2-challenger-2026",
    "name": "Monastir 2 Challenger",
-   "status": "current",
-   "entries": 16,
+   "status": "past",
+   "entries": 0,
    "matches": 25,
    "data": true
   },
@@ -227,8 +164,8 @@
    "step": "event",
    "id": "te-playford-2-challenger-2026",
    "name": "Playford 2 Challenger",
-   "status": "current",
-   "entries": 22,
+   "status": "past",
+   "entries": 0,
    "matches": 29,
    "data": true
   },
@@ -236,8 +173,8 @@
    "step": "event",
    "id": "te-san-salvador-challenger-2026",
    "name": "San Salvador Challenger",
-   "status": "current",
-   "entries": 26,
+   "status": "past",
+   "entries": 0,
    "matches": 35,
    "data": true
   },
@@ -245,8 +182,8 @@
    "step": "event",
    "id": "te-yokohama-challenger-2026",
    "name": "Yokohama Challenger",
-   "status": "current",
-   "entries": 5,
+   "status": "past",
+   "entries": 0,
    "matches": 7,
    "data": true
   },
@@ -263,54 +200,54 @@
    "step": "event",
    "id": "te-bogota-challenger-2026",
    "name": "Bogotá Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 11,
-   "matches": 0,
+   "matches": 3,
    "data": true
   },
   {
    "step": "event",
    "id": "te-chisinau-2-challenger-2026",
    "name": "Chisinau 2 Challenger",
-   "status": "upcoming",
-   "entries": 15,
-   "matches": 0,
+   "status": "current",
+   "entries": 17,
+   "matches": 12,
    "data": true
   },
   {
    "step": "event",
    "id": "te-hersonissos-7-challenger-2026",
    "name": "Hersonissos 7 Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 10,
-   "matches": 0,
+   "matches": 4,
    "data": true
   },
   {
    "step": "event",
    "id": "te-soma-bay-2-challenger-2026",
    "name": "Soma Bay 2 Challenger",
-   "status": "upcoming",
-   "entries": 9,
-   "matches": 0,
+   "status": "current",
+   "entries": 11,
+   "matches": 6,
    "data": true
   },
   {
    "step": "event",
    "id": "te-temuco-challenger-2026",
    "name": "Temuco Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 11,
-   "matches": 0,
+   "matches": 8,
    "data": true
   },
   {
    "step": "event",
    "id": "te-trnava-challenger-2026",
    "name": "Trnava Challenger",
-   "status": "upcoming",
-   "entries": 9,
-   "matches": 0,
+   "status": "current",
+   "entries": 10,
+   "matches": 4,
    "data": true
   },
   {
@@ -324,14 +261,14 @@
   },
   {
    "step": "profiles opened",
-   "count": 0
+   "count": 98
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
-   "searched": 0,
-   "matched": 0
+   "searched": 400,
+   "matched": 356
   }
  ]
 }
