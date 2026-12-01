@@ -74,6 +74,8 @@ def read_calendar(page, today, back_days, ahead_days, classify):
             main = tr.get("data-type") == "main"
             if not main and "chall" not in name.lower():
                 continue  # ITF / UTR events come from the ITF site
+            pm = re.search(r"Prize money\s*([\d][\d,.\s]*)", str(tr))
+            prize = int(re.sub(r"\D", "", pm.group(1))) if pm and re.sub(r"\D", "", pm.group(1)) else None
             end = start + timedelta(days=6)
             status = classify(start, end, today, ahead_days, back_days)
             if status is None:
@@ -86,10 +88,46 @@ def read_calendar(page, today, back_days, ahead_days, classify):
                 "category": "ATP Tour" if main else "ATP Challenger",
                 "tour": "ATP Tour" if main else "ATP Challenger",
                 "country": "", "start": start, "end": end, "status": status,
-                "path": href,
+                "path": href, "prize": prize,
             }
     print(f"  {len(events)} Challenger/ATP event(s) in the window")
+    got = [e for e in events.values() if e.get("prize") and e["category"] == "ATP Challenger"]
+    print(f"  prize money found for {len(got)} of {sum(1 for e in events.values() if e['category'] == 'ATP Challenger')} Challengers: "
+          + ", ".join(f"{e['name']} {e['prize']}" for e in got[:40]))
+    LOG.append({"step": "challenger levels", "found": len(got)})
     return sorted(events.values(), key=lambda e: (e["start"], e["name"]))
+
+
+def challenger_level(prize):
+    """ATP Challenger level (50 / 75 / 100 / 125 / 175) from the prize money Tennis Explorer lists (dollars).
+    The cut-offs sit halfway between the usual amounts; check the printed list after a run."""
+    for top, lvl in ((67000, 50), (94000, 75), (128000, 100), (175000, 125)):
+        if prize < top:
+            return lvl
+    return 175
+
+_RND = {"1st Round": 1, "2nd Round": 2, "3rd Round": 3, "Round of 128": 1, "Round of 64": 2, "Round of 32": 3,
+        "Round of 16": 4, "Quarterfinals": 5, "Semifinals": 6, "Final": 7}
+
+
+def settle_live(matches, status):
+    """A match only stays 'live' while the event is running and neither player has played a later round.
+    Otherwise it ended early (retirement / walkover that the page does not label): use the score as shown."""
+    for m in matches:
+        if not m.get("live"):
+            continue
+        later = False
+        for o in matches:
+            if o is m or _RND.get(o["round"], 0) <= _RND.get(m["round"], 0):
+                continue
+            if {m["p1"]["slug"], m["p2"]["slug"]} & {o["p1"]["slug"], o["p2"]["slug"]}:
+                later = True
+        if status == "past" or later:
+            m["winner"], m["sets"] = m["_kept"]
+            m["live"] = False
+    for m in matches:
+        m.pop("_kept", None)
+    return matches
 
 
 # ---------------------------------------------------------------- event pages
@@ -193,10 +231,11 @@ def parse_event(soup):
         row_txt = (tr.get_text(" ", strip=True) + " " + tr2.get_text(" ", strip=True)).lower()
         ended_early = bool(re.search(r"\bret\b|\bret\.|w\.?o\.?|walkover|retired|disq|abandon", row_txt))
         live = bool(winner) and max(s1, s2) < 2 and not ended_early
+        kept = (winner, sets)
         if live or "live" in " ".join(tr.get("class", [])).lower():
             winner, live, sets = 0, True, []  # score so far is left blank until the match ends
         matches.append({"round": ROUNDS.get(rcode, rcode or "Round"), "p1": p1, "p2": p2,
-                        "winner": winner, "sets": sets, "live": live})
+                        "winner": winner, "sets": sets, "live": live, "_kept": kept})
     draw_blanks[id(draw)] = blanks
     return draw, matches
 
@@ -277,6 +316,7 @@ def collect(page, today, back_days, ahead_days, classify, roster_ids_for, prepar
                         LOG.append({"step": "event", "id": tid, "error": str(e)[:100], "page": _note(page)})
                     continue
                 draw, finished = parse_event(soup)
+                finished = settle_live(finished, ev["status"])
                 if not draw and not finished:
                     continue
                 any_data = True
@@ -336,6 +376,10 @@ def collect(page, today, back_days, ahead_days, classify, roster_ids_for, prepar
                     "country": ev["country"], "start": ev["start"].isoformat(), "end": ev["end"].isoformat(),
                     "status": ev["status"], "url": BASE + ev["path"],
                 }
+                if ev.get("prize"):
+                    records[tid]["prize"] = ev["prize"]
+                    if ev["category"] == "ATP Challenger":
+                        records[tid]["level"] = challenger_level(ev["prize"])
                 read_ok[tid] = True
                 if ents:
                     entries_by_t[tid] = ents

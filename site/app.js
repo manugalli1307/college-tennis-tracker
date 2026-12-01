@@ -275,7 +275,7 @@
     var rows = cur.map(rowFor).join("") + (alu.length ? (cur.length ? '<li class="row row--label">Former college tennis players</li>' : "") + alu.map(rowFor).join("") : "");
     if (noHead) return '<section class="event"><ul class="rows">' + rows + "</ul></section>";
     return '<details class="event"' + (t.status === "current" ? " open" : "") + '><summary class="event__head"><h3>' + tournamentLink(t) + "</h3>" + statusTag(t) +
-      '<div class="event__meta"><span>' + esc(fmtRange(t.start, t.end)) + "</span><span>" + esc(t.category) + "</span>" +
+      '<div class="event__meta"><span>' + esc(fmtRange(t.start, t.end)) + "</span><span>" + esc(catLabel(t)) + "</span>" +
       (t.country ? "<span>" + esc(t.country) + "</span>" : "") + "<span>" + (cur.length ? plural(cur.length, "current player") : "") + (cur.length && alu.length ? " · " : "") + (alu.length ? plural(alu.length, "former player") : "") + "</span></div></summary>" +
       '<ul class="rows">' + rows + "</ul></details>";
   }
@@ -292,7 +292,8 @@
     return { start: iso(start), end: iso(end) };
   }
   var LEVEL = { "ATP Tour": 0, "ATP Challenger": 1, "M25": 2, "M15": 3 };
-  function levelName(t) { return t.category === "ATP Tour" ? "ATP Tour" : t.category === "ATP Challenger" ? "Challenger" : (t.category || "ITF"); }
+  function catLabel(t) { return t.category === "ATP Challenger" && t.level ? "ATP Challenger " + t.level : t.category; }
+  function levelName(t) { return t.category === "ATP Tour" ? "ATP Tour" : t.category === "ATP Challenger" ? "Challenger" + (t.level ? " " + t.level : "") : (t.category || "ITF"); }
   function recapItems(win) {
     var out = { champ: [], final: [], semi: [] };
     DATA.tournaments.filter(function (t) { return t.end >= win.start && t.end <= win.end; }).forEach(function (t) {
@@ -619,7 +620,7 @@
     return '<ul class="grid">' + list.map(function (t) {
       var n = new Set((DATA.entriesByT[t.id] || []).map(function (e) { return e.player; })).size;
       return '<li><a href="#/tournament/' + esc(t.id) + '"><span><strong>' + esc(t.name) + '</strong><br><span class="muted">' +
-        esc(fmtRange(t.start, t.end)) + " · " + esc(t.category) + "</span></span><span class=\"muted\">" + (n ? plural(n, "player") : "") + "</span></a></li>";
+        esc(fmtRange(t.start, t.end)) + " · " + esc(catLabel(t)) + "</span></span><span class=\"muted\">" + (n ? plural(n, "player") : "") + "</span></a></li>";
     }).join("") + "</ul>";
   }
   function pageTournaments() {
@@ -836,7 +837,7 @@
     var block = roundList(t);
     var still = t.status === "past" ? "" : stillIn(t);
     var html = '<p class="crumbs"><a href="#/tournaments">Tournaments</a></p><h1>' + esc(t.name) + "</h1>" +
-      '<div class="facts"><span><b>' + esc(fmtRange(t.start, t.end)) + "</b></span><span>" + esc(t.category) + "</span>" +
+      '<div class="facts"><span><b>' + esc(fmtRange(t.start, t.end)) + "</b></span><span>" + esc(catLabel(t)) + "</span>" +
       (t.country ? "<span>" + esc(t.country) + "</span>" : "") + "<span>" + statusTag(t) + "</span>" +
       '<span><a href="' + esc(t.url) + '" rel="noopener" target="_blank">' + (/^ATP/.test(t.tour || "") ? "Draws on tennisexplorer.com" : "Draws on itftennis.com") + "</a></span></div>";
     html += still;
