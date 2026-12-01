@@ -298,7 +298,7 @@
   // Challenger level from the prize money (dollars); the cut-offs are easy to adjust here without a new data run
   function chLevel(t) {
     var z = t.prize; if (t.category !== "ATP Challenger" || !z) return 0;
-    return z < 67000 ? 50 : z < 94000 ? 75 : z < 128000 ? 100 : z < 175000 ? 125 : 175;
+    return z < 85000 ? 50 : z < 120000 ? 75 : z < 160000 ? 100 : z < 205000 ? 125 : 175;
   }
   function catLabel(t) { var l = chLevel(t); return l ? "ATP Challenger " + l : t.category; }
   function levelName(t) { return t.category === "ATP Tour" ? "ATP Tour" : t.category === "ATP Challenger" ? "Challenger" + (chLevel(t) ? " " + chLevel(t) : "") : (t.category || "ITF"); }
