@@ -6,6 +6,10 @@ on:
     - cron: "7 21 * * *"    # about 4 PM Eastern in winter (5 PM in summer): today's results
     - cron: "7 15 * * 1"      # Monday about 10 AM Eastern instead of the 6 AM one: waits for the new ATP rankings, then the Headlines use them (first one Nov 16)
   workflow_dispatch:         # lets you run it by hand from the Actions tab
+    inputs:
+      back_days:
+        description: "How many days back to re-read (default 14; use 38 to re-read the whole season so far)"
+        default: "14"
   push:
     branches: [main]
     paths: ["site/**", "scraper/**", ".github/workflows/update.yml"]
@@ -61,7 +65,7 @@ jobs:
         if: steps.need.outputs.scrape == 'true'
         working-directory: scraper
         continue-on-error: true   # if the ITF site is down, keep yesterday's data and still publish
-        run: python build_data.py
+        run: python build_data.py --back-days "${{ github.event.inputs.back_days || 14 }}"
 
       - name: Save the new data
         if: steps.need.outputs.scrape == 'true'
