@@ -292,8 +292,13 @@
     return { start: iso(start), end: iso(end) };
   }
   var LEVEL = { "ATP Tour": 0, "ATP Challenger": 1, "M25": 2, "M15": 3 };
-  function catLabel(t) { return t.category === "ATP Challenger" && t.level ? "ATP Challenger " + t.level : t.category; }
-  function levelName(t) { return t.category === "ATP Tour" ? "ATP Tour" : t.category === "ATP Challenger" ? "Challenger" + (t.level ? " " + t.level : "") : (t.category || "ITF"); }
+  // Challenger level from the prize money (dollars); the cut-offs are easy to adjust here without a new data run
+  function chLevel(t) {
+    var z = t.prize; if (t.category !== "ATP Challenger" || !z) return 0;
+    return z < 67000 ? 50 : z < 94000 ? 75 : z < 128000 ? 100 : z < 175000 ? 125 : 175;
+  }
+  function catLabel(t) { var l = chLevel(t); return l ? "ATP Challenger " + l : t.category; }
+  function levelName(t) { return t.category === "ATP Tour" ? "ATP Tour" : t.category === "ATP Challenger" ? "Challenger" + (chLevel(t) ? " " + chLevel(t) : "") : (t.category || "ITF"); }
   function recapItems(win) {
     var out = { champ: [], final: [], semi: [] };
     DATA.tournaments.filter(function (t) { return t.end >= win.start && t.end <= win.end; }).forEach(function (t) {
