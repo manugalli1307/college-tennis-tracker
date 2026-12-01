@@ -1,196 +1,43 @@
-===== 1. Monastir 2 Challenger result rows
-ROW: Debru 0 5 3
-HTML: <tr class="one" id="r0b">
-<td class="t-name"><a href="/player/debru-5353d/">Debru</a></td>
-<td class="result">0</td>
-<td class="score">5</td>
-<td class="score">3</td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="score"> </td>
+ROW 1 lower TEXT: 01.12. | 2026 | Hersonissos 7 chall. | 56,700 € | 32 | -
+HTML: <tr class="two actual" data-type="lower" id="first-actual-lower">
+<td class="first shortdate" rowspan="2">01.12.<br/>2026</td>
+<th class="t-name" rowspan="2"><a href="/hersonissos-7-challenger/2026/atp-men/"><strong><span title="Hersonissos 7 challenger">Hersonissos 7 chall.</span></strong></a></th>
+<td class="s-color" rowspan="2"><span onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" style="background-color:#43749B" title="Hard"> </span></td>
+<td class="tr" rowspan="2">56,700 €</td>
+<td class="draw" title="number of players in singles">32</td>
+<td>-</td>
 </tr>
 ---
-ROW: 28.11. 11:05 SF Debru 1 5 7 2 1.89 1.84 info
-HTML: <tr class="one bott" id="r2">
-<td class="first time" rowspan="2">28.11.<br/>11:05</td>
-<td rowspan="2" style="0:round" title="semifinal">SF</td>
-<td class="t-name"><a href="/player/debru-5353d/">Debru</a></td>
-<td class="result">1</td>
-<td class="score">5</td>
-<td class="score">7</td>
-<td class="score">2</td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="course best-betrate" rowspan="2">1.89</td>
-<td class="course" rowspan="2">1.84</td>
-<td rowspan="2"><a href="/match-detail/?id=3389775" title="Click for match detail">info</a></td>
+ROW 2 lower TEXT: 30.11. | 2026 | Bogotá challenger | 107,000 $ | 32 | -
+HTML: <tr class="one actual" data-type="lower">
+<td class="first shortdate" rowspan="2">30.11.<br/>2026</td>
+<th class="t-name" rowspan="2"><a href="/bogota-challenger/2026/atp-men/"><strong>Bogotá challenger</strong></a></th>
+<td class="s-color" rowspan="2"><span onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" style="background-color:#C97D47" title="Clay"> </span></td>
+<td class="tr" rowspan="2">107,000 $</td>
+<td class="draw" title="number of players in singles">32</td>
+<td>-</td>
 </tr>
 ---
-ROW: Coppejans (1) 0 7 6 3 0
-HTML: <tr class="one" id="r2b">
-<td class="t-name"><a href="/player/coppejans/">Coppejans</a> (1)</td>
-<td class="result">0</td>
-<td class="score">7</td>
-<td class="score">6<sup>3</sup></td>
-<td class="score">0</td>
-<td class="score"> </td>
-<td class="score"> </td>
+ROW 3 lower TEXT: 30.11. | 2026 | Temuco challenger | 107,000 $ | 32 | -
+HTML: <tr class="two actual" data-type="lower">
+<td class="first shortdate" rowspan="2">30.11.<br/>2026</td>
+<th class="t-name" rowspan="2"><a href="/temuco-challenger/2026/atp-men/"><strong>Temuco challenger</strong></a></th>
+<td class="s-color" rowspan="2"><span onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" style="background-color:#43749B" title="Hard"> </span></td>
+<td class="tr" rowspan="2">107,000 $</td>
+<td class="draw" title="number of players in singles">32</td>
+<td>-</td>
 </tr>
 ---
-ROW: 27.11. 11:10 QF Debru 2 6 7 1.62 2.20 info
-HTML: <tr class="two bott" id="r5">
-<td class="first time" rowspan="2">27.11.<br/>11:10</td>
-<td rowspan="2" style="0:round" title="quarterfinal">QF</td>
-<td class="t-name"><a href="/player/debru-5353d/">Debru</a></td>
-<td class="result">2</td>
-<td class="score">6</td>
-<td class="score">7</td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="course best-betrate" rowspan="2">1.62</td>
-<td class="course" rowspan="2">2.20</td>
-<td rowspan="2"><a href="/match-detail/?id=3388959" title="Click for match detail">info</a></td>
+ROW 4 lower TEXT: 30.11. | 2026 | Soma Bay 2 chall. | 63,000 $ | 32 | -
+HTML: <tr class="one actual" data-type="lower">
+<td class="first shortdate" rowspan="2">30.11.<br/>2026</td>
+<th class="t-name" rowspan="2"><a href="/soma-bay-2-challenger/2026/atp-men/"><strong><span title="Soma Bay 2 challenger">Soma Bay 2 chall.</span></strong></a></th>
+<td class="s-color" rowspan="2"><span onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" style="background-color:#43749B" title="Hard"> </span></td>
+<td class="tr" rowspan="2">63,000 $</td>
+<td class="draw" title="number of players in singles">32</td>
+<td>-</td>
 </tr>
 ---
-ROW: 27.11. 11:10 QF Coppejans (1) 2 6 6 1.52 2.39 info
-HTML: <tr class="one bott" id="r6">
-<td class="first time" rowspan="2">27.11.<br/>11:10</td>
-<td rowspan="2" style="0:round" title="quarterfinal">QF</td>
-<td class="t-name"><a href="/player/coppejans/">Coppejans</a> (1)</td>
-<td class="result">2</td>
-<td class="score">6</td>
-<td class="score">6</td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="course best-betrate" rowspan="2">1.52</td>
-<td class="course" rowspan="2">2.39</td>
-<td rowspan="2"><a href="/match-detail/?id=3389059" title="Click for match detail">info</a></td>
-</tr>
----
-ROW: 25.11. 12:30 R16 Coppejans (1) 2 7 4 7 1.36 3.01 info
-HTML: <tr class="two bott" id="r11">
-<td class="first time" rowspan="2">25.11.<br/>12:30</td>
-<td rowspan="2" style="0:round" title="round of 16">R16</td>
-<td class="t-name"><a href="/player/coppejans/">Coppejans</a> (1)</td>
-<td class="result">2</td>
-<td class="score">7</td>
-<td class="score">4</td>
-<td class="score">7</td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="course best-betrate" rowspan="2">1.36</td>
-<td class="course" rowspan="2">3.01</td>
-<td rowspan="2"><a href="/match-detail/?id=3388291" title="Click for match detail">info</a></td>
-</tr>
----
-ROW: 25.11. 11:05 R16 Debru 2 6 6 1.48 2.52 info
-HTML: <tr class="one bott" id="r14">
-<td class="first time" rowspan="2">25.11.<br/>11:05</td>
-<td rowspan="2" style="0:round" title="round of 16">R16</td>
-<td class="t-name"><a href="/player/debru-5353d/">Debru</a></td>
-<td class="result">2</td>
-<td class="score">6</td>
-<td class="score">6</td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="course best-betrate" rowspan="2">1.48</td>
-<td class="course" rowspan="2">2.52</td>
-<td rowspan="2"><a href="/match-detail/?id=3388034" title="Click for match detail">info</a></td>
-</tr>
----
-ROW: 24.11. 13:05 1R Coppejans (1) 2 6 6 1.10 6.38 info
-HTML: <tr class="two bott" id="r25">
-<td class="first time" rowspan="2">24.11.<br/>13:05</td>
-<td rowspan="2" style="0:round" title="1. round">1R</td>
-<td class="t-name"><a href="/player/coppejans/">Coppejans</a> (1)</td>
-<td class="result">2</td>
-<td class="score">6</td>
-<td class="score">6</td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="course best-betrate" rowspan="2">1.10</td>
-<td class="course" rowspan="2">6.38</td>
-<td rowspan="2"><a href="/match-detail/?id=3387792" title="Click for match detail">info</a></td>
-</tr>
----
-ROW: 23.11. 18:50 1R Debru 2 5 6 6 1.51 2.46 info
-HTML: <tr class="one bott" id="r26">
-<td class="first time" rowspan="2">23.11.<br/>18:50</td>
-<td rowspan="2" style="0:round" title="1. round">1R</td>
-<td class="t-name"><a href="/player/debru-5353d/">Debru</a></td>
-<td class="result">2</td>
-<td class="score">5</td>
-<td class="score">6</td>
-<td class="score">6</td>
-<td class="score"> </td>
-<td class="score"> </td>
-<td class="course best-betrate" rowspan="2">1.51</td>
-<td class="course" rowspan="2">2.46</td>
-<td rowspan="2"><a href="/match-detail/?id=3385660" title="Click for match detail">info</a></td>
-</tr>
----
-===== 2. player search row for Debru
-HEAD: 
-ROW: <tr class="two">
-<td class="first"><div class="fr"><span class="btn lGray"><span> </span><input class="btn" id="search-submit-pl" type="submit" value="Search"/></span></div>
-<label for="search-text-pl">Name: </label><input autocomplete="off" class="text search" data-searchid="pl" data-searchtype="p" id="search-text-pl" name="search-text-pl" placeholder="Type in player's name" value="Debru"/><div class="search-results" id="search-results-pl"></div>  
-<select id="search-country-pl" name="country">
-<option value="">Select country</option>
-<option value="afghanistan">Afghanistan</option>
-<option v
-HEAD: ATP Name - men WTA Name - women
-ROW: <tr class="two" onmouseout="m_out(this);" onmouseover="m_over(this);">
-<td class="first rank">460.</td>
-<td class="t-name"><span class="fl fl-fr" title="France"> </span> <a href="/player/debru-5353d/">Debru, Gabriel</a></td>
-<td class="rank"> </td>
-<td class="t-name"> </td>
-</tr>
-ROW: <tr class="one" onmouseout="m_out(this);" onmouseover="m_over(this);">
-<td class="first rank"> </td>
-<td class="t-name"><span class="fl fl-fr" title="France"> </span> <a href="/player/debru/">Debru, Mathis</a></td>
-<td class="rank"> </td>
-<td class="t-name"> </td>
-</tr>
-ROW: <tr class="two" onmouseout="m_out(this);" onmouseover="m_over(this);">
-<td class="first rank"> </td>
-<td class="t-name"><span class="fl fl-us" title="USA"> </span> <a href="/player/debruyne/">Debruyne, Austin</a></td>
-<td class="rank"> </td>
-<td class="t-name"> </td>
-</tr>
-HEAD: 
-ROW: <tr class="head">
-<td class="t-name" colspan="5">Lower level tournaments</td>
-</tr>
-ROW: <tr class="one">
-<td class="t-name"><span class="type-men2"> </span><a href="/bogota-challenger/2026/atp-men/">Bogotá challenger</a></td>
-<td class="t-draw"><a class="drawIcon" href="/bogota-challenger/2026/atp-men/?draw=1" onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" title="Tournament draw"> </a></td>
-<td class="t-type"><span class="prizeLimitUSD" onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" title="Prize money 107,000 $"> </span></td>
-<td class="s-color"><span onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" st
-ROW: <tr class="one">
-<td class="t-name"><span class="type-men2"> </span><a href="/temuco-challenger/2026/atp-men/">Temuco challenger</a></td>
-<td class="t-draw"><a class="drawIcon" href="/temuco-challenger/2026/atp-men/?draw=1" onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" title="Tournament draw"> </a></td>
-<td class="t-type"><span class="prizeLimitUSD" onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" title="Prize money 107,000 $"> </span></td>
-<td class="s-color"><span onmouseout="toolTip.hide(this);" onmouseover="toolTip.show(this, event);" st
-HEAD: 
-ROW: <tr><td><b>18:00</b></td><td class="nbr tl"><a href="/redirect/?url=https://sports.yahoo.com/tennis/articles/carlos-alcaraz-serving-stats-2026-170000438.html" target="_blank" title="Carlos Alcaraz’s serving stats from 2026 compared to last year are very interesting">Carlos Alcaraz’s serving stats f...</a></td></tr>
-ROW: <tr><td><b>17:00</b></td><td class="nbr tl"><a href="/redirect/?url=https://sports.yahoo.com/tennis/articles/atp-top-five-look-end-160000487.html" target="_blank" title="How will the ATP top five look by the end of 2027? Our Tennishead team give their predictions">How will the ATP top five look b...</a></td></tr>
-ROW: <tr><td><b>16:00</b></td><td class="nbr tl"><a href="/redirect/?url=https://sports.yahoo.com/tennis/articles/alexander-zverev-win-record-2026-150000961.html" target="_blank" title="How Alexander Zverev’s win record in 2026 compares to his campaign 10 years ago">How Alexander Zverev’s win recor...</a></td></tr>
-HEAD: H2H
-ROW: <tr onmouseout="m_out(this);" onmouseover="m_over(this);">
-<td class="game"><a href="/match-detail/?id=3392525" title="Click for match detail">Desai Z. - Nitture A.</a></td>
-<td class="h2h">4-0</td>
-</tr>
-ROW: <tr onmouseout="m_out(this);" onmouseover="m_over(this);">
-<td class="game"><a href="/match-detail/?id=3389355" title="Click for match detail">Jones S. - Bruce-Smith J.</a></td>
-<td class="h2h">3-0</td>
-</tr>
-ROW: <tr onmouseout="m_out(this);" onmouseover="m_over(this);">
-<td class="game"><a href="/match-detail/?id=3392661" title="Click for match detail">Jaisinghani R. - Lomakin G.</a></td>
-<td class="h2h">0-3</td>
-</tr>
-===== 3. player page text around ranking / points
-TXT:  - profile Debru Gabriel Country: France Age: 20 (21. 12. 2005) Current/Highest rank - singles: 460. / 233. Current/Highest rank - doubles: 608. / 273. Sex: man Pla
+any 'prize' in page: 52 | '$' count: 217
+EVENTPAGE: er on Facebook Monastir 2 challenger 2026 (Tunisia) (63,000 $, hard, men) ATP (men): singles | singles - qual. | doubles Year: 2026 Results 
+EVENT HEAD: Tennis Explorer: Monastir 2 challenger New registration | Lost password TennisExplorer LIVE Scores 01.12. 20:55, GMT+1 On 16 December, TennisExplorer will move to Flashscore. Enjoy tennis scores and updated news in one place. Download the Flashscore app and get instant notifications. Home page Today's matches Rankings Players LIVE Scores Results Tours calendar Tennis news Official webs Basel Vienn
