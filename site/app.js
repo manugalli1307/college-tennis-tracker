@@ -930,23 +930,30 @@
     if (md <= 516) return { name: "Spring " + y, start: d(y, 1, 18), end: d(y, 5, 16) };
     return { name: "Summer " + y, start: d(y, 5, 17), end: d(y, 8, 23) };
   }
-  var RLAB = ["F", "SF", "QF", "R16", "R32", "R64"];
-  var RNAME = { W: "Winner", F: "Finalist", SF: "Semi-final", QF: "Quarter-final", R16: "Round of 16", R32: "Round of 32", R64: "Round of 64" };
-  function pointsKey(t) {
-    if (t.category === "ATP Challenger") return chLevel(t) ? "Challenger " + chLevel(t) : "Challenger";
-    return t.category;
+  var RLAB = ["F", "SF", "QF", "R16", "R32", "R64", "R128"];
+  var RNAME = { W: "Winner", F: "Finalist", SF: "Semi-final", QF: "Quarter-final", R16: "Round of 16", R32: "Round of 32", R64: "Round of 64", R128: "Round of 128" };
+  function pointsKey(t, nRounds) {
+    if (t.category === "ATP Challenger") return chLevel(t) ? "Challenger " + chLevel(t) : "";
+    if (t.category !== "ATP Tour") return t.category;
+    var nm = String(t.name || "").toLowerCase(), L = (DATA.points && DATA.points.atpLevels) || {};
+    function has(k) { return (L[k] || []).some(function (w) { return nm.indexOf(w) >= 0; }); }
+    if (nm.indexOf("masters cup") >= 0) return "";
+    if (has("slam")) return "Grand Slam";
+    if (has("1000")) return nRounds >= 7 ? "ATP 1000 (96)" : "ATP 1000 (48/56)";
+    return (has("500") ? "ATP 500 (" : "ATP 250 (") + (nRounds >= 6 ? "48)" : "32)");
   }
   function hasPoints() { var k = DATA.points && DATA.points.table; return !!(k && Object.keys(k).length); }
   function seasonTeamPoints() {
     var se = currentSeason(), table = (DATA.points && DATA.points.table) || {}, res = {};
     DATA.tournaments.forEach(function (t) {
       if (t.end < se.start || t.end > se.end) return;
-      var row = table[pointsKey(t)]; if (!row) return;
       var ms = (DATA.draws[t.id] || []).filter(function (m) { return m.draw === "Main Draw"; });
       if (!ms.length) ms = (DATA.matchesByT[t.id] || []).filter(function (m) { return m.draw === "Main Draw"; });
       if (!ms.length) return;
       var idxs = []; ms.forEach(function (m) { var i = roundIdx(m); if (idxs.indexOf(i) < 0) idxs.push(i); });
       idxs.sort(function (a, b) { return a - b; });
+      if (!ms.some(function (m) { return /^final$/i.test(m.round); })) return;
+      var row = table[pointsKey(t, idxs.length)]; if (!row) return;
       var best = {};
       ms.forEach(function (m) {
         var i = roundIdx(m), fromEnd = idxs.length - 1 - idxs.indexOf(i);
@@ -979,7 +986,14 @@
       var det = e.rows.sort(function (a, b) { return b.pts - a.pts; }).map(function (x) {
         return "<li><a href=\"#/player/" + esc(x.pl.id) + "\">" + esc(x.pl.name) + "</a> · " + esc(RNAME[x.lab]) + " at " + esc(x.t.name) + " (" + esc(levelName(x.t)) + ") <b>+" + x.pts + "</b></li>";
       }).join("");
-      return '<li class="np-rank"><span class="rank__n">' + e.pts + '</span><details><summary><a href="#/team/' + esc(e.key) + '"><strong>' + esc(e.team.school) + "</strong></a></summary><ul class=\"plain\">" + det + "</ul></details></li>";
+      var per = {}; e.rows.forEach(function (x) { var q = per[x.pl.id] = per[x.pl.id] || { pl: x.pl, pts: 0 }; q.pts += x.pts; });
+      var tops = Object.keys(per).map(function (k) { return per[k]; }).sort(function (a, b) { return b.pts - a.pts; });
+      var share = tops.length > 1 ? Math.round(100 * tops[0].pts / e.pts) : 100;
+      var best = e.rows.slice().sort(function (a, b) { return b.pts - a.pts; })[0];
+      var sub = '<span class="muted">Top scorers: ' + tops.slice(0, 3).map(function (q) { return esc(q.pl.name) + " " + q.pts; }).join(" · ") + "</span><br>" +
+        '<span class="muted">' + plural(tops.length, "player") + " scoring · best result: " + esc(RNAME[best.lab]) + " at " + esc(best.t.name) +
+        (tops.length > 1 && share >= 60 ? " · " + share + "% of points from one player" : tops.length >= 5 ? " · deep team effort" : "") + "</span>";
+      return '<li class="np-rank"><span class="rank__n">' + e.pts + '</span><details><summary><a href="#/team/' + esc(e.key) + '"><strong>' + esc(e.team.school) + "</strong></a><br>" + sub + "</summary><ul class=\"plain\">" + det + "</ul></details></li>";
     }).join("") + "</ol>";
   }
 
