@@ -1040,7 +1040,7 @@
     bindRankChips();
   }
   function rankChips() {
-    return '<div class="chips">' + (hasPoints() ? '<button type="button" data-rank="team" aria-pressed="' + (rankView === "team") + '">Team ranking (season)</button>' : "") +
+    return '<div class="chips">' + (hasPoints() ? '<button type="button" data-rank="team" aria-pressed="' + (rankView === "team") + '">Team ranking (' + currentSeason().name.split(" ")[0] + ')</button>' : "") +
       '<button type="button" data-rank="current" aria-pressed="' + (rankView === "current") + '">Current players</button>' +
       '<button type="button" data-rank="alumni" aria-pressed="' + (rankView === "alumni") + '">Former college tennis players</button></div>';
   }
