@@ -111,6 +111,8 @@
       (DATA.entriesByP[e.player] = DATA.entriesByP[e.player] || []).push(e);
     });
     DATA.matches.forEach(function (m) {
+      // a match can only be live while its tournament is running; older flags are stale
+      if (m.live && !(DATA.tById[m.tournament] && DATA.tById[m.tournament].status === "current")) m.live = false;
       (DATA.matchesByT[m.tournament] = DATA.matchesByT[m.tournament] || []).push(m);
       ["p1", "p2"].forEach(function (k) {
         if (!m[k]) return;
