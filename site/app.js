@@ -920,20 +920,95 @@
     app.innerHTML = html;
   }
 
+  // ---------- team ranking by season points ----------
+  // Season windows (month, day): Fall Aug 24 - Jan 17, Spring Jan 18 - May 16, Summer May 17 - Aug 23
+  function currentSeason() {
+    var n = new Date(), y = n.getFullYear(), md = (n.getMonth() + 1) * 100 + n.getDate();
+    function d(yy, m, dd) { return yy + "-" + ("0" + m).slice(-2) + "-" + ("0" + dd).slice(-2); }
+    if (md >= 824) return { name: "Fall " + y, start: d(y, 8, 24), end: d(y + 1, 1, 17) };
+    if (md <= 117) return { name: "Fall " + (y - 1), start: d(y - 1, 8, 24), end: d(y, 1, 17) };
+    if (md <= 516) return { name: "Spring " + y, start: d(y, 1, 18), end: d(y, 5, 16) };
+    return { name: "Summer " + y, start: d(y, 5, 17), end: d(y, 8, 23) };
+  }
+  var RLAB = ["F", "SF", "QF", "R16", "R32", "R64"];
+  var RNAME = { W: "Winner", F: "Finalist", SF: "Semi-final", QF: "Quarter-final", R16: "Round of 16", R32: "Round of 32", R64: "Round of 64" };
+  function pointsKey(t) {
+    if (t.category === "ATP Challenger") return chLevel(t) ? "Challenger " + chLevel(t) : "Challenger";
+    return t.category;
+  }
+  function hasPoints() { var k = DATA.points && DATA.points.table; return !!(k && Object.keys(k).length); }
+  function seasonTeamPoints() {
+    var se = currentSeason(), table = (DATA.points && DATA.points.table) || {}, res = {};
+    DATA.tournaments.forEach(function (t) {
+      if (t.end < se.start || t.end > se.end) return;
+      var row = table[pointsKey(t)]; if (!row) return;
+      var ms = (DATA.draws[t.id] || []).filter(function (m) { return m.draw === "Main Draw"; });
+      if (!ms.length) ms = (DATA.matchesByT[t.id] || []).filter(function (m) { return m.draw === "Main Draw"; });
+      if (!ms.length) return;
+      var idxs = []; ms.forEach(function (m) { var i = roundIdx(m); if (idxs.indexOf(i) < 0) idxs.push(i); });
+      idxs.sort(function (a, b) { return a - b; });
+      var best = {};
+      ms.forEach(function (m) {
+        var i = roundIdx(m), fromEnd = idxs.length - 1 - idxs.indexOf(i);
+        [["p1", 1], ["p2", 2]].forEach(function (k) {
+          var o = m[k[0]]; if (!o || !o.roster) return;
+          o.roster.forEach(function (id) {
+            var pl = DATA.playerById[id]; if (!pl || pl.alumni) return;
+            var lab = (fromEnd === 0 && m.winner === k[1]) ? "W" : (RLAB[fromEnd] || "R64");
+            var rank = lab === "W" ? 99 : -fromEnd;
+            if (!best[id] || rank > best[id].rank) best[id] = { rank: rank, lab: lab };
+          });
+        });
+      });
+      Object.keys(best).forEach(function (id) {
+        var pts = row[best[id].lab]; if (!pts) return;
+        var pl = DATA.playerById[id], key = pl.school;
+        var team = Object.keys(DATA.teams).filter(function (k) { return DATA.teams[k].players.some(function (q) { return q.id === id; }); })[0];
+        if (!team) return;
+        var e = res[team] = res[team] || { team: DATA.teams[team], key: team, pts: 0, rows: [] };
+        e.pts += pts; e.rows.push({ pl: pl, t: t, lab: best[id].lab, pts: pts });
+      });
+    });
+    return { season: se, list: Object.keys(res).map(function (k) { return res[k]; }).sort(function (a, b) { return b.pts - a.pts; }) };
+  }
+  function teamRankingHTML() {
+    var r = seasonTeamPoints();
+    var h = "<p class=\"lede\">" + esc(r.season.name) + " season: points earned by each team's current players at ITF, Challenger and ATP Tour events, by tournament level and round reached. Singles main draws only.</p>";
+    if (!r.list.length) return h + empty("No points yet this season.");
+    return h + '<ol class="rank">' + r.list.map(function (e) {
+      var det = e.rows.sort(function (a, b) { return b.pts - a.pts; }).map(function (x) {
+        return "<li><a href=\"#/player/" + esc(x.pl.id) + "\">" + esc(x.pl.name) + "</a> · " + esc(RNAME[x.lab]) + " at " + esc(x.t.name) + " (" + esc(levelName(x.t)) + ") <b>+" + x.pts + "</b></li>";
+      }).join("");
+      return '<li class="np-rank"><span class="rank__n">' + e.pts + '</span><details><summary><a href="#/team/' + esc(e.key) + '"><strong>' + esc(e.team.school) + "</strong></a></summary><ul class=\"plain\">" + det + "</ul></details></li>";
+    }).join("") + "</ol>";
+  }
+
   var rankView = "current";
   function pageRanking() {
+    if (rankView === "team" && !hasPoints()) rankView = "current";
+    if (rankView === "team") {
+      app.innerHTML = "<h1>College rankings</h1>" + rankChips() + teamRankingHTML();
+      bindRankChips(); return;
+    }
     var base = rankView === "alumni" ? DATA.alumniAll : DATA.players;
     var list = base.map(function (p) { return { p: p, r: DATA.ranks[p.id] }; })
       .filter(function (x) { return x.r && x.r.rank; })
       .sort(function (a, b) { return a.r.rank - b.r.rank; });
     var html = "<h1>College rankings</h1><p class=\"lede\">Players by current ATP singles ranking. Only players we have seen in Challenger or ATP events so far have a ranking here; more fill in as the season goes.</p>" +
-      '<div class="chips"><button type="button" data-rank="current" aria-pressed="' + (rankView === "current") + '">Current players</button>' +
-      '<button type="button" data-rank="alumni" aria-pressed="' + (rankView === "alumni") + '">Former college tennis players</button></div>';
+      rankChips();
     html += list.length ? '<ol class="rank">' + list.map(function (x) {
       return '<li><span class="rank__n">#' + esc(x.r.rank) + '</span><a href="#/player/' + esc(x.p.id) + '"><strong>' + esc(x.p.name) +
         '</strong></a><span class="muted">' + esc(x.p.school) + (x.p.alumni ? " alumni" : "") + "</span></li>";
     }).join("") + "</ol>" : empty("No rankings yet. They appear after the next update.");
     app.innerHTML = html;
+    bindRankChips();
+  }
+  function rankChips() {
+    return '<div class="chips">' + (hasPoints() ? '<button type="button" data-rank="team" aria-pressed="' + (rankView === "team") + '">Team ranking (season)</button>' : "") +
+      '<button type="button" data-rank="current" aria-pressed="' + (rankView === "current") + '">Current players</button>' +
+      '<button type="button" data-rank="alumni" aria-pressed="' + (rankView === "alumni") + '">Former college tennis players</button></div>';
+  }
+  function bindRankChips() {
     Array.prototype.forEach.call(app.querySelectorAll("[data-rank]"), function (b) {
       b.addEventListener("click", function () { rankView = b.getAttribute("data-rank"); route(true); });
     });
@@ -1008,10 +1083,10 @@
   app.innerHTML = '<p class="empty">Loading the latest entries and results…</p>';
   function optional(name, fallback) { return fetchJSON(name).catch(function () { return fallback; }); }
   Promise.all(["players.json", "tournaments.json", "entries.json", "matches.json", "meta.json"].map(fetchJSON)
-    .concat([optional("draws.json", {}), optional("rankings.json", {}), optional("rank_history.json", {})]))
+    .concat([optional("draws.json", {}), optional("rankings.json", {}), optional("rank_history.json", {}), optional("points.json", {})]))
     .then(function (r) {
       DATA.players = r[0]; DATA.tournaments = r[1]; DATA.entries = r[2]; DATA.matches = r[3]; DATA.meta = r[4];
-      DATA.draws = r[5]; DATA.ranks = r[6]; DATA.rankHistory = (r[7] && r[7].snapshots) || {};
+      DATA.draws = r[5]; DATA.ranks = r[6]; DATA.rankHistory = (r[7] && r[7].snapshots) || {}; DATA.points = r[8] || {};
       index();
       setupSearch();
       if (DATA.meta && DATA.meta.updated) {
