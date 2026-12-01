@@ -935,7 +935,7 @@
   var RLAB = ["F", "SF", "QF", "R16", "R32", "R64", "R128"];
   var RNAME = { W: "Winner", F: "Finalist", SF: "Semi-final", QF: "Quarter-final", R16: "Round of 16", R32: "Round of 32", R64: "Round of 64", R128: "Round of 128" };
   function pointsKey(t, nRounds) {
-    if (t.category === "ATP Challenger") return chLevel(t) ? "Challenger " + chLevel(t) : "";
+    if (t.category === "ATP Challenger") return "Challenger " + (chLevel(t) || 75); // level unknown until prize money is found: counted as a 75
     if (t.category !== "ATP Tour") return t.category;
     var nm = String(t.name || "").toLowerCase(), L = (DATA.points && DATA.points.atpLevels) || {};
     function has(k) { return (L[k] || []).some(function (w) { return nm.indexOf(w) >= 0; }); }
@@ -982,7 +982,7 @@
   }
   function teamRankingHTML() {
     var r = seasonTeamPoints();
-    var h = "<p class=\"lede\">" + esc(r.season.name) + " season: points earned by each team's current players at ITF, Challenger and ATP Tour events, by tournament level and round reached. Singles main draws only.</p>";
+    var h = "<p class=\"lede\">" + esc(r.season.name) + " season: points earned by each team's current players at ITF, Challenger and ATP Tour events, by tournament level and round reached. Singles main draws only. " + (DATA.tournaments.some(function (t) { return t.category === "ATP Challenger" && !chLevel(t); }) ? "Challenger levels are not known yet, so every Challenger is counted as a Challenger 75 for now." : "") + "</p>";
     if (!r.list.length) return h + empty("No points yet this season.");
     return h + '<ol class="rank">' + r.list.map(function (e) {
       var det = e.rows.sort(function (a, b) { return b.pts - a.pts; }).map(function (x) {
