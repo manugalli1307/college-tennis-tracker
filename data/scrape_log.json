@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-01T13:29:46+00:00",
+ "updated": "2026-12-01T18:30:15+00:00",
  "atp": [
+  {
+   "step": "challenger levels",
+   "found": 0
+  },
   {
    "step": "event",
    "id": "te-masters-cup-atp-2026",
@@ -202,7 +206,7 @@
    "name": "Bogotá Challenger",
    "status": "current",
    "entries": 13,
-   "matches": 8,
+   "matches": 9,
    "data": true
   },
   {
@@ -211,7 +215,7 @@
    "name": "Chisinau 2 Challenger",
    "status": "current",
    "entries": 17,
-   "matches": 15,
+   "matches": 19,
    "data": true
   },
   {
@@ -220,7 +224,7 @@
    "name": "Soma Bay 2 Challenger",
    "status": "current",
    "entries": 11,
-   "matches": 8,
+   "matches": 11,
    "data": true
   },
   {
@@ -229,7 +233,7 @@
    "name": "Temuco Challenger",
    "status": "current",
    "entries": 15,
-   "matches": 11,
+   "matches": 14,
    "data": true
   },
   {
@@ -238,7 +242,7 @@
    "name": "Trnava Challenger",
    "status": "current",
    "entries": 10,
-   "matches": 8,
+   "matches": 10,
    "data": true
   },
   {
@@ -247,7 +251,7 @@
    "name": "Hersonissos 7 Challenger",
    "status": "current",
    "entries": 10,
-   "matches": 6,
+   "matches": 11,
    "data": true
   },
   {
@@ -261,14 +265,14 @@
   },
   {
    "step": "profiles opened",
-   "count": 31
+   "count": 6
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
-   "searched": 37,
-   "matched": 36
+   "searched": 3,
+   "matched": 3
   }
  ]
 }

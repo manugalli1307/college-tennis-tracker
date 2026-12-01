@@ -104,14 +104,6 @@
   "hometown": "Plano, Texas"
  },
  {
-  "id": "university-of-texas-at-austin-gabriel-debru",
-  "name": "Gabriel Debru",
-  "school": "University of Texas at Austin",
-  "team_rank": "2",
-  "class": "So.",
-  "hometown": "Grenoble, France"
- },
- {
   "id": "university-of-texas-at-austin-mariano-dedura-palomero",
   "name": "Mariano Dedura-Palomero",
   "school": "University of Texas at Austin",
@@ -152,6 +144,14 @@
   "hometown": "Tartu, Estonia"
  },
  {
+  "id": "university-of-texas-at-austin-rodrigo-pacheco-mendez",
+  "name": "Rodrigo Pacheco Mendez",
+  "school": "University of Texas at Austin",
+  "team_rank": "2",
+  "class": "Fr.",
+  "hometown": "Merida, Mexico"
+ },
+ {
   "id": "wake-forest-joaquin-guilleme",
   "name": "Joaquin Guilleme",
   "school": "Wake Forest",
@@ -182,14 +182,6 @@
   "team_rank": "3",
   "class": "Sr.",
   "hometown": "Solihull, England"
- },
- {
-  "id": "wake-forest-mees-rottgering",
-  "name": "Mees Rottgering",
-  "school": "Wake Forest",
-  "team_rank": "3",
-  "class": "So.",
-  "hometown": "Wanssum, Netherlands"
  },
  {
   "id": "wake-forest-aryan-shah",
@@ -8446,5 +8438,29 @@
   "grad": "",
   "last_season": "2021-22",
   "colleges": "William & Mary 2018-20, Miami (FL) 2020-22"
+ },
+ {
+  "id": "alumni-university-of-texas-at-austin-gabriel-debru",
+  "name": "Gabriel Debru",
+  "school": "University of Texas at Austin",
+  "team_rank": "",
+  "class": "So.",
+  "hometown": "Grenoble, France",
+  "alumni": true,
+  "grad": "",
+  "last_season": "2026-27",
+  "colleges": "Illinois 2025, Texas 2026"
+ },
+ {
+  "id": "alumni-wake-forest-mees-rottgering",
+  "name": "Mees Rottgering",
+  "school": "Wake Forest",
+  "team_rank": "",
+  "class": "So.",
+  "hometown": "Wanssum, Netherlands",
+  "alumni": true,
+  "grad": "",
+  "last_season": "2026-27",
+  "colleges": "Wake Forest 2026"
  }
 ]
