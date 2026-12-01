@@ -1,5 +1,6 @@
 (function () {
   "use strict";
+  // site build 2026-12-01b
 
   var DATA = {};
   var app = document.getElementById("main");
