@@ -328,3 +328,8 @@ details.rnd > summary { cursor: pointer; font-weight: 800; padding: 6px 0; }
 .np-table { width: 100%; border-collapse: collapse; font-family: Georgia, serif; font-size: 15px; margin-top: 6px; }
 .np-table td { padding: 5px 6px 5px 0; border-bottom: 1px solid var(--line); }
 .np-potw { background: #fff; padding: 10px 14px 4px; border: 1px solid var(--ink); }
+
+/* top 30 teams: read down each column (1-10, 11-20, 21-30), not across */
+.rank-grid { grid-auto-flow: column; grid-template-columns: none; grid-template-rows: repeat(30, auto); }
+@media (min-width: 640px) { .rank-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(15, auto); } }
+@media (min-width: 960px) { .rank-grid { grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(10, auto); } }

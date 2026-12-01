@@ -5,7 +5,7 @@
   var app = document.getElementById("main");
   var homeTab = null;
   var tourFilter = "all";
-  var homeView = "current";
+  var homeView = "both";
   var FILTERS = [["all", "All"], ["M15", "M15"], ["M25", "M25"], ["challenger", "Challengers"], ["atp", "ATP Tour"]];
   function passes(t) {
     if (tourFilter === "all") return true;
@@ -100,7 +100,12 @@
       if (!isNaN(r) && r < t.rank) t.rank = r;
       t.players.push(p);
     });
-    DATA.tournaments.forEach(function (t) { DATA.tById[t.id] = t; });
+    var todayIso = iso(new Date());
+    DATA.tournaments.forEach(function (t) {
+      // work out playing now / next up / finished from the dates, so a page opened days after the last update is still right
+      if (t.start && t.end) t.status = t.end < todayIso ? "past" : t.start <= todayIso ? "current" : "upcoming";
+      DATA.tById[t.id] = t;
+    });
     DATA.entries.forEach(function (e) {
       (DATA.entriesByT[e.tournament] = DATA.entriesByT[e.tournament] || []).push(e);
       (DATA.entriesByP[e.player] = DATA.entriesByP[e.player] || []).push(e);
@@ -271,7 +276,7 @@
     if (noHead) return '<section class="event"><ul class="rows">' + rows + "</ul></section>";
     return '<details class="event"' + (t.status === "current" ? " open" : "") + '><summary class="event__head"><h3>' + tournamentLink(t) + "</h3>" + statusTag(t) +
       '<div class="event__meta"><span>' + esc(fmtRange(t.start, t.end)) + "</span><span>" + esc(t.category) + "</span>" +
-      (t.country ? "<span>" + esc(t.country) + "</span>" : "") + "<span>" + plural(ids.length, "player") + "</span></div></summary>" +
+      (t.country ? "<span>" + esc(t.country) + "</span>" : "") + "<span>" + (cur.length ? plural(cur.length, "current player") : "") + (cur.length && alu.length ? " · " : "") + (alu.length ? plural(alu.length, "former player") : "") + "</span></div></summary>" +
       '<ul class="rows">' + rows + "</ul></details>";
   }
 
@@ -471,7 +476,7 @@
       alu = { champ: split(items.champ, true), final: split(items.final, true), semi: split(items.semi, true) };
     var html = '<header class="np-mast"><p class="np-mast__top"><span>Weekly edition</span><span>' + d(win.start) + " – " + d(win.end) + "</span></p>" +
       '<h1 class="np-title">College Tennis Headlines</h1><p class="np-mast__sub">Titles and finals won by college players, current and former, at ITF, Challenger and ATP events · ' +
-      '<a href="#/week">See this week →</a></p></header>';
+      '<a href="#/week">See the results →</a></p></header>';
     var lead = cur.champ[0] || alu.champ[0] || cur.final[0] || alu.final[0] || null, leadKind = cur.champ[0] || alu.champ[0] ? "champ" : "final";
     function without(list) { return list.filter(function (x) { return x !== lead; }); }
     if (!lead) {
@@ -523,18 +528,13 @@
       '<p class="lede">Men from the top 30 Division I teams, plus other college players who hold an ATP ranking, at ITF M15 and M25 events, ATP Challengers and the ATP Tour: who is playing now, who is entered next, and how they did.</p>' +
       '<div class="hero__count"><span><b>' + live + "</b>in events now</span><span><b>" + upc + "</b>entered in upcoming events</span><span><b>" +
       DATA.players.length + "</b>players on " + teamList().length + " teams</span></div></section>";
-    html += '<div class="chips" role="group" aria-label="Who to show"><button type="button" data-view="current" aria-pressed="' + (homeView === "current") + '">College players</button>' +
-      '<button type="button" data-view="alumni" aria-pressed="' + (homeView === "alumni") + '">Former college tennis players</button></div>' +
-      filterBar() + '<div class="tabs" role="tablist">' + tabs.map(function (t) {
+    html += filterBar() + '<div class="tabs" role="tablist">' + tabs.map(function (t) {
       return '<button role="tab" data-tab="' + t.id + '" aria-selected="' + (t.id === homeTab.id) + '">' + t.label + "</button>";
     }).join("") + "</div>";
     var blocks = homeTab.list.map(function (t) { return eventBlock(t, null, false, false, homeView); }).join("");
-    html += blocks || empty(homeView === "alumni" ? "No alumni in this group of events right now." : homeTab.none);
+    html += blocks || empty(homeTab.none);
     app.innerHTML = html;
     bindFilters();
-    Array.prototype.forEach.call(app.querySelectorAll("[data-view]"), function (b) {
-      b.addEventListener("click", function () { homeView = b.getAttribute("data-view"); pageHome(); });
-    });
     Array.prototype.forEach.call(app.querySelectorAll("[data-tab]"), function (b) {
       b.addEventListener("click", function () {
         homeTab = tabs.filter(function (t) { return t.id === b.getAttribute("data-tab"); })[0];
@@ -552,7 +552,7 @@
     var all = teamList(), top = all.filter(function (t) { return t.rank < 999; }), more = all.filter(function (t) { return t.rank >= 999; });
     more.sort(function (a, b) { return b.players.length - a.players.length || a.school.localeCompare(b.school); });
     app.innerHTML = "<h1>Teams</h1><p class=\"lede\">The top 30 Division I men's teams by team ranking, plus other schools that have a player with an ATP ranking.</p>" +
-      '<div class="section"><h2>Top 30 teams</h2><ul class="grid">' + top.map(card).join("") + "</ul></div>" +
+      '<div class="section"><h2>Top 30 teams</h2><ul class="grid rank-grid">' + top.map(card).join("") + "</ul></div>" +
       (more.length ? '<details class="section"><summary><h2>Other schools (' + more.length + ")</h2></summary><ul class=\"grid\">" + more.map(card).join("") + "</ul></details>" : "");
   }
 
@@ -606,7 +606,7 @@
       if (bits.length) html += '<div class="facts">' + bits.join("") + "</div>";
     }
     html += followButton("p", id);
-    if (w + l) html += '<p class="record"><b>' + w + "–" + l + '</b>in singles matches tracked on this site</p>';
+    if (w + l) html += '<p class="record"><b>' + w + "–" + l + '</b>in singles matches since October 20th 2026</p>';
     html += '<div class="section"><h2>Coming up</h2>' +
       (upcoming.length ? upcoming.map(function (t) { return eventBlock(t, only, null, false, "both"); }).join("") : empty("Not on any published entry list yet.")) + "</div>";
     html += '<div class="section"><h2>Playing and results</h2>' +
@@ -861,7 +861,7 @@
     var top = list.filter(function (a) { return DATA.teams[a.slug]; }), more = list.filter(function (a) { return !DATA.teams[a.slug]; });
     more.sort(function (a, b) { return b.players.length - a.players.length || a.school.localeCompare(b.school); });
     app.innerHTML = "<h1>Former college tennis players</h1><p class=\"lede\">Former college players who hold an ATP ranking, grouped by the school they played for last. Kept apart from the current players.</p>" +
-      (top.length ? '<div class="section"><h2>Top 30 teams</h2><ul class="grid">' + top.map(card).join("") + "</ul></div>" : "") +
+      (top.length ? '<div class="section"><h2>Top 30 teams</h2><ul class="grid rank-grid">' + top.map(card).join("") + "</ul></div>" : "") +
       (more.length ? '<details class="section"><summary><h2>Other schools (' + more.length + ")</h2></summary><ul class=\"grid\">" + more.map(card).join("") + "</ul></details>" : "") +
       (list.length ? "" : empty("No alumni list yet."));
   }
@@ -920,7 +920,7 @@
     var list = base.map(function (p) { return { p: p, r: DATA.ranks[p.id] }; })
       .filter(function (x) { return x.r && x.r.rank; })
       .sort(function (a, b) { return a.r.rank - b.r.rank; });
-    var html = "<h1>College ranking</h1><p class=\"lede\">Players by current ATP singles ranking. Only players we have seen in Challenger or ATP events so far have a ranking here; more fill in as the season goes.</p>" +
+    var html = "<h1>College rankings</h1><p class=\"lede\">Players by current ATP singles ranking. Only players we have seen in Challenger or ATP events so far have a ranking here; more fill in as the season goes.</p>" +
       '<div class="chips"><button type="button" data-rank="current" aria-pressed="' + (rankView === "current") + '">Current players</button>' +
       '<button type="button" data-rank="alumni" aria-pressed="' + (rankView === "alumni") + '">Former college tennis players</button></div>';
     html += list.length ? '<ol class="rank">' + list.map(function (x) {
@@ -934,7 +934,7 @@
   }
 
   function notFound(what) {
-    app.innerHTML = "<h1>Not found</h1>" + empty("We couldn't find that " + esc(what) + ". It may have aged out of the two-week window. <a href=\"#/\">Back to this week</a>.");
+    app.innerHTML = "<h1>Not found</h1>" + empty("We couldn't find that " + esc(what) + ". It may have aged out of the two-week window. <a href=\"#/\">Back to the results</a>.");
   }
 
   // ---------- router ----------
