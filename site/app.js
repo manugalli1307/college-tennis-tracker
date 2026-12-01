@@ -934,7 +934,7 @@
     return { name: "Summer " + y, start: d(y, 5, 17), end: d(y, 8, 23) };
   }
   var RLAB = ["F", "SF", "QF", "R16", "R32", "R64", "R128"];
-  var RNAME = { W: "Winner", F: "Finalist", SF: "Semi-final", QF: "Quarter-final", R16: "Round of 16", R32: "Round of 32", R64: "Round of 64", R128: "Round of 128" };
+  var RNAME = { W: "Winner", F: "Finalist", SF: "Semi-final", QF: "Quarter-final", R16: "Round of 16", R32: "Round of 32", R64: "Round of 64", R128: "Round of 128", Q: "Qualified", Q2: "Lost in the last qualifying round", Q3: "Lost in the 2nd-last qualifying round" };
   function pointsKey(t, nRounds) {
     if (t.category === "ATP Challenger") return "Challenger " + (chLevel(t) || 75); // level unknown until prize money is found: counted as a 75
     if (t.category !== "ATP Tour") return t.category;
@@ -969,6 +969,25 @@
             if (!best[id] || rank > best[id].rank) best[id] = { rank: rank, lab: lab };
           });
         });
+      });
+      // qualifying: lost in the last round = Q2 (Q3 for two rounds out, Slams), won it = Q (a floor under the main-draw points)
+      var qms = (DATA.draws[t.id] || []).filter(function (m) { return m.draw === "Qualifying"; });
+      if (!qms.length) qms = (DATA.matchesByT[t.id] || []).filter(function (m) { return m.draw === "Qualifying"; });
+      var qi = []; qms.forEach(function (m) { var i = roundIdx(m); if (qi.indexOf(i) < 0) qi.push(i); });
+      qi.sort(function (a, b) { return a - b; });
+      var qual = {};
+      qms.forEach(function (m) {
+        var fromEnd = qi.length - 1 - qi.indexOf(roundIdx(m));
+        [["p1", 1], ["p2", 2]].forEach(function (k) {
+          var o = m[k[0]]; if (!o || !o.roster || !m.winner) return;
+          var won = m.winner === k[1], lab = fromEnd === 0 ? (won ? "Q" : "Q2") : (fromEnd === 1 && !won ? "Q3" : "");
+          if (!lab) return;
+          o.roster.forEach(function (id) { if (!qual[id] || (row[lab] || 0) > (row[qual[id].lab] || 0)) qual[id] = { lab: lab }; });
+        });
+      });
+      Object.keys(qual).forEach(function (id) {
+        var mp = best[id] ? (row[best[id].lab] || 0) : 0;
+        if ((row[qual[id].lab] || 0) > mp) best[id] = { rank: -50, lab: qual[id].lab };
       });
       Object.keys(best).forEach(function (id) {
         var pts = row[best[id].lab]; if (!pts) return;

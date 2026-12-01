@@ -1,24 +1,179 @@
 {
-  "note": "Singles points by tournament level and round reached (main draw only; qualifiers get the main-draw round they reach). Edit freely: no scrape needed.",
-  "table": {
-    "Grand Slam":        {"W":2000,"F":1300,"SF":800,"QF":400,"R16":200,"R32":100,"R64":50,"R128":10},
-    "ATP 1000 (96)":     {"W":1000,"F":650,"SF":400,"QF":200,"R16":100,"R32":50,"R64":30,"R128":10},
-    "ATP 1000 (48/56)":  {"W":1000,"F":650,"SF":400,"QF":200,"R16":100,"R32":50,"R64":10},
-    "ATP 500 (48)":      {"W":500,"F":330,"SF":200,"QF":100,"R16":50,"R32":25},
-    "ATP 500 (32)":      {"W":500,"F":330,"SF":200,"QF":100,"R16":50},
-    "ATP 250 (48)":      {"W":250,"F":165,"SF":100,"QF":50,"R16":25,"R32":13},
-    "ATP 250 (32)":      {"W":250,"F":165,"SF":100,"QF":50,"R16":25},
-    "Challenger 175":    {"W":175,"F":90,"SF":50,"QF":25,"R16":13},
-    "Challenger 125":    {"W":125,"F":64,"SF":35,"QF":16,"R16":8},
-    "Challenger 100":    {"W":100,"F":50,"SF":25,"QF":14,"R16":7},
-    "Challenger 75":     {"W":75,"F":44,"SF":22,"QF":12,"R16":6},
-    "Challenger 50":     {"W":50,"F":25,"SF":14,"QF":8,"R16":4},
-    "M25":               {"W":25,"F":16,"SF":8,"QF":3,"R16":1},
-    "M15":               {"W":15,"F":8,"SF":4,"QF":2,"R16":1}
+ "note": "Singles points by tournament level and round reached (main draw only; qualifiers get the main-draw round they reach). Edit freely: no scrape needed.",
+ "table": {
+  "Grand Slam": {
+   "W": 2000,
+   "F": 1300,
+   "SF": 800,
+   "QF": 400,
+   "R16": 200,
+   "R32": 100,
+   "R64": 50,
+   "R128": 10,
+   "Q": 30,
+   "Q3": 16,
+   "Q2": 8
   },
-  "atpLevels": {
-    "slam": ["australian open","roland garros","french open","wimbledon","us open"],
-    "1000": ["indian wells","miami","monte carlo","monte-carlo","madrid","rome","canada","montreal","toronto","cincinnati","shanghai","paris"],
-    "500": ["rotterdam","dubai","acapulco","barcelona","hamburg","halle","london","queen","washington","beijing","tokyo","basel","vienna","rio de janeiro","doha","munich"]
+  "ATP 1000 (96)": {
+   "W": 1000,
+   "F": 650,
+   "SF": 400,
+   "QF": 200,
+   "R16": 100,
+   "R32": 50,
+   "R64": 30,
+   "R128": 10,
+   "Q": 20,
+   "Q2": 10
+  },
+  "ATP 1000 (48/56)": {
+   "W": 1000,
+   "F": 650,
+   "SF": 400,
+   "QF": 200,
+   "R16": 100,
+   "R32": 50,
+   "R64": 10,
+   "Q": 30,
+   "Q2": 16
+  },
+  "ATP 500 (48)": {
+   "W": 500,
+   "F": 330,
+   "SF": 200,
+   "QF": 100,
+   "R16": 50,
+   "R32": 25,
+   "Q": 16,
+   "Q2": 8
+  },
+  "ATP 500 (32)": {
+   "W": 500,
+   "F": 330,
+   "SF": 200,
+   "QF": 100,
+   "R16": 50,
+   "Q": 25,
+   "Q2": 13
+  },
+  "ATP 250 (48)": {
+   "W": 250,
+   "F": 165,
+   "SF": 100,
+   "QF": 50,
+   "R16": 25,
+   "R32": 13,
+   "Q": 8,
+   "Q2": 4
+  },
+  "ATP 250 (32)": {
+   "W": 250,
+   "F": 165,
+   "SF": 100,
+   "QF": 50,
+   "R16": 25,
+   "Q": 13,
+   "Q2": 7
+  },
+  "Challenger 175": {
+   "W": 175,
+   "F": 90,
+   "SF": 50,
+   "QF": 25,
+   "R16": 13,
+   "Q": 6,
+   "Q2": 3
+  },
+  "Challenger 125": {
+   "W": 125,
+   "F": 64,
+   "SF": 35,
+   "QF": 16,
+   "R16": 8,
+   "Q": 5,
+   "Q2": 3
+  },
+  "Challenger 100": {
+   "W": 100,
+   "F": 50,
+   "SF": 25,
+   "QF": 14,
+   "R16": 7,
+   "Q": 4,
+   "Q2": 2
+  },
+  "Challenger 75": {
+   "W": 75,
+   "F": 44,
+   "SF": 22,
+   "QF": 12,
+   "R16": 6,
+   "Q": 4,
+   "Q2": 2
+  },
+  "Challenger 50": {
+   "W": 50,
+   "F": 25,
+   "SF": 14,
+   "QF": 8,
+   "R16": 4,
+   "Q": 3,
+   "Q2": 1
+  },
+  "M25": {
+   "W": 25,
+   "F": 16,
+   "SF": 8,
+   "QF": 3,
+   "R16": 1
+  },
+  "M15": {
+   "W": 15,
+   "F": 8,
+   "SF": 4,
+   "QF": 2,
+   "R16": 1
   }
+ },
+ "atpLevels": {
+  "slam": [
+   "australian open",
+   "roland garros",
+   "french open",
+   "wimbledon",
+   "us open"
+  ],
+  "1000": [
+   "indian wells",
+   "miami",
+   "monte carlo",
+   "monte-carlo",
+   "madrid",
+   "rome",
+   "canada",
+   "montreal",
+   "toronto",
+   "cincinnati",
+   "shanghai",
+   "paris"
+  ],
+  "500": [
+   "rotterdam",
+   "dubai",
+   "acapulco",
+   "barcelona",
+   "hamburg",
+   "halle",
+   "london",
+   "queen",
+   "washington",
+   "beijing",
+   "tokyo",
+   "basel",
+   "vienna",
+   "rio de janeiro",
+   "doha",
+   "munich"
+  ]
+ }
 }
