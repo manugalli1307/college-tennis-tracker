@@ -74,8 +74,12 @@ def read_calendar(page, today, back_days, ahead_days, classify):
             main = tr.get("data-type") == "main"
             if not main and "chall" not in name.lower():
                 continue  # ITF / UTR events come from the ITF site
-            pm = re.search(r"Prize money\s*([\d][\d,.\s]*)", str(tr))
-            prize = int(re.sub(r"\D", "", pm.group(1))) if pm and re.sub(r"\D", "", pm.group(1)) else None
+            pc = tr.select_one("td.tr")
+            ptxt = pc.get_text(" ", strip=True) if pc else ""
+            pdig = re.sub(r"\D", "", ptxt)
+            prize = int(pdig) if pdig else None
+            if prize and "\u20ac" in ptxt:
+                prize = int(prize * 1.16)  # euros -> dollars (rough), so levels compare on one scale
             end = start + timedelta(days=6)
             status = classify(start, end, today, ahead_days, back_days)
             if status is None:
