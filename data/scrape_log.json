@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:59:53+00:00",
+ "updated": "2026-12-02T13:22:24+00:00",
  "atp": [
   {
    "step": "challenger levels",
@@ -215,7 +215,7 @@
    "name": "Chisinau 2 Challenger",
    "status": "current",
    "entries": 17,
-   "matches": 19,
+   "matches": 21,
    "data": true
   },
   {
@@ -242,7 +242,7 @@
    "name": "Trnava Challenger",
    "status": "current",
    "entries": 10,
-   "matches": 10,
+   "matches": 12,
    "data": true
   },
   {
@@ -265,14 +265,14 @@
   },
   {
    "step": "profiles opened",
-   "count": 108
+   "count": 3
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
-   "searched": 7,
-   "matched": 7
+   "searched": 0,
+   "matched": 0
   }
  ]
 }
