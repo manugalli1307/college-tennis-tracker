@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:02:30+00:00",
+ "updated": "2026-12-02T03:59:53+00:00",
  "atp": [
   {
    "step": "challenger levels",
@@ -206,7 +206,7 @@
    "name": "Bogotá Challenger",
    "status": "current",
    "entries": 13,
-   "matches": 12,
+   "matches": 13,
    "data": true
   },
   {
@@ -265,14 +265,14 @@
   },
   {
    "step": "profiles opened",
-   "count": 2
+   "count": 108
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
-   "searched": 0,
-   "matched": 0
+   "searched": 7,
+   "matched": 7
   }
  ]
 }
