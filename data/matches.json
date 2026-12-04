@@ -58822,7 +58822,7 @@
    "name": "Alessio Basile",
    "country": "BEL",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-oklahoma-state-alessio-basile"
    ]
@@ -58833,6 +58833,39 @@
    "seed": "8",
    "winner": false,
    "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "6",
+    "4"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-tur-2026-031",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Thilo Behrmann",
+   "country": "AUT",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Alessio Basile",
+   "country": "BEL",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-oklahoma-state-alessio-basile"
+   ]
   },
   "winner": 0,
   "sets": [
@@ -60834,16 +60867,8 @@
   "winner": 0,
   "sets": [
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "1",
+    "4"
    ]
   ],
   "live": false
@@ -62069,24 +62094,20 @@
    "name": "Volodymyr Iakubenko",
    "country": "UKR",
    "seed": "6",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-usc-volodymyr-iakubenko"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "6(8)",
+    "7"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6(4)",
+    "7"
    ]
   ],
   "live": false
@@ -62102,6 +62123,39 @@
    "winner": false,
    "roster": [
     "alumni-utah-state-stijn-paardekooper"
+   ]
+  },
+  "p2": {
+   "name": "Artur Kukasian",
+   "country": "",
+   "seed": "5",
+   "winner": true,
+   "roster": []
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "2",
+    "6"
+   ],
+   [
+    "2",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-egy-2026-035",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Volodymyr Iakubenko",
+   "country": "UKR",
+   "seed": "6",
+   "winner": false,
+   "roster": [
+    "alumni-usc-volodymyr-iakubenko"
    ]
   },
   "p2": {
@@ -77788,6 +77842,81 @@
  {
   "tournament": "te-chisinau-2-challenger-2026",
   "draw": "Main Draw",
+  "round": "Quarterfinals",
+  "p1": {
+   "name": "Luka Talan Lopatic",
+   "country": "Slovenia",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-oklahoma-luka-talan-lopatic"
+   ],
+   "rank": 790,
+   "key": "Q",
+   "slot": 9
+  },
+  "p2": {
+   "name": "Jack Loge",
+   "country": "Belgium",
+   "seed": "5",
+   "winner": false,
+   "roster": [],
+   "rank": 408,
+   "slot": 15
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "6",
+    "1"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-chisinau-2-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Quarterfinals",
+  "p1": {
+   "name": "Kilian Feldbausch",
+   "country": "Switzerland",
+   "seed": "1",
+   "winner": true,
+   "roster": [],
+   "rank": 196,
+   "slot": 0
+  },
+  "p2": {
+   "name": "Kai Wehnelt",
+   "country": "Germany",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-utah-state-kai-wehnelt"
+   ],
+   "rank": 638,
+   "slot": 4
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "6",
+    "1"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-chisinau-2-challenger-2026",
+  "draw": "Main Draw",
   "round": "Round of 16",
   "p1": {
    "name": "Daniel Rincon",
@@ -77943,7 +78072,7 @@
    "name": "Luka Talan Lopatic",
    "country": "Slovenia",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-university-of-oklahoma-luka-talan-lopatic"
    ],
@@ -77960,9 +78089,22 @@
    "rank": 783,
    "slot": 11
   },
-  "winner": 0,
-  "sets": [],
-  "live": true
+  "winner": 1,
+  "sets": [
+   [
+    "4",
+    "6"
+   ],
+   [
+    "6",
+    "4"
+   ],
+   [
+    "4",
+    "0"
+   ]
+  ],
+  "live": false
  },
  {
   "tournament": "te-chisinau-2-challenger-2026",
@@ -80903,7 +81045,7 @@
    "name": "Alexander Vasilev",
    "country": "Bulgaria",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [],
    "rank": 593,
    "slot": 14
@@ -80919,9 +81061,18 @@
    "rank": 335,
    "slot": 15
   },
-  "winner": 0,
-  "sets": [],
-  "live": true
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "4",
+    "1"
+   ]
+  ],
+  "live": false
  },
  {
   "tournament": "te-hersonissos-7-challenger-2026",
