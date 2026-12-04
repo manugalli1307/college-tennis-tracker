@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T23:06:23+00:00",
+ "updated": "2026-12-04T07:35:52+00:00",
  "atp": [
   {
    "step": "challenger levels",
-   "found": 20
+   "found": 26
   },
   {
    "step": "event",
@@ -206,7 +206,7 @@
    "name": "Bogotá Challenger",
    "status": "current",
    "entries": 13,
-   "matches": 15,
+   "matches": 16,
    "data": true
   },
   {
@@ -215,7 +215,7 @@
    "name": "Chisinau 2 Challenger",
    "status": "current",
    "entries": 17,
-   "matches": 23,
+   "matches": 26,
    "data": true
   },
   {
@@ -224,7 +224,7 @@
    "name": "Soma Bay 2 Challenger",
    "status": "current",
    "entries": 11,
-   "matches": 11,
+   "matches": 14,
    "data": true
   },
   {
@@ -233,7 +233,7 @@
    "name": "Temuco Challenger",
    "status": "current",
    "entries": 15,
-   "matches": 20,
+   "matches": 24,
    "data": true
   },
   {
@@ -242,7 +242,7 @@
    "name": "Trnava Challenger",
    "status": "current",
    "entries": 10,
-   "matches": 14,
+   "matches": 16,
    "data": true
   },
   {
@@ -256,6 +256,60 @@
   },
   {
    "step": "event",
+   "id": "te-copenhagen-challenger-2026",
+   "name": "Copenhagen Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
+   "step": "event",
+   "id": "te-la-paz-challenger-2026",
+   "name": "La Paz Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
+   "step": "event",
+   "id": "te-monastir-3-challenger-2026",
+   "name": "Monastir 3 Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
+   "step": "event",
+   "id": "te-nonthaburi-3-challenger-2026",
+   "name": "Nonthaburi 3 Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
+   "step": "event",
+   "id": "te-rio-de-janeiro-challenger-2026",
+   "name": "Rio de Janeiro Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
+   "step": "event",
+   "id": "te-trnava-2-challenger-2026",
+   "name": "Trnava 2 Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
+   "step": "event",
    "id": "te-next-gen-atp-finals-2026",
    "name": "Next Gen ATP Finals ATP",
    "status": "upcoming",
@@ -265,7 +319,7 @@
   },
   {
    "step": "profiles opened",
-   "count": 1
+   "count": 87
   }
  ],
  "ranks": [
