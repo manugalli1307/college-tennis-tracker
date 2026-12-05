@@ -504,10 +504,10 @@
       col("College finalists", without(cur.final), "final"),
       col("Former players: champions", without(alu.champ), "champ"),
       col("Former players: finalists", without(alu.final), "final")]);
-    if (colHtml) html += '<div class="np-cols">' + colHtml + "</div>";
     var wins = weekWins(win);
     var extra = potwHTML(wins, items) + upsetsHTML(wins) + moversHTML() + scoreboardHTML(wins) + weekAheadHTML();
-    if (extra) html += '<div class="np-cols np-cols--extra">' + extra + "</div>";
+    // one set of balanced columns, so the sections fill the page width and sit close to the top
+    if (colHtml || extra) html += '<div class="np-cols">' + colHtml + extra + "</div>";
     var semi = cur.semi.concat(alu.semi);
     if (semi.length) {
       html += '<details class="np-brief"><summary>In brief: ' + plural(semi.length, "semifinalist") + '</summary><ul>' +

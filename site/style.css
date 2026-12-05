@@ -337,3 +337,4 @@ details.section > summary h2 { font-size: 26px; letter-spacing: 0.01em; border-t
 .tabs button[aria-selected="true"] { border-bottom-color: var(--ball); }
 .np-potw { border-color: var(--ball); }
 .stats b, .hero b { color: var(--ball); font-family: "Oswald", sans-serif; }
+.np-col { border-top: 0; padding-top: 0; }
