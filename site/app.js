@@ -1014,7 +1014,7 @@
       var best = e.rows.slice().sort(function (a, b) { return b.pts - a.pts; })[0];
       var sub = '<span class="muted">Top scorers: ' + tops.slice(0, 3).map(function (q) { return esc(q.pl.name) + " " + q.pts; }).join(" · ") + "</span><br>" +
         '<span class="muted">' + plural(tops.length, "player") + " scoring · best result: " + esc(RNAME[best.lab]) + " at " + esc(best.t.name) +
-        (tops.length > 1 && share >= 60 ? " · " + share + "% of points from one player" : tops.length >= 5 ? " · deep team effort" : "") + "</span>";
+        (tops.length > 1 && share >= 60 ? " · " + share + "% of the points are " + tops[0].pl.name + "'s" : tops.length >= 5 ? " · deep team effort" : "") + "</span>";
       return '<li class="np-rank"><span class="rank__n">' + e.pts + '</span><details><summary><a href="#/team/' + esc(e.key) + '"><strong>' + esc(e.team.school) + "</strong></a><br>" + sub + "</summary><ul class=\"plain\">" + det + "</ul></details></li>";
     }).join("") + "</ol>";
   }
