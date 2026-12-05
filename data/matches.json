@@ -58855,7 +58855,7 @@
    "name": "Thilo Behrmann",
    "country": "AUT",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -58867,19 +58867,15 @@
     "alumni-oklahoma-state-alessio-basile"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "1"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "7",
+    "6(1)"
    ]
   ],
   "live": false
@@ -59269,7 +59265,7 @@
    "name": "Oscar Weightman",
    "country": "GBR",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-usc-oscar-weightman"
    ]
@@ -59283,19 +59279,15 @@
     "alumni-vcu-maxence-bertimon"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "4"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "4"
    ]
   ],
   "live": false
@@ -59308,6 +59300,80 @@
    "name": "Amaury Raynel",
    "country": "FRA",
    "seed": "8",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Orel Kimhi",
+   "country": "ISR",
+   "seed": "2",
+   "winner": true,
+   "roster": [
+    "tennessee-orel-kimhi"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "4",
+    "6"
+   ],
+   [
+    "5",
+    "10"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-gre-2026-019",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Alejandro Garcia Carbajal",
+   "country": "ESP",
+   "seed": "6",
+   "winner": true,
+   "roster": []
+  },
+  "p2": {
+   "name": "Oscar Weightman",
+   "country": "GBR",
+   "seed": "3",
+   "winner": false,
+   "roster": [
+    "alumni-usc-oscar-weightman"
+   ]
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "3",
+    "6"
+   ],
+   [
+    "10",
+    "3"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-gre-2026-019",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Gilberto Ravasio",
+   "country": "ITA",
+   "seed": "",
    "winner": false,
    "roster": []
   },
@@ -60641,22 +60707,18 @@
    "name": "Alejandro Manzanera Pertusa",
    "country": "ESP",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "5",
+    "7"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "4",
+    "6"
    ]
   ],
   "live": false
@@ -60669,7 +60731,7 @@
    "name": "Carles Hernandez",
    "country": "ESP",
    "seed": "4",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-mississippi-state-carles-hernandez"
    ]
@@ -60680,6 +60742,43 @@
    "seed": "",
    "winner": false,
    "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "3"
+   ],
+   [
+    "3",
+    "6"
+   ],
+   [
+    "6",
+    "1"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-esp-2026-051",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Alejandro Manzanera Pertusa",
+   "country": "ESP",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Carles Hernandez",
+   "country": "ESP",
+   "seed": "4",
+   "winner": false,
+   "roster": [
+    "alumni-mississippi-state-carles-hernandez"
+   ]
   },
   "winner": 0,
   "sets": [
@@ -62505,7 +62604,7 @@
    "name": "Volodymyr Iakubenko",
    "country": "UKR",
    "seed": "6",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-usc-volodymyr-iakubenko"
    ]
@@ -62514,6 +62613,39 @@
    "name": "Artur Kukasian",
    "country": "",
    "seed": "5",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "6",
+    "3"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-egy-2026-035",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Volodymyr Iakubenko",
+   "country": "UKR",
+   "seed": "6",
+   "winner": false,
+   "roster": [
+    "alumni-usc-volodymyr-iakubenko"
+   ]
+  },
+  "p2": {
+   "name": "Aristarkh Safonov",
+   "country": "",
+   "seed": "7",
    "winner": false,
    "roster": []
   },
@@ -65328,7 +65460,7 @@
    "name": "Juan Bautista Torres",
    "country": "ARG",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -65340,19 +65472,15 @@
     "alumni-ucf-yassine-dlimi"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "2"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": false
@@ -65374,22 +65502,18 @@
    "name": "Arthur Nagel",
    "country": "FRA",
    "seed": "2",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "5",
+    "7"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "3",
+    "6"
    ]
   ],
   "live": false
@@ -78421,6 +78545,48 @@
  {
   "tournament": "te-chisinau-2-challenger-2026",
   "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Luka Talan Lopatic",
+   "country": "Slovenia",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-oklahoma-luka-talan-lopatic"
+   ],
+   "rank": 793,
+   "key": "Q",
+   "slot": 9
+  },
+  "p2": {
+   "name": "Kilian Feldbausch",
+   "country": "Switzerland",
+   "seed": "1",
+   "winner": false,
+   "roster": [],
+   "rank": 196,
+   "slot": 0
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "0",
+    "6"
+   ],
+   [
+    "7",
+    "6(5)"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-chisinau-2-challenger-2026",
+  "draw": "Main Draw",
   "round": "Quarterfinals",
   "p1": {
    "name": "Thomas Faurel",
@@ -79517,6 +79683,43 @@
  {
   "tournament": "te-soma-bay-2-challenger-2026",
   "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Filip Misolic",
+   "country": "Austria",
+   "seed": "",
+   "winner": true,
+   "roster": [],
+   "rank": 554,
+   "slot": 27
+  },
+  "p2": {
+   "name": "Peter Makk",
+   "country": "Hungary",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-usc-peter-makk"
+   ],
+   "rank": 515,
+   "slot": 18
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "6",
+    "1"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-soma-bay-2-challenger-2026",
+  "draw": "Main Draw",
   "round": "Quarterfinals",
   "p1": {
    "name": "Peter Makk",
@@ -80083,6 +80286,43 @@
    [
     "6",
     "3"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-temuco-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Federico Agustin Gomez",
+   "country": "Argentina",
+   "seed": "1",
+   "winner": true,
+   "roster": [
+    "alumni-louisville-federico-agustin-gomez"
+   ],
+   "rank": 228,
+   "slot": 0
+  },
+  "p2": {
+   "name": "Gonzalo Villanueva",
+   "country": "Argentina",
+   "seed": "4",
+   "winner": false,
+   "roster": [],
+   "rank": 333,
+   "slot": 8
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "7",
+    "6(4)"
    ]
   ],
   "live": false
@@ -81043,6 +81283,89 @@
  {
   "tournament": "te-trnava-challenger-2026",
   "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Gavin Young",
+   "country": "USA",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-michigan-gavin-young"
+   ],
+   "rank": 536,
+   "key": "Q",
+   "slot": 3
+  },
+  "p2": {
+   "name": "Ivan Ivanov",
+   "country": "Bulgaria",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-washburn-ivan-ivanov"
+   ],
+   "rank": null,
+   "slot": 11
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "1"
+   ],
+   [
+    "6",
+    "3"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-trnava-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Lui Maxted",
+   "country": "Great Britain",
+   "seed": "5",
+   "winner": true,
+   "roster": [
+    "alumni-tcu-lui-maxted"
+   ],
+   "rank": 394,
+   "slot": 16
+  },
+  "p2": {
+   "name": "Robin Catry",
+   "country": "France",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-nc-state-robin-catry"
+   ],
+   "rank": 621,
+   "slot": 30
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "4",
+    "6"
+   ],
+   [
+    "7",
+    "5"
+   ],
+   [
+    "6",
+    "3"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-trnava-challenger-2026",
+  "draw": "Main Draw",
   "round": "Quarterfinals",
   "p1": {
    "name": "Ivan Ivanov",
@@ -81782,6 +82105,199 @@
    [
     "6",
     "1"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-hersonissos-7-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Ryan Peniston",
+   "country": "Great Britain",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-memphis-ryan-peniston"
+   ],
+   "rank": 1226,
+   "slot": 9
+  },
+  "p2": {
+   "name": "Philip Henning",
+   "country": "RSA",
+   "seed": "1",
+   "winner": false,
+   "roster": [
+    "alumni-university-of-georgia-philip-henning"
+   ],
+   "rank": 240,
+   "slot": 0
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "3"
+   ],
+   [
+    "6",
+    "2"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-hersonissos-7-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Mees Rottgering",
+   "country": "Netherlands",
+   "seed": "4",
+   "winner": true,
+   "roster": [
+    "alumni-wake-forest-mees-rottgering"
+   ],
+   "rank": 299,
+   "slot": 23
+  },
+  "p2": {
+   "name": "Sergey Fomin",
+   "country": "Uzbekistan",
+   "seed": "",
+   "winner": false,
+   "roster": [],
+   "rank": 401,
+   "slot": 30
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "1"
+   ],
+   [
+    "6",
+    "3"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-hersonissos-7-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Quarterfinals",
+  "p1": {
+   "name": "Philip Henning",
+   "country": "RSA",
+   "seed": "1",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-georgia-philip-henning"
+   ],
+   "rank": 240,
+   "slot": 0
+  },
+  "p2": {
+   "name": "Alejo Sanchez Quilez",
+   "country": "Spain",
+   "seed": "5",
+   "winner": false,
+   "roster": [],
+   "rank": 308,
+   "slot": 7
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "3",
+    "6"
+   ],
+   [
+    "6",
+    "4"
+   ],
+   [
+    "7",
+    "6(5)"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-hersonissos-7-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Quarterfinals",
+  "p1": {
+   "name": "Ryan Peniston",
+   "country": "Great Britain",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-memphis-ryan-peniston"
+   ],
+   "rank": 1226,
+   "slot": 9
+  },
+  "p2": {
+   "name": "Oleksii Krutykh",
+   "country": "Ukraine",
+   "seed": "",
+   "winner": false,
+   "roster": [],
+   "rank": 409,
+   "slot": 12
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "3"
+   ],
+   [
+    "6",
+    "4"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-hersonissos-7-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Quarterfinals",
+  "p1": {
+   "name": "Mees Rottgering",
+   "country": "Netherlands",
+   "seed": "4",
+   "winner": true,
+   "roster": [
+    "alumni-wake-forest-mees-rottgering"
+   ],
+   "rank": 299,
+   "slot": 23
+  },
+  "p2": {
+   "name": "Ioannis Xilas",
+   "country": "Greece",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-wake-forest-ioannis-xilas"
+   ],
+   "rank": 533,
+   "slot": 17
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "7",
+    "5"
    ]
   ],
   "live": false

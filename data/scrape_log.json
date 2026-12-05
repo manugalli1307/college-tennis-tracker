@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:10:42+00:00",
+ "updated": "2026-12-05T19:31:29+00:00",
  "atp": [
   {
    "step": "challenger levels",
@@ -215,7 +215,7 @@
    "name": "Chisinau 2 Challenger",
    "status": "current",
    "entries": 17,
-   "matches": 29,
+   "matches": 30,
    "data": true
   },
   {
@@ -224,7 +224,7 @@
    "name": "Soma Bay 2 Challenger",
    "status": "current",
    "entries": 11,
-   "matches": 15,
+   "matches": 16,
    "data": true
   },
   {
@@ -233,7 +233,7 @@
    "name": "Temuco Challenger",
    "status": "current",
    "entries": 15,
-   "matches": 26,
+   "matches": 27,
    "data": true
   },
   {
@@ -242,7 +242,7 @@
    "name": "Trnava Challenger",
    "status": "current",
    "entries": 10,
-   "matches": 20,
+   "matches": 22,
    "data": true
   },
   {
@@ -251,7 +251,7 @@
    "name": "Hersonissos 7 Challenger",
    "status": "current",
    "entries": 10,
-   "matches": 16,
+   "matches": 21,
    "data": true
   },
   {
@@ -259,9 +259,9 @@
    "id": "te-copenhagen-challenger-2026",
    "name": "Copenhagen Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 25,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
@@ -277,18 +277,18 @@
    "id": "te-monastir-3-challenger-2026",
    "name": "Monastir 3 Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 11,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
    "id": "te-nonthaburi-3-challenger-2026",
    "name": "Nonthaburi 3 Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 7,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
@@ -304,9 +304,9 @@
    "id": "te-trnava-2-challenger-2026",
    "name": "Trnava 2 Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 15,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
@@ -319,7 +319,7 @@
   },
   {
    "step": "profiles opened",
-   "count": 72
+   "count": 18
   }
  ],
  "ranks": [
