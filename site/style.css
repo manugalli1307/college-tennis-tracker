@@ -47,7 +47,7 @@ a { color: inherit; }
 }
 .brand__ball::before { left: -16px; }
 .brand__ball::after { right: -16px; }
-.brand__name { font-stretch: 62%; font-weight: 800; font-size: 19px; line-height: 1; letter-spacing: 0.01em; }
+.brand__name { font-family: "Oswald", "Archivo", sans-serif; text-transform: uppercase; font-weight: 600; font-size: 19px; line-height: 1.02; letter-spacing: 0.02em; }
 .nav { display: flex; gap: 4px; }
 .nav a { text-decoration: none; padding: 8px 12px; font-weight: 600; font-size: 15px; border-bottom: 3px solid transparent; }
 .nav a:hover { border-bottom-color: rgba(234, 240, 244, 0.45); }
