@@ -17,6 +17,7 @@ BASE = "https://www.tennisexplorer.com"
 LOG = []
 MAX_PER_RUN = 400          # first fill takes two runs, then it is only the weekly refresh
 REFRESH_DAYS = 7
+MAX_BEST_PER_RUN = 120     # career-high lookups per run (one player page each, once per player)
 
 
 def toks(s):
@@ -100,11 +101,40 @@ def lookup(page, players, cache, ranks_out, today=None):
         time.sleep(0.4)
     print(f"Ranking lookup: searched {done}, matched {found}.")
     LOG.append({"step": "rank lookup", "searched": done, "matched": found})
+    # career high: read once from the player page ("Current/Highest rank - singles: 153. / 120."), then kept up to date
+    # from the weekly current rank. A failed read is retried a few times, then given up on.
+    got = tried = 0
+    for p in players:
+        c = cache.get(p["id"])
+        if not c or not c.get("found") or not c.get("slug") or c.get("best") or c.get("best_tries", 0) >= 3:
+            continue
+        if tried >= MAX_BEST_PER_RUN:
+            break
+        tried += 1
+        c["best_tries"] = c.get("best_tries", 0) + 1
+        try:
+            page.goto(f"{BASE}/player/{c['slug']}/", timeout=45000, wait_until="domcontentloaded")
+            page.wait_for_selector("table.plDetail, h3", state="attached", timeout=15000)
+            text = BeautifulSoup(page.content(), "html.parser").get_text(" ", strip=True)
+            m = re.search(r"Current/Highest rank - singles:\s*(\d+)\.?\s*(?:/\s*(\d+)\.?)?", text)
+            if m:
+                hi = int(m.group(2)) if m.group(2) else int(m.group(1))
+                c["best"] = min(hi, c["rank"]) if c.get("rank") else hi
+                got += 1
+        except Exception as e:
+            LOG.append({"step": "best rank", "player": p["name"], "error": str(e)[:100]})
+        time.sleep(0.4)
+    print(f"Career highs: tried {tried}, read {got}.")
+    LOG.append({"step": "career high", "tried": tried, "read": got})
     for p in players:
         c = cache.get(p["id"])
         if not c or not c.get("found"):
             continue
+        if c.get("best") and c.get("rank") and c["rank"] < c["best"]:
+            c["best"] = c["rank"]          # a new career high since the page was read
         info = {"country": c.get("country", ""), "asof": c.get("asof", "")}
+        if c.get("best"):
+            info["best"] = c["best"]
         if c.get("rank"):
             info["rank"] = c["rank"]
         else:
