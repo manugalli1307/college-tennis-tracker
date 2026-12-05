@@ -323,6 +323,17 @@ details.rnd > summary { cursor: pointer; font-weight: 800; padding: 6px 0; }
 @media (min-width: 640px) { .rank-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(15, auto); } }
 @media (min-width: 960px) { .rank-grid { grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(10, auto); } }
 
-/* Night Match accents */
+
+/* Night Match accents: ball-yellow bars, headings and numbers */
+.hl { color: var(--ball); }
 .rank__n { color: var(--ball); font-family: "Oswald", sans-serif; }
-.hero h1 span, h1 em { color: var(--ball); font-style: normal; }
+main h2, .np-sec {
+  font-family: "Oswald", sans-serif; font-weight: 600; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--ball); border-top: 3px solid var(--ball); padding-top: 10px; margin-bottom: 14px;
+}
+details.section > summary h2 { font-size: 26px; letter-spacing: 0.01em; border-top: 0; padding-top: 0; color: var(--ink); }
+.record b { color: var(--ball); font-family: "Oswald", sans-serif; font-size: 44px; }
+.chips button[aria-pressed="true"] { background: var(--ball); border-color: var(--ball); color: var(--ball-ink); }
+.tabs button[aria-selected="true"] { border-bottom-color: var(--ball); }
+.np-potw { border-color: var(--ball); }
+.stats b, .hero b { color: var(--ball); font-family: "Oswald", sans-serif; }

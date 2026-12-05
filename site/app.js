@@ -484,7 +484,7 @@
     var cur = { champ: split(items.champ, false), final: split(items.final, false), semi: split(items.semi, false) },
       alu = { champ: split(items.champ, true), final: split(items.final, true), semi: split(items.semi, true) };
     var html = '<header class="np-mast"><p class="np-mast__top"><span>Weekly edition</span><span>' + d(win.start) + " – " + d(win.end) + "</span></p>" +
-      '<h1 class="np-title">College Tennis Headlines</h1><p class="np-mast__sub">Titles and finals won by college players, current and former, at ITF, Challenger and ATP events · ' +
+      '<h1 class="np-title">College Tennis <span class="hl">Headlines</span></h1><p class="np-mast__sub">Titles and finals won by college players, current and former, at ITF, Challenger and ATP events · ' +
       '<a href="#/week">See the results →</a></p></header>';
     var lead = cur.champ[0] || alu.champ[0] || cur.final[0] || alu.final[0] || null, leadKind = cur.champ[0] || alu.champ[0] ? "champ" : "final";
     function without(list) { return list.filter(function (x) { return x !== lead; }); }
@@ -533,7 +533,7 @@
     }
     var live = cur.reduce(function (n, t) { return n + curCount(t); }, 0);
     var upc = nxt.reduce(function (n, t) { return n + curCount(t); }, 0);
-    var html = '<section class="hero"><h1>Top college players,<br>pro tournaments</h1>' +
+    var html = '<section class="hero"><h1>Top college players,<br><span class="hl">pro tournaments</span></h1>' +
       '<p class="lede">Men from the top 30 Division I teams, plus other college players who hold an ATP ranking, at ITF M15 and M25 events, ATP Challengers and the ATP Tour: who is playing now, who is entered next, and how they did.</p>' +
       '<div class="hero__count"><span><b>' + live + "</b>in events now</span><span><b>" + upc + "</b>entered in upcoming events</span><span><b>" +
       DATA.players.length + "</b>players on " + teamList().length + " teams</span></div></section>";
@@ -1023,14 +1023,14 @@
   function pageRanking() {
     if (rankView === "team" && !hasPoints()) rankView = "current";
     if (rankView === "team") {
-      app.innerHTML = "<h1>College rankings</h1>" + rankChips() + teamRankingHTML();
+      app.innerHTML = "<h1>College <span class=\"hl\">rankings</span></h1>" + rankChips() + teamRankingHTML();
       bindRankChips(); return;
     }
     var base = rankView === "alumni" ? DATA.alumniAll : DATA.players;
     var list = base.map(function (p) { return { p: p, r: DATA.ranks[p.id] }; })
       .filter(function (x) { return x.r && x.r.rank; })
       .sort(function (a, b) { return a.r.rank - b.r.rank; });
-    var html = "<h1>College rankings</h1><p class=\"lede\">Players by current ATP singles ranking. Only players we have seen in Challenger or ATP events so far have a ranking here; more fill in as the season goes.</p>" +
+    var html = "<h1>College <span class=\"hl\">rankings</span></h1><p class=\"lede\">Players by current ATP singles ranking. Only players we have seen in Challenger or ATP events so far have a ranking here; more fill in as the season goes.</p>" +
       rankChips();
     html += list.length ? '<ol class="rank">' + list.map(function (x) {
       return '<li><span class="rank__n">#' + esc(x.r.rank) + '</span><a href="#/player/' + esc(x.p.id) + '"><strong>' + esc(x.p.name) +
