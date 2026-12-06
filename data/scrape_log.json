@@ -1,78 +1,9 @@
 {
- "updated": "2026-12-05T19:31:29+00:00",
+ "updated": "2026-12-06T02:37:53+00:00",
  "atp": [
   {
    "step": "challenger levels",
    "found": 26
-  },
-  {
-   "step": "event",
-   "id": "te-masters-cup-atp-2026",
-   "name": "Masters Cup ATP ATP",
-   "status": "past",
-   "entries": 0,
-   "matches": 6,
-   "data": true
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "daniil medvedev appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "carlos alcaraz appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "flavio cobolli appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "alexander zverev appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "arthur fils appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "ben shelton appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "rafael jodar appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "flavio cobolli appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "carlos alcaraz appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "daniil medvedev appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "alexander zverev appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-masters-cup-atp-2026",
-   "problem": "ben shelton appears twice in Round"
   },
   {
    "step": "event",
@@ -319,7 +250,7 @@
   },
   {
    "step": "profiles opened",
-   "count": 18
+   "count": 89
   }
  ],
  "ranks": [
@@ -327,6 +258,11 @@
    "step": "rank lookup",
    "searched": 0,
    "matched": 0
+  },
+  {
+   "step": "career high",
+   "tried": 120,
+   "read": 82
   }
  ]
 }
