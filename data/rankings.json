@@ -13,7 +13,8 @@
  "pepperdine-edward-winter": {
   "rank": 398,
   "asof": "2026-11-30",
-  "country": "Australia"
+  "country": "Australia",
+  "best": 338
  },
  "tcu-duncan-chan": {
   "rank": 600,
@@ -24,7 +25,8 @@
  "ucla-spencer-johnson": {
   "rank": 411,
   "asof": "2026-11-30",
-  "country": "USA"
+  "country": "USA",
+  "best": 406
  },
  "lsu-daniil-ostapenkov": {
   "rank": 512,
@@ -926,22 +928,26 @@
  "university-of-south-carolina-charlie-swaine": {
   "country": "Great Britain",
   "asof": "2026-11-30",
-  "rank": 1759
+  "rank": 1759,
+  "best": 1728
  },
  "university-of-south-carolina-antonin-witz": {
   "country": "France",
   "asof": "2026-11-30",
-  "rank": 1455
+  "rank": 1455,
+  "best": 1448
  },
  "stanford-nathan-barki": {
   "country": "Indonesia",
   "asof": "2026-11-30",
-  "rank": 1382
+  "rank": 1382,
+  "best": 1344
  },
  "stanford-gus-grumet": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 1462
+  "rank": 1462,
+  "best": 1366
  },
  "stanford-kyle-kang": {
   "country": "USA",
@@ -951,7 +957,8 @@
  "stanford-ronit-karki": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 894
+  "rank": 894,
+  "best": 879
  },
  "stanford-mark-krupkin": {
   "country": "USA",
@@ -961,7 +968,8 @@
  "stanford-jagger-leach": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 1512
+  "rank": 1512,
+  "best": 1242
  },
  "stanford-hudson-rivera": {
   "country": "USA",
@@ -976,57 +984,68 @@
  "university-of-san-diego-manvydas-balciunas": {
   "country": "Netherlands",
   "asof": "2026-11-30",
-  "rank": 1547
+  "rank": 1547,
+  "best": 1192
  },
  "university-of-san-diego-adrien-berrut": {
   "country": "Switzerland",
   "asof": "2026-11-30",
-  "rank": 2100
+  "rank": 2100,
+  "best": 1752
  },
  "university-of-san-diego-stian-klaassen": {
   "country": "Netherlands",
   "asof": "2026-11-30",
-  "rank": 1304
+  "rank": 1304,
+  "best": 1068
  },
  "university-of-san-diego-vincent-marysko": {
   "country": "Germany",
   "asof": "2026-11-30",
-  "rank": 1006
+  "rank": 1006,
+  "best": 711
  },
  "university-of-san-diego-neo-niedner": {
   "country": "Germany",
   "asof": "2026-11-30",
-  "rank": 1352
+  "rank": 1352,
+  "best": 1336
  },
  "university-of-san-diego-lambert-ruland": {
   "country": "Germany",
   "asof": "2026-11-30",
-  "rank": 1338
+  "rank": 1338,
+  "best": 1312
  },
  "university-of-san-diego-oliver-tarvet": {
   "country": "Great Britain",
   "asof": "2026-11-30",
-  "rank": 211
+  "rank": 211,
+  "best": 209
  },
  "university-of-san-diego-luc-wieland": {
   "country": "Switzerland",
   "asof": "2026-11-30",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1994
  },
  "michigan-state-taym-alazmeh": {
   "country": "Germany",
   "asof": "2026-11-30",
-  "rank": 1473
+  "rank": 1473,
+  "best": 946
  },
  "michigan-state-danial-rakhmatullayev": {
   "country": "Kazakhstan",
   "asof": "2026-11-30",
-  "rank": 2011
+  "rank": 2011,
+  "best": 2007
  },
  "michigan-state-mitchell-sheldon": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 1339
+  "rank": 1339,
+  "best": 1320
  },
  "ucla-cassius-chinlund": {
   "country": "USA",
@@ -1046,17 +1065,20 @@
  "ucla-rudy-quan": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 1644
+  "rank": 1644,
+  "best": 666
  },
  "ucla-bengt-reinhard": {
   "country": "Germany",
   "asof": "2026-11-30",
-  "rank": 1771
+  "rank": 1771,
+  "best": 1524
  },
  "ucla-emon-van-loben-sels": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 1565
+  "rank": 1565,
+  "best": 836
  },
  "ucla-gianluca-ballotta": {
   "country": "Peru",
@@ -1066,22 +1088,26 @@
  "ucla-aadarsh-tripathi": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 2177
+  "rank": 2177,
+  "best": 1450
  },
  "usc-andrin-casanova": {
   "country": "Switzerland",
   "asof": "2026-11-30",
-  "rank": 1535
+  "rank": 1535,
+  "best": 955
  },
  "usc-connor-church": {
   "country": "Canada",
   "asof": "2026-11-30",
-  "rank": 1622
+  "rank": 1622,
+  "best": 1575
  },
  "usc-branko-djuric": {
   "country": "Serbia",
   "asof": "2026-11-30",
-  "rank": 455
+  "rank": 455,
+  "best": 448
  },
  "usc-niels-hoffmann": {
   "country": "USA",
@@ -1111,32 +1137,38 @@
  "usc-nathan-trouve": {
   "country": "France",
   "asof": "2026-11-30",
-  "rank": 1739
+  "rank": 1739,
+  "best": 1294
  },
  "pepperdine-david-fix": {
   "country": "Germany",
   "asof": "2026-11-30",
-  "rank": 1355
+  "rank": 1355,
+  "best": 960
  },
  "pepperdine-photos-photiades": {
   "country": "Cyprus",
   "asof": "2026-11-30",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1488
  },
  "pepperdine-aleksa-pisaric": {
   "country": "Serbia",
   "asof": "2026-11-30",
-  "rank": 1297
+  "rank": 1297,
+  "best": 962
  },
  "pepperdine-lasse-poertner": {
   "country": "Germany",
   "asof": "2026-11-30",
-  "rank": 1390
+  "rank": 1390,
+  "best": 853
  },
  "pepperdine-gustavo-ribeiro-de-almeida": {
   "country": "Brazil",
   "asof": "2026-11-30",
-  "rank": 808
+  "rank": 808,
+  "best": 673
  },
  "pepperdine-hugh-winter": {
   "country": "Australia",
@@ -1151,17 +1183,20 @@
  "university-of-florida-kevin-edengren": {
   "country": "Sweden",
   "asof": "2026-11-30",
-  "rank": 1158
+  "rank": 1158,
+  "best": 1152
  },
  "university-of-florida-ty-host": {
   "country": "Australia",
   "asof": "2026-11-30",
-  "rank": 1275
+  "rank": 1275,
+  "best": 1275
  },
  "university-of-florida-henry-jefferson": {
   "country": "Great Britain",
   "asof": "2026-11-30",
-  "rank": 1430
+  "rank": 1430,
+  "best": 1425
  },
  "university-of-florida-jeremy-jin": {
   "country": "Australia",
@@ -1171,32 +1206,38 @@
  "university-of-florida-roman-sancilio": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 1536
+  "rank": 1536,
+  "best": 1536
  },
  "university-of-florida-andreas-timini": {
   "country": "Cyprus",
   "asof": "2026-11-30",
-  "rank": 1461
+  "rank": 1461,
+  "best": 1063
  },
  "university-of-florida-alaa-trifi": {
   "country": "Tunisia",
   "asof": "2026-11-30",
-  "rank": 890
+  "rank": 890,
+  "best": 853
  },
  "vanderbilt-hugo-coquelin": {
   "country": "Great Britain",
   "asof": "2026-11-30",
-  "rank": 1298
+  "rank": 1298,
+  "best": 1107
  },
  "vanderbilt-hwang-donghyun": {
   "country": "South Korea",
   "asof": "2026-11-30",
-  "rank": 1532
+  "rank": 1532,
+  "best": 1505
  },
  "vanderbilt-pablo-martinez-gomez": {
   "country": "Spain",
   "asof": "2026-11-30",
-  "rank": 705
+  "rank": 705,
+  "best": 538
  },
  "vanderbilt-leonardo-ljubicic": {
   "country": "Croatia",
@@ -1206,27 +1247,32 @@
  "vanderbilt-danil-panarin": {
   "country": "Russia",
   "asof": "2026-11-30",
-  "rank": 1925
+  "rank": 1925,
+  "best": 1099
  },
  "vanderbilt-hoyoung-roh": {
   "country": "South Korea",
   "asof": "2026-11-30",
-  "rank": 790
+  "rank": 790,
+  "best": 692
  },
  "vanderbilt-roshan-santhosh": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 2177
+  "rank": 2177,
+  "best": 2086
  },
  "vanderbilt-jack-satterfield": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 1388
+  "rank": 1388,
+  "best": 1274
  },
  "university-of-notre-dame-jonas-kucera": {
   "country": "Czech Republic",
   "asof": "2026-11-30",
-  "rank": 1436
+  "rank": 1436,
+  "best": 1241
  },
  "university-of-notre-dame-nolan-balthazor": {
   "country": "USA",
@@ -1261,7 +1307,8 @@
  "auburn-tyler-bowers": {
   "country": "USA",
   "asof": "2026-11-30",
-  "rank": 1525
+  "rank": 1525,
+  "best": 1489
  },
  "auburn-alvaro-jimenez": {
   "country": "Spain",
@@ -1276,12 +1323,14 @@
  "auburn-duje-markovina": {
   "country": "Croatia",
   "asof": "2026-11-30",
-  "rank": 1015
+  "rank": 1015,
+  "best": 986
  },
  "auburn-patrik-munkhammar": {
   "country": "Sweden",
   "asof": "2026-11-30",
-  "rank": 1538
+  "rank": 1538,
+  "best": 1259
  },
  "cornell-tudor-braicu": {
   "country": "Germany",
@@ -1291,7 +1340,8 @@
  "cornell-david-cristian-carteputreda": {
   "country": "Romania",
   "asof": "2026-11-30",
-  "rank": 2100
+  "rank": 2100,
+  "best": 1799
  },
  "cornell-jack-casciato": {
   "country": "USA",
@@ -1301,7 +1351,8 @@
  "cornell-rodrigo-fernandes": {
   "country": "Portugal",
   "asof": "2026-11-30",
-  "rank": 863
+  "rank": 863,
+  "best": 861
  },
  "cornell-nathan-gold": {
   "country": "USA",
@@ -1316,7 +1367,8 @@
  "cornell-cezar-papoe": {
   "country": "Romania",
   "asof": "2026-11-30",
-  "rank": 1005
+  "rank": 1005,
+  "best": 987
  },
  "cornell-rethin-pranav-senthil-kumar": {
   "country": "India",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:37:53+00:00",
+ "updated": "2026-12-06T19:31:43+00:00",
  "atp": [
   {
    "step": "challenger levels",
@@ -146,7 +146,7 @@
    "name": "Chisinau 2 Challenger",
    "status": "current",
    "entries": 17,
-   "matches": 30,
+   "matches": 31,
    "data": true
   },
   {
@@ -164,7 +164,7 @@
    "name": "Temuco Challenger",
    "status": "current",
    "entries": 15,
-   "matches": 27,
+   "matches": 28,
    "data": true
   },
   {
@@ -173,7 +173,7 @@
    "name": "Trnava Challenger",
    "status": "current",
    "entries": 10,
-   "matches": 22,
+   "matches": 23,
    "data": true
   },
   {
@@ -182,7 +182,7 @@
    "name": "Hersonissos 7 Challenger",
    "status": "current",
    "entries": 10,
-   "matches": 21,
+   "matches": 22,
    "data": true
   },
   {
@@ -199,9 +199,9 @@
    "id": "te-la-paz-challenger-2026",
    "name": "La Paz Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 13,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
@@ -226,9 +226,9 @@
    "id": "te-rio-de-janeiro-challenger-2026",
    "name": "Rio de Janeiro Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 4,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
@@ -250,7 +250,7 @@
   },
   {
    "step": "profiles opened",
-   "count": 89
+   "count": 6
   }
  ],
  "ranks": [
@@ -262,7 +262,7 @@
   {
    "step": "career high",
    "tried": 120,
-   "read": 82
+   "read": 52
   }
  ]
 }
