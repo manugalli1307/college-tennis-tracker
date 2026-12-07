@@ -1240,14 +1240,6 @@
   "hometown": "Arnsberg, Germany"
  },
  {
-  "id": "university-of-san-diego-oliver-tarvet",
-  "name": "Oliver Tarvet",
-  "school": "University of San Diego",
-  "team_rank": "17",
-  "class": "Senior",
-  "hometown": "St. Albans, England"
- },
- {
   "id": "university-of-san-diego-luc-wieland",
   "name": "Luc Wieland",
   "school": "University of San Diego",
@@ -8526,5 +8518,17 @@
   "grad": "",
   "last_season": "2026-27",
   "colleges": "Wake Forest 2026"
+ },
+ {
+  "id": "alumni-university-of-san-diego-oliver-tarvet",
+  "name": "Oliver Tarvet",
+  "school": "University of San Diego",
+  "team_rank": "",
+  "class": "Sr.",
+  "hometown": "St. Albans, England",
+  "alumni": true,
+  "grad": "",
+  "last_season": "2025-26",
+  "colleges": "San Diego"
  }
 ]

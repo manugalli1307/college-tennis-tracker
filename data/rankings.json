@@ -1017,12 +1017,6 @@
   "rank": 1338,
   "best": 1312
  },
- "university-of-san-diego-oliver-tarvet": {
-  "country": "Great Britain",
-  "asof": "2026-12-07",
-  "rank": 211,
-  "best": 209
- },
  "university-of-san-diego-luc-wieland": {
   "country": "Switzerland",
   "asof": "2026-12-07",
@@ -1373,7 +1367,8 @@
  "cornell-rethin-pranav-senthil-kumar": {
   "country": "India",
   "asof": "2026-12-07",
-  "rank": 998
+  "rank": 998,
+  "best": 992
  },
  "cornell-eric-verdes": {
   "country": "Romania",
@@ -3069,7 +3064,9 @@
  "alumni-ucla-mackenzie-mcdonald": {
   "country": "USA",
   "asof": "2026-12-07",
-  "rank": 270
+  "rank": 270,
+  "height": 178,
+  "weight": 73
  },
  "alumni-university-of-florida-abdullah-shelbayh": {
   "country": "",
@@ -4315,5 +4312,10 @@
   "rank": 516,
   "country": "Romania",
   "asof": "2026-12-07"
+ },
+ "alumni-university-of-san-diego-oliver-tarvet": {
+  "rank": 211,
+  "country": "Great Britain",
+  "asof": "2026-12-06"
  }
 }
