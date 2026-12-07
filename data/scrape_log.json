@@ -1,72 +1,9 @@
 {
- "updated": "2026-12-06T19:31:43+00:00",
+ "updated": "2026-12-07T02:51:57+00:00",
  "atp": [
   {
    "step": "challenger levels",
-   "found": 26
-  },
-  {
-   "step": "event",
-   "id": "te-champaign-challenger-2026",
-   "name": "Champaign Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 45,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-drummondville-challenger-2026",
-   "name": "Drummondville Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 44,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-helsinki-challenger-2026",
-   "name": "Helsinki Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 26,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-kobe-challenger-2026",
-   "name": "Kobe Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 9,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-metz-challenger-2026",
-   "name": "Metz Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 15,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-montevideo-challenger-2026",
-   "name": "Montevideo Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 7,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-sydney-challenger-2026",
-   "name": "Sydney Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 32,
-   "data": true
+   "found": 19
   },
   {
    "step": "event",
@@ -135,8 +72,8 @@
    "step": "event",
    "id": "te-bogota-challenger-2026",
    "name": "Bogotá Challenger",
-   "status": "current",
-   "entries": 13,
+   "status": "past",
+   "entries": 0,
    "matches": 16,
    "data": true
   },
@@ -144,8 +81,8 @@
    "step": "event",
    "id": "te-chisinau-2-challenger-2026",
    "name": "Chisinau 2 Challenger",
-   "status": "current",
-   "entries": 17,
+   "status": "past",
+   "entries": 0,
    "matches": 31,
    "data": true
   },
@@ -153,8 +90,8 @@
    "step": "event",
    "id": "te-soma-bay-2-challenger-2026",
    "name": "Soma Bay 2 Challenger",
-   "status": "current",
-   "entries": 11,
+   "status": "past",
+   "entries": 0,
    "matches": 16,
    "data": true
   },
@@ -162,8 +99,8 @@
    "step": "event",
    "id": "te-temuco-challenger-2026",
    "name": "Temuco Challenger",
-   "status": "current",
-   "entries": 15,
+   "status": "past",
+   "entries": 0,
    "matches": 28,
    "data": true
   },
@@ -171,8 +108,8 @@
    "step": "event",
    "id": "te-trnava-challenger-2026",
    "name": "Trnava Challenger",
-   "status": "current",
-   "entries": 10,
+   "status": "past",
+   "entries": 0,
    "matches": 23,
    "data": true
   },
@@ -189,43 +126,43 @@
    "step": "event",
    "id": "te-copenhagen-challenger-2026",
    "name": "Copenhagen Challenger",
-   "status": "upcoming",
-   "entries": 25,
-   "matches": 0,
+   "status": "current",
+   "entries": 24,
+   "matches": 9,
    "data": true
   },
   {
    "step": "event",
    "id": "te-la-paz-challenger-2026",
    "name": "La Paz Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 13,
-   "matches": 0,
+   "matches": 2,
    "data": true
   },
   {
    "step": "event",
    "id": "te-monastir-3-challenger-2026",
    "name": "Monastir 3 Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 11,
-   "matches": 0,
+   "matches": 6,
    "data": true
   },
   {
    "step": "event",
    "id": "te-nonthaburi-3-challenger-2026",
    "name": "Nonthaburi 3 Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 7,
-   "matches": 0,
+   "matches": 2,
    "data": true
   },
   {
    "step": "event",
    "id": "te-rio-de-janeiro-challenger-2026",
    "name": "Rio de Janeiro Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 4,
    "matches": 0,
    "data": true
@@ -234,9 +171,9 @@
    "step": "event",
    "id": "te-trnava-2-challenger-2026",
    "name": "Trnava 2 Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 15,
-   "matches": 0,
+   "matches": 6,
    "data": true
   },
   {
@@ -250,19 +187,19 @@
   },
   {
    "step": "profiles opened",
-   "count": 6
+   "count": 97
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
-   "searched": 0,
-   "matched": 0
+   "searched": 400,
+   "matched": 356
   },
   {
    "step": "career high",
    "tried": 120,
-   "read": 52
+   "read": 82
   }
  ]
 }
