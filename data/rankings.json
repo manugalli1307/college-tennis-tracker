@@ -96,7 +96,8 @@
  "alumni-stanford-nishesh-basavareddy": {
   "rank": 109,
   "asof": "2026-12-07",
-  "country": "USA"
+  "country": "USA",
+  "best": 99
  },
  "alumni-university-of-texas-at-austin-gilles-arnaud-bailly": {
   "rank": 400,
@@ -106,7 +107,8 @@
  "alumni-baylor-university-matias-soto": {
   "rank": 251,
   "asof": "2026-12-07",
-  "country": "Chile"
+  "country": "Chile",
+  "best": 237
  },
  "alumni-university-of-florida-lorenzo-claverie": {
   "rank": 625,
@@ -124,7 +126,8 @@
   "asof": "2026-12-07",
   "height": 188,
   "weight": 82,
-  "country": "USA"
+  "country": "USA",
+  "best": 33
  },
  "alumni-tcu-sander-jong": {
   "rank": 403,
@@ -141,7 +144,8 @@
  "alumni-university-of-texas-at-austin-timo-legout": {
   "rank": 297,
   "asof": "2026-12-07",
-  "country": "France"
+  "country": "France",
+  "best": 294
  },
  "alumni-tcu-cosme-rolland-de-ravel": {
   "rank": 565,
@@ -156,7 +160,8 @@
  "alumni-nc-state-braden-shick": {
   "rank": 216,
   "asof": "2026-12-07",
-  "country": "USA"
+  "country": "USA",
+  "best": 202
  },
  "alumni-university-of-texas-at-austin-sebastian-gorzny": {
   "rank": 265,
@@ -166,7 +171,8 @@
  "alumni-university-of-arizona-colton-smith": {
   "rank": 219,
   "asof": "2026-12-07",
-  "country": "USA"
+  "country": "USA",
+  "best": 133
  },
  "alumni-michigan-state-ozan-baris": {
   "rank": 393,
@@ -181,43 +187,50 @@
  "alumni-university-of-arizona-jay-friend": {
   "rank": 236,
   "asof": "2026-12-07",
-  "country": "Japan"
+  "country": "Japan",
+  "best": 233
  },
  "alumni-stanford-tristan-boyer": {
   "rank": 191,
   "asof": "2026-12-07",
-  "country": "USA"
+  "country": "USA",
+  "best": 106
  },
  "alumni-wake-forest-borna-gojo": {
   "rank": 124,
   "asof": "2026-12-07",
   "height": 196,
   "weight": 90,
-  "country": "Croatia"
+  "country": "Croatia",
+  "best": 72
  },
  "alumni-tcu-cameron-norrie": {
   "rank": 52,
   "asof": "2026-12-07",
   "height": 188,
   "weight": 82,
-  "country": "Great Britain"
+  "country": "Great Britain",
+  "best": 8
  },
  "alumni-stanford-arthur-fery": {
   "rank": 34,
   "asof": "2026-12-07",
-  "country": "Great Britain"
+  "country": "Great Britain",
+  "best": 32
  },
  "alumni-mississippi-state-nuno-borges": {
   "rank": 41,
   "asof": "2026-12-07",
   "height": 185,
   "weight": 75,
-  "country": "Portugal"
+  "country": "Portugal",
+  "best": 30
  },
  "alumni-university-of-florida-ben-shelton": {
   "rank": 4,
   "asof": "2026-12-07",
-  "country": "USA"
+  "country": "USA",
+  "best": 4
  },
  "alumni-nc-state-robin-catry": {
   "rank": 562,
@@ -236,7 +249,8 @@
   "asof": "2026-12-07",
   "height": 180,
   "weight": 79,
-  "country": "Canada"
+  "country": "Canada",
+  "best": 153
  },
  "alumni-ohio-state-justin-boulais": {
   "rank": 404,
@@ -263,7 +277,8 @@
  "alumni-usc-learner-tien": {
   "rank": 22,
   "asof": "2026-12-07",
-  "country": "USA"
+  "country": "USA",
+  "best": 12
  },
  "alumni-pepperdine-eero-vasa": {
   "rank": 481,
@@ -277,12 +292,14 @@
   "asof": "2026-12-07",
   "height": 188,
   "weight": 73,
-  "country": "Great Britain"
+  "country": "Great Britain",
+  "best": 237
  },
  "alumni-columbia-michael-zheng": {
   "rank": 100,
   "asof": "2026-12-07",
-  "country": "USA"
+  "country": "USA",
+  "best": 88
  },
  "alumni-university-of-illinois-at-urbana-champaign-oliver-okonkwo": {
   "rank": 922,
@@ -302,7 +319,8 @@
  "alumni-university-of-georgia-philip-henning": {
   "rank": 231,
   "asof": "2026-12-07",
-  "country": "RSA"
+  "country": "RSA",
+  "best": 231
  },
  "alumni-mississippi-state-arvid-nordquist": {
   "rank": 644,
@@ -1657,7 +1675,8 @@
   "country": "Germany",
   "asof": "2026-12-07",
   "rank": 353,
-  "height": 178
+  "height": 178,
+  "best": 284
  },
  "alumni-mississippi-state-ewen-lumsden": {
   "country": "Great Britain",
@@ -1746,7 +1765,8 @@
  "alumni-pepperdine-guy-den-ouden": {
   "country": "Netherlands",
   "asof": "2026-12-07",
-  "rank": 316
+  "rank": 316,
+  "best": 147
  },
  "alumni-pepperdine-pietro-fellin": {
   "country": "Italy",
@@ -1771,7 +1791,8 @@
  "alumni-stanford-max-basing": {
   "country": "Great Britain",
   "asof": "2026-12-07",
-  "rank": 279
+  "rank": 279,
+  "best": 219
  },
  "alumni-stanford-samir-banerjee": {
   "country": "USA",
@@ -1817,7 +1838,8 @@
  "alumni-wake-forest-stefan-dostanic": {
   "country": "USA",
   "asof": "2026-12-07",
-  "rank": 298
+  "rank": 298,
+  "best": 261
  },
  "alumni-usc-oscar-weightman": {
   "country": "Great Britain",
@@ -1844,7 +1866,8 @@
  "alumni-university-of-florida-oliver-crawford": {
   "country": "Great Britain",
   "asof": "2026-12-07",
-  "rank": 346
+  "rank": 346,
+  "best": 183
  },
  "alumni-university-of-florida-johannes-ingildsen": {
   "country": "Denmark",
@@ -1884,7 +1907,8 @@
  "alumni-university-of-georgia-ethan-quinn": {
   "country": "USA",
   "asof": "2026-12-07",
-  "rank": 67
+  "rank": 67,
+  "best": 45
  },
  "alumni-university-of-georgia-oscar-pinto-sansano": {
   "country": "Spain",
@@ -1954,7 +1978,8 @@
  "alumni-university-of-texas-at-austin-eliot-spizzirri": {
   "country": "USA",
   "asof": "2026-12-07",
-  "rank": 262
+  "rank": 262,
+  "best": 67
  },
  "alumni-university-of-texas-at-austin-micah-braswell": {
   "country": "USA",
@@ -1979,7 +2004,8 @@
  "alumni-wake-forest-henri-squire": {
   "country": "Germany",
   "asof": "2026-12-07",
-  "rank": 317
+  "rank": 317,
+  "best": 169
  },
  "alumni-wake-forest-filippo-moroni": {
   "country": "Italy",
@@ -2001,69 +2027,80 @@
   "height": 183,
   "weight": 76,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 54
  },
  "alumni-north-carolina-rinky-hijikata": {
   "rank": 64,
   "height": 178,
   "weight": 68,
   "country": "Australia",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 58
  },
  "alumni-university-of-illinois-at-urbana-champaign-aleksandar-vukic": {
   "rank": 141,
   "height": 188,
   "weight": 84,
   "country": "Australia",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 48
  },
  "alumni-kentucky-gabriel-diallo": {
   "rank": 164,
   "country": "Canada",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 33
  },
  "alumni-tennessee-adam-walton": {
   "rank": 99,
   "height": 185,
   "weight": 76,
   "country": "Australia",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 74
  },
  "alumni-university-of-south-carolina-francisco-cerundolo": {
   "rank": 20,
   "height": 185,
   "weight": 78,
   "country": "Argentina",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 18
  },
  "alumni-washington-clement-chidekh": {
   "rank": 114,
   "country": "France",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 114
  },
  "alumni-tcu-jacob-fearnley": {
   "rank": 90,
   "country": "Great Britain",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 49
  },
  "alumni-university-of-south-carolina-toby-samuel": {
   "rank": 89,
   "country": "Great Britain",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 82
  },
  "alumni-ucla-marcos-giron": {
   "rank": 96,
   "height": 180,
   "weight": 77,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 37
  },
  "alumni-usc-yannick-hanfmann": {
   "rank": 66,
   "height": 193,
   "weight": 86,
   "country": "Germany",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 45
  },
  "alumni-florida-state-aziz-dougaz": {
   "rank": 370,
@@ -2115,7 +2152,8 @@
  "alumni-cornell-radu-mihai-papoe": {
   "rank": 290,
   "country": "Romania",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 274
  },
  "arkansas-jakub-vrba": {
   "rank": 1089,
@@ -2138,7 +2176,8 @@
  "alumni-harvard-daniel-milavsky": {
   "rank": 284,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 283
  },
  "alumni-oklahoma-state-tyler-zink": {
   "rank": 415,
@@ -2150,12 +2189,14 @@
   "height": 183,
   "weight": 77,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 250
  },
  "alumni-arizona-state-murphy-cassone": {
   "rank": 360,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 172
  },
  "alumni-michigan-gavin-young": {
   "rank": 448,
@@ -2234,13 +2275,15 @@
   "height": 198,
   "weight": 93,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 185
  },
  "alumni-hawaii-andre-ilagan": {
   "rank": 197,
   "height": 171,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 181
  },
  "alumni-california-qian-sun": {
   "rank": 904,
@@ -2269,7 +2312,8 @@
   "height": 193,
   "weight": 82,
   "country": "Switzerland",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 99
  },
  "alumni-utsa-tiago-torres": {
   "rank": 384,
@@ -2306,25 +2350,29 @@
   "height": 185,
   "weight": 77,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 16
  },
  "alumni-texas-a-m-university-valentin-vacherot": {
   "rank": 26,
   "height": 193,
   "country": "Monaco",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 14
  },
  "alumni-university-of-virginia-rafael-jodar": {
   "rank": 10,
   "country": "Spain",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 10
  },
  "alumni-texas-a-m-university-arthur-rinderknech": {
   "rank": 57,
   "height": 196,
   "weight": 86,
   "country": "France",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 24
  },
  "alumni-vcu-matisse-bobichon": {
   "rank": 576,
@@ -2341,19 +2389,22 @@
   "height": 178,
   "weight": 73,
   "country": "Belgium",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 212
  },
  "alumni-nevada-moez-echargui": {
   "rank": 351,
   "height": 180,
   "weight": 75,
   "country": "Tunisia",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 134
  },
  "alumni-florida-state-lucas-poullain": {
   "rank": 318,
   "country": "France",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 244
  },
  "alumni-memphis-ryan-peniston": {
   "rank": 797,
@@ -2374,12 +2425,14 @@
   "height": 178,
   "weight": 82,
   "country": "Great Britain",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 235
  },
  "alumni-california-carl-emil-overbeck": {
   "rank": 349,
   "country": "Denmark",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 289
  },
  "alumni-miami-fl-christian-langmo": {
   "rank": 343,
@@ -2391,7 +2444,8 @@
  "alumni-university-of-san-diego-august-holmgren": {
   "rank": 198,
   "country": "Denmark",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 141
  },
  "alumni-california-yuta-kikuchi": {
   "rank": 948,
@@ -2408,7 +2462,8 @@
  "alumni-kentucky-liam-draxl": {
   "rank": 152,
   "country": "Canada",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 113
  },
  "alumni-university-of-notre-dame-sebastian-dominko": {
   "rank": 446,
@@ -2994,32 +3049,38 @@
  "california-paris-pouatcha": {
   "country": "USA",
   "asof": "2026-12-07",
-  "rank": 1925
+  "rank": 1925,
+  "best": 1905
  },
  "alabama-state-milan-ristov": {
   "country": "Montenegro",
   "asof": "2026-12-07",
-  "rank": 1925
+  "rank": 1925,
+  "best": 1892
  },
  "denver-samuel-rovai": {
   "country": "Sweden",
   "asof": "2026-12-07",
-  "rank": 1925
+  "rank": 1925,
+  "best": 1906
  },
  "georgia-tech-hidde-schoenmakers": {
   "country": "Netherlands",
   "asof": "2026-12-07",
-  "rank": 1925
+  "rank": 1925,
+  "best": 1906
  },
  "rider-cole-thurgur": {
   "country": "Canada",
   "asof": "2026-12-07",
-  "rank": 1925
+  "rank": 1925,
+  "best": 1905
  },
  "st-johns-sergej-zivkovic": {
   "country": "Serbia",
   "asof": "2026-12-07",
-  "rank": 1925
+  "rank": 1925,
+  "best": 1906
  },
  "michigan-evan-burnett": {
   "country": "USA",
@@ -3029,102 +3090,122 @@
  "abilene-christian-dennis-andre-dutine": {
   "country": "Germany",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1905
  },
  "wisconsin-ferdinand-kloesters": {
   "country": "Germany",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1991
  },
  "oklahoma-state-nicolas-kobelt": {
   "country": "Switzerland",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 810
  },
  "nebraska-jeri-lassila": {
   "country": "Finland",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1994
  },
  "drexel-lun-obrul": {
   "country": "Slovenia",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1821
  },
  "tulsa-nikita-volonski": {
   "country": "Australia",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1119
  },
  "san-diego-state-finn-willman": {
   "country": "New Zealand",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1843
  },
  "middle-tennessee-birtan-duran": {
   "country": "Turkey",
   "asof": "2026-12-07",
-  "rank": 2100
+  "rank": 2100,
+  "best": 1771
  },
  "florida-state-gabor-hornung": {
   "country": "Hungary",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1149
  },
  "arkansas-dmitry-kopilevich": {
   "country": "Slovenia",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1608
  },
  "wichita-state-amir-milushev": {
   "country": "Uzbekistan",
   "asof": "2026-12-07",
-  "rank": 2100
+  "rank": 2100,
+  "best": 1260
  },
  "lamar-vicente-monge": {
   "country": "Peru",
   "asof": "2026-12-07",
-  "rank": 2100
+  "rank": 2100,
+  "best": 1842
  },
  "uab-tomas-tischner": {
   "country": "Argentina",
   "asof": "2026-12-07",
-  "rank": 2100
+  "rank": 2100,
+  "best": 2078
  },
  "stanford-nicholas-godsick": {
   "country": "USA",
   "asof": "2026-12-07",
-  "rank": 2177
+  "rank": 2177,
+  "best": 1193
  },
  "ole-miss-pietro-pampanin": {
   "country": "Italy",
   "asof": "2026-12-07",
-  "rank": 2011
+  "rank": 2011,
+  "best": 1071
  },
  "kennesaw-state-leon-peranovic": {
   "country": "Germany",
   "asof": "2026-12-07",
-  "rank": 2177
+  "rank": 2177,
+  "best": 2147
  },
  "alabama-yoshka-sborowsky": {
   "country": "France",
   "asof": "2026-12-07",
-  "rank": 2177
+  "rank": 2177,
+  "best": 1649
  },
  "california-timofey-stepanov": {
   "country": "Belarus",
   "asof": "2026-12-07",
-  "rank": 2177
+  "rank": 2177,
+  "best": 1358
  },
  "denver-ander-tarrio-ponte": {
   "country": "Spain",
   "asof": "2026-12-07",
-  "rank": 2177
+  "rank": 2177,
+  "best": 2080
  },
  "kentucky-jaden-weekes": {
   "country": "Canada",
   "asof": "2026-12-07",
-  "rank": 2264
+  "rank": 2264,
+  "best": 950
  },
  "ucsb-oskar-grzegorzewski": {
   "country": "Poland",
@@ -3134,22 +3215,26 @@
  "arizona-state-jelani-sarr": {
   "country": "USA",
   "asof": "2026-12-07",
-  "rank": 2232
+  "rank": 2232,
+  "best": 1168
  },
  "alumni-texas-a-m-university-patrick-kypson": {
   "country": "USA",
   "asof": "2026-12-07",
-  "rank": 250
+  "rank": 250,
+  "best": 89
  },
  "alumni-university-of-virginia-chris-rodesch": {
   "country": "Luxembourg",
   "asof": "2026-12-07",
-  "rank": 178
+  "rank": 178,
+  "best": 137
  },
  "alumni-tcu-jack-pinnington-jones": {
   "country": "Great Britain",
   "asof": "2026-12-07",
-  "rank": 188
+  "rank": 188,
+  "best": 132
  },
  "alumni-ohio-state-j-j-wolf": {
   "country": "",
@@ -3159,14 +3244,16 @@
  "alumni-louisville-federico-agustin-gomez": {
   "country": "Argentina",
   "asof": "2026-12-07",
-  "rank": 258
+  "rank": 258,
+  "best": 133
  },
  "alumni-ucla-mackenzie-mcdonald": {
   "country": "USA",
   "asof": "2026-12-07",
   "rank": 270,
   "height": 178,
-  "weight": 73
+  "weight": 73,
+  "best": 37
  },
  "alumni-university-of-florida-abdullah-shelbayh": {
   "country": "",
@@ -3176,7 +3263,8 @@
  "alumni-tennessee-giles-hussey": {
   "country": "Great Britain",
   "asof": "2026-12-07",
-  "rank": 322
+  "rank": 322,
+  "best": 253
  },
  "alumni-university-of-south-carolina-paul-jubb": {
   "country": "Great Britain",
@@ -4376,42 +4464,50 @@
  "usc-jakub-filip": {
   "country": "Czech Republic",
   "asof": "2026-12-07",
-  "rank": 802
+  "rank": 802,
+  "best": 736
  },
  "smu-iliyan-radulov": {
   "country": "Bulgaria",
   "asof": "2026-12-07",
-  "rank": 558
+  "rank": 558,
+  "best": 432
  },
  "smu-marc-majdandzic": {
   "country": "Germany",
   "asof": "2026-12-07",
-  "rank": 799
+  "rank": 799,
+  "best": 669
  },
  "auburn-silvio-mencaglia": {
   "country": "Italy",
   "asof": "2026-12-07",
-  "rank": 1602
+  "rank": 1602,
+  "best": 1519
  },
  "pepperdine-lorenzo-comino": {
   "country": "Italy",
   "asof": "2026-12-07",
-  "rank": 960
+  "rank": 960,
+  "best": 899
  },
  "arkansas-andrea-m-chich": {
   "country": "France",
   "asof": "2026-12-07",
-  "rank": 1495
+  "rank": 1495,
+  "best": 1472
  },
  "duke-rares-pieleanu": {
   "country": "Romania",
   "asof": "2026-12-07",
-  "rank": 749
+  "rank": 749,
+  "best": 749
  },
  "university-of-florida-sebastian-gima": {
   "rank": 516,
   "country": "Romania",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best": 436
  },
  "alumni-university-of-san-diego-oliver-tarvet": {
   "rank": 212,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:23:16+00:00",
+ "updated": "2026-12-08T22:36:13+00:00",
  "atp": [
   {
    "step": "challenger levels",
@@ -128,7 +128,7 @@
    "name": "Copenhagen Challenger",
    "status": "current",
    "entries": 26,
-   "matches": 15,
+   "matches": 22,
    "data": true
   },
   {
@@ -137,7 +137,7 @@
    "name": "La Paz Challenger",
    "status": "current",
    "entries": 15,
-   "matches": 5,
+   "matches": 12,
    "data": true
   },
   {
@@ -146,7 +146,7 @@
    "name": "Monastir 3 Challenger",
    "status": "current",
    "entries": 12,
-   "matches": 9,
+   "matches": 13,
    "data": true
   },
   {
@@ -155,7 +155,7 @@
    "name": "Nonthaburi 3 Challenger",
    "status": "current",
    "entries": 7,
-   "matches": 5,
+   "matches": 8,
    "data": true
   },
   {
@@ -164,7 +164,7 @@
    "name": "Trnava 2 Challenger",
    "status": "current",
    "entries": 18,
-   "matches": 9,
+   "matches": 15,
    "data": true
   },
   {
@@ -173,13 +173,8 @@
    "name": "Rio de Janeiro Challenger",
    "status": "current",
    "entries": 4,
-   "matches": 1,
+   "matches": 3,
    "data": true
-  },
-  {
-   "step": "draw check",
-   "id": "te-rio-de-janeiro-challenger-2026",
-   "problem": "aguilar cardozo appears twice in 1st Round"
   },
   {
    "step": "event",
@@ -192,7 +187,7 @@
   },
   {
    "step": "profiles opened",
-   "count": 46
+   "count": 6
   }
  ],
  "ranks": [
@@ -204,7 +199,7 @@
   {
    "step": "career high",
    "tried": 120,
-   "read": 68
+   "read": 96
   }
  ]
 }
