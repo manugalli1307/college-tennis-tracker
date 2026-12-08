@@ -294,6 +294,11 @@
     var end = new Date(now.getFullYear(), now.getMonth(), now.getDate() - back), start = new Date(end.getFullYear(), end.getMonth(), end.getDate() - 6);
     return { start: iso(start), end: iso(end) };
   }
+  // Some events run Tuesday to Monday. A Monday end date belongs to the week that just finished, so use the day before.
+  function weekEnd(t) {
+    var p = t.end.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return d.getDay() === 1 ? iso(new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1)) : t.end;
+  }
   var LEVEL = { "ATP Tour": 0, "ATP Challenger": 1, "M25": 2, "M15": 3 };
   // Challenger level from the prize money (dollars); the cut-offs are easy to adjust here without a new data run
   function chLevel(t) {
@@ -304,7 +309,7 @@
   function levelName(t) { return t.category === "ATP Tour" ? "ATP Tour" : t.category === "ATP Challenger" ? "Challenger" + (chLevel(t) ? " " + chLevel(t) : "") : (t.category || "ITF"); }
   function recapItems(win) {
     var out = { champ: [], final: [], semi: [] };
-    DATA.tournaments.filter(function (t) { return t.end >= win.start && t.end <= win.end; }).forEach(function (t) {
+    DATA.tournaments.filter(function (t) { var e = weekEnd(t); return e >= win.start && e <= win.end; }).forEach(function (t) {
       var ms = (DATA.matchesByT[t.id] || []).filter(function (m) { return m.draw === "Main Draw"; });
       var inFinal = {};
       function each(round, fn) {
@@ -377,7 +382,7 @@
   function pLink(pl) { return '<a href="#/player/' + esc(pl.id) + '">' + esc(pl.name) + "</a>"; }
   function weekWins(win) {
     var out = [];
-    DATA.tournaments.filter(function (t) { return t.end >= win.start && t.end <= win.end; }).forEach(function (t) {
+    DATA.tournaments.filter(function (t) { var e = weekEnd(t); return e >= win.start && e <= win.end; }).forEach(function (t) {
       (DATA.matchesByT[t.id] || []).filter(function (m) { return m.draw === "Main Draw" && m.winner; }).forEach(function (m) {
         var me = m.winner === 1 ? m.p1 : m.p2, opp = m.winner === 1 ? m.p2 : m.p1;
         (me.roster || []).forEach(function (id) { if (DATA.playerById[id]) out.push({ pl: DATA.playerById[id], t: t, m: m, opp: opp }); });
