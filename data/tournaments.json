@@ -1948,7 +1948,7 @@
   "country": "",
   "start": "2026-12-01",
   "end": "2026-12-07",
-  "status": "current",
+  "status": "past",
   "url": "https://www.tennisexplorer.com/hersonissos-7-challenger/2026/atp-men/",
   "prize": 65772,
   "level": 50
@@ -2116,19 +2116,6 @@
   "level": 50
  },
  {
-  "id": "te-rio-de-janeiro-challenger-2026",
-  "name": "Rio de Janeiro Challenger",
-  "category": "ATP Challenger",
-  "tour": "ATP Challenger",
-  "country": "",
-  "start": "2026-12-07",
-  "end": "2026-12-13",
-  "status": "current",
-  "url": "https://www.tennisexplorer.com/rio-de-janeiro-challenger/2026/atp-men/",
-  "prize": 63000,
-  "level": 50
- },
- {
   "id": "te-trnava-2-challenger-2026",
   "name": "Trnava 2 Challenger",
   "category": "ATP Challenger",
@@ -2139,6 +2126,19 @@
   "status": "current",
   "url": "https://www.tennisexplorer.com/trnava-2-challenger/2026/atp-men/",
   "prize": 65772,
+  "level": 50
+ },
+ {
+  "id": "te-rio-de-janeiro-challenger-2026",
+  "name": "Rio de Janeiro Challenger",
+  "category": "ATP Challenger",
+  "tour": "ATP Challenger",
+  "country": "",
+  "start": "2026-12-08",
+  "end": "2026-12-14",
+  "status": "current",
+  "url": "https://www.tennisexplorer.com/rio-de-janeiro-challenger/2026/atp-men/",
+  "prize": 63000,
   "level": 50
  },
  {

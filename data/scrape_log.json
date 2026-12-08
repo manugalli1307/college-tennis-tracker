@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:36:39+00:00",
+ "updated": "2026-12-08T07:23:16+00:00",
  "atp": [
   {
    "step": "challenger levels",
@@ -117,8 +117,8 @@
    "step": "event",
    "id": "te-hersonissos-7-challenger-2026",
    "name": "Hersonissos 7 Challenger",
-   "status": "current",
-   "entries": 10,
+   "status": "past",
+   "entries": 0,
    "matches": 22,
    "data": true
   },
@@ -128,7 +128,7 @@
    "name": "Copenhagen Challenger",
    "status": "current",
    "entries": 26,
-   "matches": 14,
+   "matches": 15,
    "data": true
   },
   {
@@ -136,8 +136,8 @@
    "id": "te-la-paz-challenger-2026",
    "name": "La Paz Challenger",
    "status": "current",
-   "entries": 13,
-   "matches": 3,
+   "entries": 15,
+   "matches": 5,
    "data": true
   },
   {
@@ -155,16 +155,7 @@
    "name": "Nonthaburi 3 Challenger",
    "status": "current",
    "entries": 7,
-   "matches": 4,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-rio-de-janeiro-challenger-2026",
-   "name": "Rio de Janeiro Challenger",
-   "status": "current",
-   "entries": 4,
-   "matches": 0,
+   "matches": 5,
    "data": true
   },
   {
@@ -178,6 +169,20 @@
   },
   {
    "step": "event",
+   "id": "te-rio-de-janeiro-challenger-2026",
+   "name": "Rio de Janeiro Challenger",
+   "status": "current",
+   "entries": 4,
+   "matches": 1,
+   "data": true
+  },
+  {
+   "step": "draw check",
+   "id": "te-rio-de-janeiro-challenger-2026",
+   "problem": "aguilar cardozo appears twice in 1st Round"
+  },
+  {
+   "step": "event",
    "id": "te-next-gen-atp-finals-2026",
    "name": "Next Gen ATP Finals ATP",
    "status": "upcoming",
@@ -187,19 +192,19 @@
   },
   {
    "step": "profiles opened",
-   "count": 1
+   "count": 46
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
-   "searched": 47,
-   "matched": 46
+   "searched": 0,
+   "matched": 0
   },
   {
    "step": "career high",
    "tried": 120,
-   "read": 32
+   "read": 68
   }
  ]
 }
