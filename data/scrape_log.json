@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:48:42+00:00",
+ "updated": "2026-12-09T20:40:13+00:00",
  "atp": [
   {
    "step": "challenger levels",
@@ -128,7 +128,7 @@
    "name": "Copenhagen Challenger",
    "status": "current",
    "entries": 26,
-   "matches": 22,
+   "matches": 26,
    "data": true
   },
   {
@@ -137,7 +137,7 @@
    "name": "La Paz Challenger",
    "status": "current",
    "entries": 15,
-   "matches": 12,
+   "matches": 15,
    "data": true
   },
   {
@@ -164,7 +164,7 @@
    "name": "Trnava 2 Challenger",
    "status": "current",
    "entries": 18,
-   "matches": 15,
+   "matches": 19,
    "data": true
   },
   {
@@ -173,8 +173,13 @@
    "name": "Rio de Janeiro Challenger",
    "status": "current",
    "entries": 4,
-   "matches": 4,
+   "matches": 5,
    "data": true
+  },
+  {
+   "step": "draw check",
+   "id": "te-rio-de-janeiro-challenger-2026",
+   "problem": "federico aguilar cardozo lost 1st Round but is in Round of 16"
   },
   {
    "step": "event",
@@ -183,11 +188,11 @@
    "status": "current",
    "entries": 0,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "profiles opened",
-   "count": 64
+   "count": 4
   }
  ],
  "ranks": [
@@ -199,7 +204,7 @@
   {
    "step": "career high",
    "tried": 120,
-   "read": 116
+   "read": 117
   }
  ]
 }
