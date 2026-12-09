@@ -347,11 +347,8 @@ details.section > summary h2 { font-size: 26px; letter-spacing: 0.01em; border-t
 .np-story + .np-story { margin-top: 6px; }
 .np-lead { margin-bottom: 34px; padding-bottom: 28px; }
 
-/* country search box */
-.cfilter { width: 100%; max-width: 360px; padding: 10px 12px; font: inherit; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 4px; }
-.cfilter:focus { outline: 2px solid var(--ball); outline-offset: 1px; }
+/* country filter on the Results page */
+.cfilter-row { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: var(--ink-2); font-size: 14px; font-weight: 600; }
+.cselect { font: inherit; font-size: 14px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 7px 10px; max-width: 240px; }
+.cselect:focus { outline: 2px solid var(--ball); outline-offset: 1px; }
 
-/* nav: eight links now, keep them on one line and leave room for the search box */
-.top__in { grid-template-columns: auto 1fr minmax(150px, 300px); gap: 8px 18px; }
-.nav { gap: 2px; }
-.nav a { white-space: nowrap; font-size: 14px; padding: 8px 7px; }

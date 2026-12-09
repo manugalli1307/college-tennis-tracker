@@ -6,6 +6,7 @@
   var app = document.getElementById("main");
   var homeTab = null;
   var tourFilter = "all";
+  var countryFilter = "", countryScope = false;   // the country filter only applies on the Results page
   var homeView = "both";
   var FILTERS = [["all", "All"], ["M15", "M15"], ["M25", "M25"], ["challenger", "Challengers"], ["atp", "ATP Tour"]];
   function passes(t) {
@@ -28,6 +29,12 @@
     Array.prototype.forEach.call(app.querySelectorAll("[data-filter]"), function (b) {
       b.addEventListener("click", function () { tourFilter = b.getAttribute("data-filter"); route(true); });
     });
+  }
+
+  function countrySelect() {
+    var names = Object.keys(DATA.byCountry || {}).sort(function (a, b) { return a.localeCompare(b); });
+    return '<p class="cfilter-row"><label for="cselect">Country</label><select id="cselect" class="cselect"><option value="">All countries</option>' +
+      names.map(function (n) { return '<option value="' + esc(n) + '"' + (n === countryFilter ? " selected" : "") + ">" + esc(n) + "</option>"; }).join("") + "</select></p>";
   }
 
   // ---------- follows (saved in this browser only) ----------
@@ -263,7 +270,8 @@
     });
     ids = ids.filter(function (id) {
       var pl = DATA.playerById[id];
-      return pl && (!only || only[id]) && (mode === "both" || (mode === "alumni") === !!pl.alumni);
+      return pl && (!only || only[id]) && (mode === "both" || (mode === "alumni") === !!pl.alumni) &&
+        (!countryScope || !countryFilter || DATA.country[id] === countryFilter);
     });
     if (!ids.length) return "";
     ids.sort(function (a, b) {
@@ -538,6 +546,7 @@
       { id: "upcoming", label: "Next up", list: nxt, none: "No entry lists are published yet for roster players. Lists usually appear about two weeks before an event." },
       { id: "past", label: "Last two weeks", list: past, none: "No finished events in the last two weeks include roster players." }
     ];
+    countryScope = true;
     function hasPlayers(t) { return eventBlock(t, null, false, false, homeView) !== ""; }
     if (!homeTab) homeTab = tabs.filter(function (t) { return t.list.some(hasPlayers); })[0];
     homeTab = homeTab ? tabs.filter(function (t) { return t.id === homeTab.id; })[0] : tabs[0];
@@ -551,13 +560,16 @@
       '<p class="lede">Men from the top 30 Division I teams, plus other college players who hold an ATP ranking, at ITF M15 and M25 events, ATP Challengers and the ATP Tour: who is playing now, who is entered next, and how they did.</p>' +
       '<div class="hero__count"><span><b>' + live + "</b>in events now</span><span><b>" + upc + "</b>entered in upcoming events</span><span><b>" +
       DATA.players.length + "</b>players on " + teamList().length + " teams</span></div></section>";
-    html += filterBar() + '<div class="tabs" role="tablist">' + tabs.map(function (t) {
+    html += filterBar() + countrySelect() + '<div class="tabs" role="tablist">'  + tabs.map(function (t) {
       return '<button role="tab" data-tab="' + t.id + '" aria-selected="' + (t.id === homeTab.id) + '">' + t.label + "</button>";
     }).join("") + "</div>";
     var blocks = homeTab.list.map(function (t) { return eventBlock(t, null, false, false, homeView); }).join("");
-    html += blocks || empty(homeTab.none);
+    countryScope = false;
+    html += blocks || empty(countryFilter ? "No players from " + esc(countryFilter) + " in this list." : homeTab.none);
     app.innerHTML = html;
     bindFilters();
+    var cs = document.getElementById("cselect");
+    if (cs) cs.addEventListener("change", function () { countryFilter = cs.value; pageHome(); });
     Array.prototype.forEach.call(app.querySelectorAll("[data-tab]"), function (b) {
       b.addEventListener("click", function () {
         homeTab = tabs.filter(function (t) { return t.id === b.getAttribute("data-tab"); })[0];
@@ -1077,29 +1089,12 @@
       return '<li><a href="#/player/' + esc(p.id) + '"><strong>' + esc(p.name) + '</strong><span class="muted">' + sub + (r ? " · ATP #" + esc(r) : "") + "</span></a></li>";
     }).join("");
   }
-  function pageCountries() {
-    var names = Object.keys(DATA.byCountry).sort(function (a, b) { return DATA.byCountry[b].length - DATA.byCountry[a].length || a.localeCompare(b); });
-    var known = Object.keys(DATA.country).length, total = DATA.allPlayers.length;
-    app.innerHTML = "<h1>Countries</h1><p class=\"lede\">Where the players come from: " + plural(names.length, "country", "countries") + ", " + known + " of " + total +
-      " players. Pick a country to see its current and former college players.</p>" +
-      '<p><input id="cfilter" class="cfilter" type="search" placeholder="Search a country" autocomplete="off" aria-label="Search a country"></p>' +
-      '<ul class="grid" id="clist">' + names.map(function (n) {
-        var l = DATA.byCountry[n], cur = l.filter(function (p) { return !p.alumni; }).length;
-        return '<li data-c="' + esc(plain(n)) + '"><a href="#/country/' + esc(slug(n)) + '"><strong>' + esc(n) + '</strong><span class="muted">' +
-          plural(l.length, "player") + (cur ? " · " + cur + " current" : "") + "</span></a></li>";
-      }).join("") + "</ul>";
-    var f = document.getElementById("cfilter");
-    f.addEventListener("input", function () {
-      var t = plain(f.value);
-      Array.prototype.forEach.call(document.querySelectorAll("#clist li"), function (li) { li.hidden = t && li.getAttribute("data-c").indexOf(t) < 0; });
-    });
-  }
   function pageCountry(key) {
     var name = DATA.countryBySlug[key];
     if (!name) return notFound("country");
     var all = DATA.byCountry[name], cur = all.filter(function (p) { return !p.alumni; }), alu = all.filter(function (p) { return p.alumni; });
     var onTour = cur.filter(function (p) { return (DATA.entriesByP[p.id] || []).length; }).length;
-    app.innerHTML = '<p class="crumbs"><a href="#/countries">Countries</a></p><h1>' + esc(name) + "</h1>" +
+    app.innerHTML = '<h1>' + esc(name) + "</h1>" +
       '<div class="facts"><span><b>' + all.length + "</b> players</span><span><b>" + cur.length + "</b> current</span><span><b>" + alu.length + "</b> former</span>" +
       (onTour ? "<span><b>" + onTour + "</b> on tour now</span>" : "") + "</div>" +
       (cur.length ? '<div class="section"><h2>Current college players</h2><ul class="grid">' + countryRows(cur) + "</ul></div>" : "") +
@@ -1113,7 +1108,7 @@
     var seg = h.split("/");
     var page = seg[0] || "home", arg = decodeURIComponent(seg.slice(1).join("/"));
     Array.prototype.forEach.call(document.querySelectorAll("[data-nav]"), function (a) {
-      var on = a.getAttribute("data-nav") === (page === "team" ? "teams" : page === "tournament" ? "tournaments" : page === "player" ? "teams" : page === "country" ? "countries" : page);
+      var on = a.getAttribute("data-nav") === (page === "team" ? "teams" : page === "tournament" ? "tournaments" : page === "player" ? "teams" : page);
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
     if (page === "teams") pageTeams();
@@ -1123,7 +1118,6 @@
     else if (page === "tournament") pageTournament(arg);
     else if (page === "following") pageFollowing();
     else if (page === "alumni") { if (arg) pageAlumniTeam(arg); else pageAlumni(); }
-    else if (page === "countries") pageCountries();
     else if (page === "country") pageCountry(arg);
     else if (page === "ranking") pageRanking();
     else if (page === "week") pageHome();
