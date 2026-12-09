@@ -93,6 +93,14 @@
     });
     DATA.playerById = {}; DATA.tById = {}; DATA.teams = {};
     DATA.allPlayers.forEach(function (p) { DATA.playerById[p.id] = p; });
+    var cc = window.CTCountry ? CTCountry.build(DATA.allPlayers, DATA.ranks, DATA.matches, DATA.overrides || {}) : { country: {} };
+    DATA.country = cc.country; DATA.byCountry = {}; DATA.countryBySlug = {};
+    DATA.allPlayers.forEach(function (p) {
+      var c = DATA.country[p.id];
+      if (!c) return;
+      (DATA.byCountry[c] = DATA.byCountry[c] || []).push(p);
+      DATA.countryBySlug[slug(c)] = c;
+    });
     DATA.entriesByT = {}; DATA.entriesByP = {}; DATA.matchesByT = {}; DATA.matchesByP = {};
     DATA.players.forEach(function (p) {
       var key = slug(p.school);
@@ -147,6 +155,7 @@
     var r = rank || (DATA.ranks[id] && DATA.ranks[id].rank);
     return r ? ' <span class="rk" title="Current ATP singles ranking">ATP #' + esc(r) + "</span>" : "";
   }
+  function countryLink(name) { return name ? '<a href="#/country/' + esc(slug(name)) + '">' + esc(name) + "</a>" : ""; }
   function alumTag(p) { return p && p.alumni ? ' <span class="tag tag--alum">Alumni</span>' : ""; }
   function alumLabel(p) { return p.colleges ? p.colleges : p.grad ? "Class of " + p.grad : p.last_season ? "Last season " + p.last_season : "Alumni"; }
   function schoolLink(p) {
@@ -608,13 +617,12 @@
     var only = {}; only[id] = true;
     var html = '<p class="crumbs">' + schoolLink(p) + "</p><h1>" + esc(p.name) + alumTag(p) + "</h1>" +
       '<div class="facts">' + (p.alumni ? "<span><b>" + esc(alumLabel(p)) + "</b></span>" : p.class ? "<span><b>" + esc(p.class) + "</b></span>" : "") +
-      (p.hometown ? "<span>" + esc(p.hometown) + "</span>" : "") + (p.colleges ? "<span>College: <b>" + esc(p.colleges) + "</b></span>" : "") + "</div>";
+      (p.hometown ? "<span>" + esc(p.hometown) + "</span>" : "") + (DATA.country[id] ? "<span>Country <b>" + countryLink(DATA.country[id]) + "</b></span>" : "") + (p.colleges ? "<span>College: <b>" + esc(p.colleges) + "</b></span>" : "") + "</div>";
     var rk = DATA.ranks[id];
     if (rk) {
       var bits = [];
       if (rk.rank) bits.push("<span>ATP singles ranking <b>#" + esc(rk.rank) + "</b></span>");
       else if (rk.unranked) bits.push("<span>ATP singles ranking <b>none yet</b></span>");
-      if (rk.country) bits.push("<span>" + esc(rk.country) + "</span>");
       if (rk.height) bits.push("<span>Height <b>" + esc(rk.height) + " cm</b></span>");
       if (rk.weight) bits.push("<span>Weight <b>" + esc(rk.weight) + " kg</b></span>");
       if (bits.length) html += '<div class="facts">' + bits.join("") + "</div>";
@@ -1059,6 +1067,45 @@
     app.innerHTML = "<h1>Not found</h1>" + empty("We couldn't find that " + esc(what) + ". It may have aged out of the two-week window. <a href=\"#/\">Back to the results</a>.");
   }
 
+  // ---------- countries ----------
+  function countryRows(list) {
+    return list.slice().sort(function (a, b) {
+      var A = rankOf(a.id) || 99999, B = rankOf(b.id) || 99999;
+      return A - B || a.name.localeCompare(b.name);
+    }).map(function (p) {
+      var r = rankOf(p.id), sub = esc(p.school.replace(/^University of /, "")) + (!p.alumni && p.class ? " · " + esc(p.class) : "");
+      return '<li><a href="#/player/' + esc(p.id) + '"><strong>' + esc(p.name) + '</strong><span class="muted">' + sub + (r ? " · ATP #" + esc(r) : "") + "</span></a></li>";
+    }).join("");
+  }
+  function pageCountries() {
+    var names = Object.keys(DATA.byCountry).sort(function (a, b) { return DATA.byCountry[b].length - DATA.byCountry[a].length || a.localeCompare(b); });
+    var known = Object.keys(DATA.country).length, total = DATA.allPlayers.length;
+    app.innerHTML = "<h1>Countries</h1><p class=\"lede\">Where the players come from: " + plural(names.length, "country", "countries") + ", " + known + " of " + total +
+      " players. Pick a country to see its current and former college players.</p>" +
+      '<p><input id="cfilter" class="cfilter" type="search" placeholder="Search a country" autocomplete="off" aria-label="Search a country"></p>' +
+      '<ul class="grid" id="clist">' + names.map(function (n) {
+        var l = DATA.byCountry[n], cur = l.filter(function (p) { return !p.alumni; }).length;
+        return '<li data-c="' + esc(plain(n)) + '"><a href="#/country/' + esc(slug(n)) + '"><strong>' + esc(n) + '</strong><span class="muted">' +
+          plural(l.length, "player") + (cur ? " · " + cur + " current" : "") + "</span></a></li>";
+      }).join("") + "</ul>";
+    var f = document.getElementById("cfilter");
+    f.addEventListener("input", function () {
+      var t = plain(f.value);
+      Array.prototype.forEach.call(document.querySelectorAll("#clist li"), function (li) { li.hidden = t && li.getAttribute("data-c").indexOf(t) < 0; });
+    });
+  }
+  function pageCountry(key) {
+    var name = DATA.countryBySlug[key];
+    if (!name) return notFound("country");
+    var all = DATA.byCountry[name], cur = all.filter(function (p) { return !p.alumni; }), alu = all.filter(function (p) { return p.alumni; });
+    var onTour = cur.filter(function (p) { return (DATA.entriesByP[p.id] || []).length; }).length;
+    app.innerHTML = '<p class="crumbs"><a href="#/countries">Countries</a></p><h1>' + esc(name) + "</h1>" +
+      '<div class="facts"><span><b>' + all.length + "</b> players</span><span><b>" + cur.length + "</b> current</span><span><b>" + alu.length + "</b> former</span>" +
+      (onTour ? "<span><b>" + onTour + "</b> on tour now</span>" : "") + "</div>" +
+      (cur.length ? '<div class="section"><h2>Current college players</h2><ul class="grid">' + countryRows(cur) + "</ul></div>" : "") +
+      (alu.length ? '<div class="section"><h2>Former college players</h2><ul class="grid">' + countryRows(alu) + "</ul></div>" : "");
+  }
+
   // ---------- router ----------
   function route(keepScroll) {
     if (!DATA.players) return;
@@ -1066,7 +1113,7 @@
     var seg = h.split("/");
     var page = seg[0] || "home", arg = decodeURIComponent(seg.slice(1).join("/"));
     Array.prototype.forEach.call(document.querySelectorAll("[data-nav]"), function (a) {
-      var on = a.getAttribute("data-nav") === (page === "team" ? "teams" : page === "tournament" ? "tournaments" : page === "player" ? "teams" : page);
+      var on = a.getAttribute("data-nav") === (page === "team" ? "teams" : page === "tournament" ? "tournaments" : page === "player" ? "teams" : page === "country" ? "countries" : page);
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
     if (page === "teams") pageTeams();
@@ -1076,6 +1123,8 @@
     else if (page === "tournament") pageTournament(arg);
     else if (page === "following") pageFollowing();
     else if (page === "alumni") { if (arg) pageAlumniTeam(arg); else pageAlumni(); }
+    else if (page === "countries") pageCountries();
+    else if (page === "country") pageCountry(arg);
     else if (page === "ranking") pageRanking();
     else if (page === "week") pageHome();
     else pageRecap();
@@ -1092,12 +1141,16 @@
       if (term.length < 2) return close();
       var words = term.split(" ");
       function hit(s) { var p = plain(s); return words.every(function (w) { return p.indexOf(w) >= 0; }); }
-      var pl = DATA.allPlayers.filter(function (p) { return hit(p.name + " " + p.school); }).slice(0, 8);
+      var pl = DATA.allPlayers.filter(function (p) { return hit(p.name + " " + p.school + " " + (DATA.country[p.id] || "")); }).slice(0, 8);
+      var cn = Object.keys(DATA.byCountry).filter(function (n) { return hit(n); }).sort(function (a, b) { return DATA.byCountry[b].length - DATA.byCountry[a].length; }).slice(0, 4);
       var tm = teamList().filter(function (t) { return hit(t.school); }).slice(0, 5);
       var tn = DATA.tournaments.filter(function (t) { return hit(t.name + " " + t.country); }).slice(0, 6);
       var html = "";
+      if (cn.length) html += '<li class="group">Countries</li>' + cn.map(function (n) {
+        return '<li><a href="#/country/' + esc(slug(n)) + '">' + esc(n) + "<small>" + plural(DATA.byCountry[n].length, "player") + "</small></a></li>";
+      }).join("");
       if (pl.length) html += '<li class="group">Players</li>' + pl.map(function (p) {
-        return '<li><a href="#/player/' + esc(p.id) + '">' + esc(p.name) + "<small>" + esc(p.school) + (p.alumni ? " alumni" : "") + "</small></a></li>";
+        return '<li><a href="#/player/' + esc(p.id) + '">' + esc(p.name) + "<small>" + esc(p.school) + (p.alumni ? " alumni" : "") + (DATA.country[p.id] ? " · " + esc(DATA.country[p.id]) : "") + "</small></a></li>";
       }).join("");
       if (tm.length) html += '<li class="group">Teams</li>' + tm.map(function (t) {
         return '<li><a href="#/team/' + esc(t.slug) + '">' + esc(t.school) + "</a></li>";
@@ -1124,10 +1177,10 @@
   app.innerHTML = '<p class="empty">Loading the latest entries and results…</p>';
   function optional(name, fallback) { return fetchJSON(name).catch(function () { return fallback; }); }
   Promise.all(["players.json", "tournaments.json", "entries.json", "matches.json", "meta.json"].map(fetchJSON)
-    .concat([optional("draws.json", {}), optional("rankings.json", {}), optional("rank_history.json", {}), optional("points.json", {})]))
+    .concat([optional("draws.json", {}), optional("rankings.json", {}), optional("rank_history.json", {}), optional("points.json", {}), optional("country_overrides.json", {})]))
     .then(function (r) {
       DATA.players = r[0]; DATA.tournaments = r[1]; DATA.entries = r[2]; DATA.matches = r[3]; DATA.meta = r[4];
-      DATA.draws = r[5]; DATA.ranks = r[6]; DATA.rankHistory = (r[7] && r[7].snapshots) || {}; DATA.points = r[8] || {};
+      DATA.draws = r[5]; DATA.ranks = r[6]; DATA.rankHistory = (r[7] && r[7].snapshots) || {}; DATA.points = r[8] || {}; DATA.overrides = r[9] || {};
       index();
       setupSearch();
       if (DATA.meta && DATA.meta.updated) {

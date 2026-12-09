@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612080100">
+<link rel="stylesheet" href="style.css?v=202612091600">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -27,11 +27,12 @@
       <a href="#/tournaments" data-nav="tournaments">Tournaments</a>
       <a href="#/alumni" data-nav="alumni">Former players</a>
       <a href="#/ranking" data-nav="ranking">Rankings</a>
+      <a href="#/countries" data-nav="countries">Countries</a>
       <a href="#/following" data-nav="following">Following</a>
     </nav>
     <div class="search" role="search">
       <label class="sr" for="q">Search players, teams or tournaments</label>
-      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search a player, team or tournament">
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search…" aria-label="Search players, teams, countries and tournaments">
       <ul id="results" class="search__results" hidden></ul>
     </div>
   </div>
@@ -44,6 +45,7 @@
   <p id="updated"></p>
 </footer>
 
-<script src="app.js?v=202612080100"></script>
+<script src="countries.js?v=202612091600"></script>
+<script src="app.js?v=202612091600"></script>
 </body>
 </html>
