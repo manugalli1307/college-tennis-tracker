@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:36:13+00:00",
+ "updated": "2026-12-09T05:48:42+00:00",
  "atp": [
   {
    "step": "challenger levels",
@@ -173,21 +173,21 @@
    "name": "Rio de Janeiro Challenger",
    "status": "current",
    "entries": 4,
-   "matches": 3,
+   "matches": 4,
    "data": true
   },
   {
    "step": "event",
    "id": "te-next-gen-atp-finals-2026",
    "name": "Next Gen ATP Finals ATP",
-   "status": "upcoming",
+   "status": "current",
    "entries": 0,
    "matches": 0,
    "data": false
   },
   {
    "step": "profiles opened",
-   "count": 6
+   "count": 64
   }
  ],
  "ranks": [
@@ -199,7 +199,7 @@
   {
    "step": "career high",
    "tried": 120,
-   "read": 96
+   "read": 116
   }
  ]
 }
