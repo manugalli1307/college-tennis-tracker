@@ -560,7 +560,7 @@
       '<p class="lede">Men from the top 30 Division I teams, plus other college players who hold an ATP ranking, at ITF M15 and M25 events, ATP Challengers and the ATP Tour: who is playing now, who is entered next, and how they did.</p>' +
       '<div class="hero__count"><span><b>' + live + "</b>in events now</span><span><b>" + upc + "</b>entered in upcoming events</span><span><b>" +
       DATA.players.length + "</b>players on " + teamList().length + " teams</span></div></section>";
-    html += filterBar() + countrySelect() + '<div class="tabs" role="tablist">'  + tabs.map(function (t) {
+    html += '<div class="controls">' + filterBar() + countrySelect() + '</div><div class="tabs" role="tablist">'  + tabs.map(function (t) {
       return '<button role="tab" data-tab="' + t.id + '" aria-selected="' + (t.id === homeTab.id) + '">' + t.label + "</button>";
     }).join("") + "</div>";
     var blocks = homeTab.list.map(function (t) { return eventBlock(t, null, false, false, homeView); }).join("");

@@ -352,3 +352,7 @@ details.section > summary h2 { font-size: 26px; letter-spacing: 0.01em; border-t
 .cselect { font: inherit; font-size: 14px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 7px 10px; max-width: 240px; }
 .cselect:focus { outline: 2px solid var(--ball); outline-offset: 1px; }
 
+
+/* Results page: level buttons and country filter on one row */
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; margin: 0 0 14px; }
+.controls .chips, .controls .cfilter-row { margin: 0; }
