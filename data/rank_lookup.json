@@ -2661,7 +2661,7 @@
   "rank": null,
   "country": "USA",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-ohio-state-james-trotter": {
   "found": true,
@@ -2714,7 +2714,7 @@
   "rank": null,
   "country": "USA",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-pepperdine-adrian-oetzbach": {
   "found": true,
@@ -2791,7 +2791,8 @@
   "slug": "finkelstein-8d420",
   "rank": null,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1
  },
  "alumni-smu-trevor-svajda": {
   "found": true,
@@ -3085,7 +3086,7 @@
   "rank": null,
   "country": "USA",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-university-of-florida-oliver-crawford": {
   "found": true,
@@ -3251,7 +3252,9 @@
   "slug": "pinto-sansano",
   "rank": 2167,
   "country": "Spain",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 1940
  },
  "alumni-university-of-georgia-ryan-colby": {
   "found": true,
@@ -5157,7 +5160,7 @@
   "rank": null,
   "country": "Mexico",
   "asof": "2026-12-07",
-  "best_tries": 2
+  "best_tries": 3
  },
  "alumni-elon-veljko-krstic": {
   "found": true,
@@ -5678,7 +5681,7 @@
   "rank": null,
   "country": "USA",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-northern-kentucky-jody-maginley": {
   "found": false,
@@ -5793,7 +5796,7 @@
   "rank": null,
   "country": "France",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-keiser-didrik-liljekvist": {
   "found": true,
@@ -5886,7 +5889,7 @@
   "rank": null,
   "country": "Great Britain",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-michigan-evan-king": {
   "found": true,
@@ -6092,7 +6095,7 @@
   "rank": null,
   "country": "France",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-purdue-gergely-madarasz": {
   "found": true,
@@ -6100,7 +6103,7 @@
   "rank": null,
   "country": "Hungary",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-toledo-hanamichi-carvajal": {
   "found": false,
@@ -6220,7 +6223,7 @@
   "rank": null,
   "country": "Netherlands",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-wisconsin-michael-minasyan": {
   "found": true,
@@ -6246,7 +6249,7 @@
   "rank": null,
   "country": "Canada",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-north-georgia-robin-eldin": {
   "found": true,
@@ -6263,7 +6266,7 @@
   "rank": null,
   "country": "USA",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-catawba-thomas-kostka": {
   "found": true,
@@ -6271,7 +6274,7 @@
   "rank": null,
   "country": "France",
   "asof": "2026-12-07",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-boise-state-idriss-haddouch": {
   "found": true,
@@ -6296,63 +6299,81 @@
   "slug": "slump",
   "rank": 2167,
   "country": "Netherlands",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 505
  },
  "alumni-lee-tn-wihan-van-der-merwe": {
   "found": true,
   "slug": "van-der-merwe-8126b",
   "rank": 2221,
   "country": "Australia",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 2148
  },
  "alumni-pepperdine-petr-iamachkine": {
   "found": true,
   "slug": "iamachkine-80753",
   "rank": 2252,
   "country": "Peru",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 1248
  },
  "alumni-california-tiago-silva": {
   "found": true,
   "slug": "silva-f5740",
   "rank": 2278,
   "country": "Portugal",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 1184
  },
  "alumni-washburn-tim-hammes": {
   "found": true,
   "slug": "hammes",
   "rank": 2252,
   "country": "Germany",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 1981
  },
  "alumni-etsu-milledge-cossu": {
   "found": true,
   "slug": "cossu",
   "rank": 1710,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 1654
  },
  "alumni-lander-nick-beamish": {
   "found": true,
   "slug": "beamish",
   "rank": 2302,
   "country": "New Zealand",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 2274
  },
  "alumni-auburn-william-nolan": {
   "found": true,
   "slug": "nolan-b5b2f",
   "rank": 2313,
   "country": "Great Britain",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 1782
  },
  "alumni-miami-fl-oren-vasser": {
   "found": true,
   "slug": "vasser",
   "rank": 2308,
   "country": "USA",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 1360
  },
  "smu-trevor-svajda": {
   "found": true,
@@ -7431,14 +7452,18 @@
   "slug": "debru-5353d",
   "rank": 464,
   "country": "France",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 233
  },
  "alumni-wake-forest-mees-rottgering": {
   "found": true,
   "slug": "rottgering",
   "rank": 254,
   "country": "Netherlands",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 254
  },
  "usc-jakub-filip": {
   "found": true,
@@ -7517,6 +7542,8 @@
   "slug": "tarvet",
   "rank": 212,
   "country": "Great Britain",
-  "asof": "2026-12-07"
+  "asof": "2026-12-07",
+  "best_tries": 1,
+  "best": 209
  }
 }

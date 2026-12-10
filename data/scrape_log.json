@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:43:01+00:00",
+ "updated": "2026-12-10T09:39:49+00:00",
  "atp": [
   {
    "step": "challenger levels",
@@ -136,7 +136,7 @@
    "id": "te-la-paz-challenger-2026",
    "name": "La Paz Challenger",
    "status": "current",
-   "entries": 15,
+   "entries": 14,
    "matches": 15,
    "data": true
   },
@@ -155,7 +155,7 @@
    "name": "Nonthaburi 3 Challenger",
    "status": "current",
    "entries": 7,
-   "matches": 8,
+   "matches": 9,
    "data": true
   },
   {
@@ -203,8 +203,8 @@
   },
   {
    "step": "career high",
-   "tried": 120,
-   "read": 107
+   "tried": 27,
+   "read": 13
   }
  ]
 }

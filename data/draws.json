@@ -191552,7 +191552,7 @@
     "name": "Matthias Ujvary",
     "country": "AUT",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -191564,19 +191564,15 @@
      "alumni-oklahoma-state-alessio-basile"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "2"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "7",
+     "5"
     ]
    ],
    "live": false
@@ -191624,7 +191620,7 @@
     "name": "Alessandro Spadola",
     "country": "ITA",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -191634,19 +191630,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "1"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "3"
     ]
    ],
    "live": false
@@ -191666,22 +191658,18 @@
     "name": "Iannis Miletich",
     "country": "ITA",
     "seed": "7",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "4",
+     "6"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "4",
+     "6"
     ]
    ],
    "live": false
@@ -191799,13 +191787,114 @@
     "name": "Nicola Rispoli",
     "country": "ITA",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
     "name": "Dragos Nicolae Madaras",
     "country": "SWE",
     "seed": "2",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "3",
+     "6"
+    ],
+    [
+     "1",
+     "1"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-tur-2026-032",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Matthias Ujvary",
+    "country": "AUT",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-tur-2026-032",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Alessandro Spadola",
+    "country": "ITA",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Iannis Miletich",
+    "country": "ITA",
+    "seed": "7",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-tur-2026-032",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Nicola Rispoli",
+    "country": "ITA",
+    "seed": "",
     "winner": false,
     "roster": []
    },
@@ -192371,16 +192460,8 @@
    "winner": 0,
    "sets": [
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "0",
+     "1"
     ]
    ],
    "live": false
@@ -192400,24 +192481,24 @@
     "name": "Fons Van Sambeek",
     "country": "NED",
     "seed": "5",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-nc-state-fons-van-sambeek"
     ]
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "7",
+     "6(4)"
     ],
     [
-     "",
-     ""
+     "1",
+     "6"
     ],
     [
-     "",
-     ""
+     "6(8)",
+     "7"
     ]
    ],
    "live": false
@@ -192504,7 +192585,7 @@
     "name": "Nikolas Baker",
     "country": "AUS",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -192514,19 +192595,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "2"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "7",
+     "5"
     ]
    ],
    "live": false
@@ -192585,24 +192662,20 @@
     "name": "Nick Beamish",
     "country": "NZL",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-lander-nick-beamish"
     ]
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "6(4)",
+     "7"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6(1)",
+     "7"
     ]
    ],
    "live": false
@@ -192634,6 +192707,43 @@
     [
      "1",
      "6"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-nzl-2026-002",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Fons Van Sambeek",
+    "country": "NED",
+    "seed": "5",
+    "winner": false,
+    "roster": [
+     "alumni-nc-state-fons-van-sambeek"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
     ]
    ],
    "live": false
@@ -192680,8 +192790,8 @@
    "draw": "Main Draw",
    "round": "Quarter-finals",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Nikolas Baker",
+    "country": "AUS",
     "seed": "",
     "winner": false,
     "roster": []
@@ -192715,11 +192825,13 @@
    "draw": "Main Draw",
    "round": "Quarter-finals",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Nick Beamish",
+    "country": "NZL",
     "seed": "",
     "winner": false,
-    "roster": []
+    "roster": [
+     "alumni-lander-nick-beamish"
+    ]
    },
    "p2": {
     "name": "Jacob Bradshaw",
@@ -193218,22 +193330,18 @@
     "name": "Mateo Carballo",
     "country": "ARG",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "5",
+     "7"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "2",
+     "6"
     ]
    ],
    "live": false
@@ -193253,24 +193361,24 @@
     "name": "Manuel Plunger",
     "country": "ITA",
     "seed": "2",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-clemson-manuel-plunger"
     ]
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "2",
+     "6"
     ],
     [
-     "",
-     ""
+     "6",
+     "2"
     ],
     [
-     "",
-     ""
+     "6(3)",
+     "7"
     ]
    ],
    "live": false
@@ -193508,6 +193616,43 @@
     "seed": "",
     "winner": false,
     "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-per-2026-002",
+   "draw": "Main Draw",
+   "round": "2nd Round",
+   "p1": {
+    "name": "Mateo Carballo",
+    "country": "ARG",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Manuel Plunger",
+    "country": "ITA",
+    "seed": "2",
+    "winner": false,
+    "roster": [
+     "alumni-clemson-manuel-plunger"
+    ]
    },
    "winner": 0,
    "sets": [
@@ -194760,7 +194905,7 @@
     "name": "Alan Fernando Rubio Fierros",
     "country": "MEX",
     "seed": "6",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-ucf-alan-fernando-rubio-fierros"
     ]
@@ -194774,19 +194919,19 @@
      "alumni-ucsb-lucca-liu"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "1",
+     "6"
     ],
     [
-     "",
-     ""
+     "7",
+     "6(5)"
     ],
     [
-     "",
-     ""
+     "7",
+     "6(4)"
     ]
    ],
    "live": false
@@ -195137,11 +195282,13 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
-    "seed": "",
+    "name": "Alan Fernando Rubio Fierros",
+    "country": "MEX",
+    "seed": "6",
     "winner": false,
-    "roster": []
+    "roster": [
+     "alumni-ucf-alan-fernando-rubio-fierros"
+    ]
    },
    "p2": {
     "name": "Olaf Pieczkowski",
@@ -196632,7 +196779,7 @@
     "name": "Saba Purtseladze",
     "country": "GEO",
     "seed": "3",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -196642,19 +196789,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "3"
     ]
    ],
    "live": false
@@ -196809,13 +196952,79 @@
     "name": "Aristarkh Safonov",
     "country": "",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
     "name": "Alec Beckley",
     "country": "RSA",
     "seed": "2",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "3"
+    ],
+    [
+     "6",
+     "1"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-egy-2026-036",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Saba Purtseladze",
+    "country": "GEO",
+    "seed": "3",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-egy-2026-036",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Aristarkh Safonov",
+    "country": "",
+    "seed": "",
     "winner": false,
     "roster": []
    },
@@ -198990,7 +199199,7 @@
     "name": "Arthur Weber",
     "country": "FRA",
     "seed": "1",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-saint-marys-california-arthur-weber"
     ]
@@ -199002,19 +199211,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "2"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "4"
     ]
    ],
    "live": true
@@ -199034,24 +199239,20 @@
     "name": "Shu Matsuoka",
     "country": "JPN",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-arizona-state-shu-matsuoka"
     ]
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "3",
+     "6"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "3",
+     "6"
     ]
    ],
    "live": true
@@ -199071,22 +199272,18 @@
     "name": "Chan-Yeong Oh",
     "country": "KOR",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "4",
+     "6"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6(0)",
+     "7"
     ]
    ],
    "live": true
@@ -199134,7 +199331,7 @@
     "name": "Maximilian Marterer",
     "country": "GER",
     "seed": "6",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -199144,19 +199341,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "2"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "2"
     ]
    ],
    "live": true
@@ -199169,7 +199362,7 @@
     "name": "Pierre Yves Bailly",
     "country": "BEL",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-university-of-texas-at-austin-pierre-yves-bailly"
     ]
@@ -199183,19 +199376,15 @@
      "alumni-yale-vignesh-gogineni"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "3"
     ]
    ],
    "live": true
@@ -199208,12 +199397,109 @@
     "name": "Kosuke Ogura",
     "country": "JPN",
     "seed": "8",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
     "name": "Kai-i Wang",
     "country": "TPE",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "4",
+     "1"
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-005",
+   "draw": "Main Draw",
+   "round": "2nd Round",
+   "p1": {
+    "name": "Imran Daniel Abdul Hazli",
+    "country": "MAS",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "M Rifqi Fitriadi",
+    "country": "INA",
+    "seed": "2",
+    "winner": true,
+    "roster": []
+   },
+   "winner": 2,
+   "sets": [
+    [
+     "3",
+     "6"
+    ],
+    [
+     "4",
+     "6"
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-005",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Arthur Weber",
+    "country": "FRA",
+    "seed": "1",
+    "winner": false,
+    "roster": [
+     "alumni-saint-marys-california-arthur-weber"
+    ]
+   },
+   "p2": {
+    "name": "Shu Matsuoka",
+    "country": "JPN",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "alumni-arizona-state-shu-matsuoka"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-005",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Chan-Yeong Oh",
+    "country": "KOR",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "",
+    "country": "",
     "seed": "",
     "winner": false,
     "roster": []
@@ -199238,11 +199524,48 @@
   {
    "tournament": "m-itf-sgp-2026-005",
    "draw": "Main Draw",
-   "round": "2nd Round",
+   "round": "Quarter-finals",
    "p1": {
-    "name": "Imran Daniel Abdul Hazli",
-    "country": "MAS",
+    "name": "Maximilian Marterer",
+    "country": "GER",
+    "seed": "6",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Pierre Yves Bailly",
+    "country": "BEL",
     "seed": "",
+    "winner": false,
+    "roster": [
+     "alumni-university-of-texas-at-austin-pierre-yves-bailly"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-005",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Kosuke Ogura",
+    "country": "JPN",
+    "seed": "8",
     "winner": false,
     "roster": []
    },
@@ -223775,6 +224098,33 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
+    "name": "Felipe De Dios",
+    "country": "Argentina",
+    "seed": "",
+    "winner": false,
+    "roster": [],
+    "rank": 881,
+    "key": "LL",
+    "slot": 27
+   },
+   "p2": {
+    "name": "Nicolas Jarry",
+    "country": "Chile",
+    "seed": "",
+    "winner": false,
+    "roster": [],
+    "rank": 746,
+    "slot": 26
+   },
+   "winner": 0,
+   "sets": [],
+   "live": true
+  },
+  {
+   "tournament": "te-la-paz-challenger-2026",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
     "name": "Keshav Chopra",
     "country": "USA",
     "seed": "",
@@ -224305,34 +224655,6 @@
      "2"
     ]
    ],
-   "live": false
-  },
-  {
-   "tournament": "te-la-paz-challenger-2026",
-   "draw": "Main Draw",
-   "round": "1st Round",
-   "p1": {
-    "name": "Nicolas Jarry",
-    "country": "Chile",
-    "seed": "",
-    "winner": false,
-    "roster": [],
-    "rank": 746,
-    "slot": 26
-   },
-   "p2": {
-    "name": "Lorenzo Claverie",
-    "country": "Italy",
-    "seed": "",
-    "winner": false,
-    "roster": [
-     "alumni-university-of-florida-lorenzo-claverie"
-    ],
-    "rank": 667,
-    "slot": 27
-   },
-   "winner": 0,
-   "sets": [],
    "live": false
   },
   {
@@ -226162,6 +226484,162 @@
   }
  ],
  "te-nonthaburi-3-challenger-2026": [
+  {
+   "tournament": "te-nonthaburi-3-challenger-2026",
+   "draw": "Main Draw",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Casey Hoole",
+    "country": "Australia",
+    "seed": "",
+    "winner": true,
+    "roster": [
+     "alumni-university-of-south-carolina-casey-hoole"
+    ],
+    "rank": 602,
+    "slot": 11
+   },
+   "p2": {
+    "name": "Kasidit Samrej",
+    "country": "Thailand",
+    "seed": "4",
+    "winner": false,
+    "roster": [],
+    "rank": 341,
+    "slot": 8
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "3"
+    ],
+    [
+     "6",
+     "2"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-3-challenger-2026",
+   "draw": "Main Draw",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Cui",
+    "country": "",
+    "seed": "8",
+    "winner": true,
+    "roster": [],
+    "rank": null,
+    "slot": 15
+   },
+   "p2": {
+    "name": "Naoya Honda",
+    "country": "Japan",
+    "seed": "",
+    "winner": false,
+    "roster": [],
+    "rank": 492,
+    "slot": 12
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "3",
+     "6"
+    ],
+    [
+     "6",
+     "4"
+    ],
+    [
+     "7",
+     "6(3)"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-3-challenger-2026",
+   "draw": "Main Draw",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Max Purcell",
+    "country": "Australia",
+    "seed": "",
+    "winner": true,
+    "roster": [],
+    "rank": 626,
+    "key": "Q",
+    "slot": 26
+   },
+   "p2": {
+    "name": "Yaroslav Demin",
+    "country": "Russia",
+    "seed": "7",
+    "winner": false,
+    "roster": [],
+    "rank": 367,
+    "slot": 24
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "3"
+    ],
+    [
+     "2",
+     "6"
+    ],
+    [
+     "6",
+     "4"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-3-challenger-2026",
+   "draw": "Main Draw",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Filip Peliwo",
+    "country": "Poland",
+    "seed": "",
+    "winner": true,
+    "roster": [],
+    "rank": 616,
+    "key": "Q",
+    "slot": 28
+   },
+   "p2": {
+    "name": "Marat Sharipov",
+    "country": "Russia",
+    "seed": "2",
+    "winner": false,
+    "roster": [],
+    "rank": 225,
+    "slot": 31
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "4"
+    ],
+    [
+     "1",
+     "6"
+    ],
+    [
+     "6",
+     "3"
+    ]
+   ],
+   "live": false
+  },
   {
    "tournament": "te-nonthaburi-3-challenger-2026",
    "draw": "Main Draw",
