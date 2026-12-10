@@ -918,8 +918,8 @@
     app.innerHTML = '<p class="crumbs"><a href="#/alumni">Former college tennis players</a></p><h1>' + esc(team.school) + " former college tennis players</h1>" +
       '<div class="facts"><span><b>' + team.players.length + "</b> tracked</span>" +
       (DATA.teams[key] ? '<span><a href="#/team/' + esc(key) + '">Current team →</a></span>' : "") + "</div>" +
-      '<div class="section"><h2>On tour</h2>' + (blocks || empty("No alumni from this school are in tracked events right now.")) + "</div>" +
-      '<div class="section"><h2>Former players</h2><ul class="grid">' + roster + "</ul></div>";
+      '<div class="section"><h2>Former players</h2><ul class="grid">' + roster + "</ul></div>" +
+      '<div class="section"><h2>On tour</h2>' + (blocks || empty("No alumni from this school are in tracked events right now.")) + "</div>";
   }
 
   function pageFollowing() {
