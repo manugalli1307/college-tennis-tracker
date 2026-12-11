@@ -83925,7 +83925,7 @@
    "name": "Cesar Bouchelaghem",
    "country": "FRA",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-washington-cesar-bouchelaghem"
    ]
@@ -83937,19 +83937,15 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": false
@@ -83962,7 +83958,7 @@
    "name": "Nicolas Tepmahc",
    "country": "FRA",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -83974,19 +83970,15 @@
     "alumni-duke-remy-dugardin"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": false
@@ -83999,7 +83991,7 @@
    "name": "Daniel Domingos",
    "country": "ANG",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -84010,6 +84002,39 @@
    "roster": [
     "alumni-weber-state-kris-van-wyk"
    ]
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "7",
+    "6(5)"
+   ],
+   [
+    "6",
+    "1"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-tun-2026-051",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Cesar Bouchelaghem",
+   "country": "FRA",
+   "seed": "1",
+   "winner": false,
+   "roster": [
+    "alumni-washington-cesar-bouchelaghem"
+   ]
+  },
+  "p2": {
+   "name": "Nicolas Tepmahc",
+   "country": "FRA",
+   "seed": "3",
+   "winner": false,
+   "roster": []
   },
   "winner": 0,
   "sets": [
@@ -86461,7 +86486,7 @@
    "name": "Arthur Weber",
    "country": "FRA",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-saint-marys-california-arthur-weber"
    ]
@@ -86474,6 +86499,80 @@
    "roster": [
     "alumni-arizona-state-shu-matsuoka"
    ]
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "5",
+    "7"
+   ],
+   [
+    "6",
+    "4"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-sgp-2026-005",
+  "draw": "Main Draw",
+  "round": "Quarter-finals",
+  "p1": {
+   "name": "Maximilian Marterer",
+   "country": "GER",
+   "seed": "6",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Pierre Yves Bailly",
+   "country": "BEL",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-texas-at-austin-pierre-yves-bailly"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "5",
+    "7"
+   ],
+   [
+    "6",
+    "4"
+   ],
+   [
+    "6(4)",
+    "7"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-sgp-2026-005",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Arthur Weber",
+   "country": "FRA",
+   "seed": "1",
+   "winner": false,
+   "roster": [
+    "alumni-saint-marys-california-arthur-weber"
+   ]
+  },
+  "p2": {
+   "name": "Chan-Yeong Oh",
+   "country": "KOR",
+   "seed": "",
+   "winner": false,
+   "roster": []
   },
   "winner": 0,
   "sets": [
@@ -86495,15 +86594,8 @@
  {
   "tournament": "m-itf-sgp-2026-005",
   "draw": "Main Draw",
-  "round": "Quarter-finals",
+  "round": "Semi-finals",
   "p1": {
-   "name": "Maximilian Marterer",
-   "country": "GER",
-   "seed": "6",
-   "winner": false,
-   "roster": []
-  },
-  "p2": {
    "name": "Pierre Yves Bailly",
    "country": "BEL",
    "seed": "",
@@ -86511,6 +86603,13 @@
    "roster": [
     "alumni-university-of-texas-at-austin-pierre-yves-bailly"
    ]
+  },
+  "p2": {
+   "name": "Kosuke Ogura",
+   "country": "JPN",
+   "seed": "8",
+   "winner": false,
+   "roster": []
   },
   "winner": 0,
   "sets": [
@@ -99288,6 +99387,43 @@
    [
     "6",
     "4"
+   ],
+   [
+    "6",
+    "2"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-nonthaburi-3-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Quarterfinals",
+  "p1": {
+   "name": "Casey Hoole",
+   "country": "Australia",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-south-carolina-casey-hoole"
+   ],
+   "rank": 602,
+   "slot": 11
+  },
+  "p2": {
+   "name": "Jie Cui",
+   "country": "China",
+   "seed": "8",
+   "winner": false,
+   "roster": [],
+   "rank": 374,
+   "slot": 15
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "3"
    ],
    [
     "6",
