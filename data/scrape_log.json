@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-10T09:39:49+00:00",
+ "updated": "2026-12-11T04:34:51+00:00",
  "atp": [
+  {
+   "step": "calendar 2027",
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
+   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n11.12. 05:33, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
+  },
   {
    "step": "challenger levels",
    "found": 19
@@ -128,7 +133,7 @@
    "name": "Copenhagen Challenger",
    "status": "current",
    "entries": 26,
-   "matches": 26,
+   "matches": 30,
    "data": true
   },
   {
@@ -137,7 +142,7 @@
    "name": "La Paz Challenger",
    "status": "current",
    "entries": 14,
-   "matches": 15,
+   "matches": 16,
    "data": true
   },
   {
@@ -146,7 +151,7 @@
    "name": "Monastir 3 Challenger",
    "status": "current",
    "entries": 12,
-   "matches": 13,
+   "matches": 14,
    "data": true
   },
   {
@@ -164,7 +169,7 @@
    "name": "Trnava 2 Challenger",
    "status": "current",
    "entries": 18,
-   "matches": 19,
+   "matches": 21,
    "data": true
   },
   {
@@ -173,7 +178,7 @@
    "name": "Rio de Janeiro Challenger",
    "status": "current",
    "entries": 4,
-   "matches": 5,
+   "matches": 6,
    "data": true
   },
   {
@@ -191,8 +196,38 @@
    "data": true
   },
   {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "martin landaluce appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "darwin blanch appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "jan kumstat appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "moise kouame appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "rei sakamoto appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "pierluigi basile appears twice in Round"
+  },
+  {
    "step": "profiles opened",
-   "count": 0
+   "count": 58
   }
  ],
  "ranks": [
@@ -203,8 +238,8 @@
   },
   {
    "step": "career high",
-   "tried": 27,
-   "read": 13
+   "tried": 13,
+   "read": 0
   }
  ]
 }
