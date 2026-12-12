@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-11T11:09:01+00:00",
+ "updated": "2026-12-12T04:22:19+00:00",
  "atp": [
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n11.12. 12:08, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
+   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n12.12. 05:21, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
   },
   {
    "step": "challenger levels",
-   "found": 19
+   "found": 23
   },
   {
    "step": "event",
@@ -133,7 +133,7 @@
    "name": "Copenhagen Challenger",
    "status": "current",
    "entries": 26,
-   "matches": 30,
+   "matches": 32,
    "data": true
   },
   {
@@ -142,7 +142,7 @@
    "name": "La Paz Challenger",
    "status": "current",
    "entries": 14,
-   "matches": 16,
+   "matches": 19,
    "data": true
   },
   {
@@ -151,7 +151,7 @@
    "name": "Monastir 3 Challenger",
    "status": "current",
    "entries": 12,
-   "matches": 14,
+   "matches": 15,
    "data": true
   },
   {
@@ -169,7 +169,7 @@
    "name": "Trnava 2 Challenger",
    "status": "current",
    "entries": 18,
-   "matches": 21,
+   "matches": 23,
    "data": true
   },
   {
@@ -178,7 +178,7 @@
    "name": "Rio de Janeiro Challenger",
    "status": "current",
    "entries": 4,
-   "matches": 6,
+   "matches": 8,
    "data": true
   },
   {
@@ -194,6 +194,36 @@
    "entries": 0,
    "matches": 0,
    "data": true
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "darwin blanch appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "martin landaluce appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "rei sakamoto appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "moise kouame appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "jan kumstat appears twice in Round"
+  },
+  {
+   "step": "draw check",
+   "id": "te-next-gen-atp-finals-2026",
+   "problem": "pierluigi basile appears twice in Round"
   },
   {
    "step": "draw check",
@@ -226,8 +256,44 @@
    "problem": "pierluigi basile appears twice in Round"
   },
   {
+   "step": "event",
+   "id": "te-blumenau-challenger-2026",
+   "name": "Blumenau Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
+   "step": "event",
+   "id": "te-guanzate-challenger-2026",
+   "name": "Guanzate Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
+   "step": "event",
+   "id": "te-la-paz-2-challenger-2026",
+   "name": "La Paz 2 Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
+   "step": "event",
+   "id": "te-nonthaburi-4-challenger-2026",
+   "name": "Nonthaburi 4 Challenger",
+   "status": "upcoming",
+   "entries": 0,
+   "matches": 0,
+   "data": false
+  },
+  {
    "step": "profiles opened",
-   "count": 1
+   "count": 89
   }
  ],
  "ranks": [
@@ -238,7 +304,7 @@
   },
   {
    "step": "career high",
-   "tried": 1,
+   "tried": 0,
    "read": 0
   }
  ]
