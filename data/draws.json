@@ -192804,7 +192804,7 @@
     "name": "Archie Stewart",
     "country": "NZL",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -192816,19 +192816,15 @@
      "alumni-nc-state-fons-van-sambeek"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "7",
+     "6(4)"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "0"
     ]
    ],
    "live": false
@@ -192939,8 +192935,8 @@
    "draw": "Main Draw",
    "round": "Semi-finals",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Archie Stewart",
+    "country": "NZL",
     "seed": "",
     "winner": false,
     "roster": []
@@ -194943,16 +194939,8 @@
    "winner": 0,
    "sets": [
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "5",
+     "4"
     ]
    ],
    "live": false
@@ -194978,16 +194966,12 @@
    "winner": 0,
    "sets": [
     [
-     "",
-     ""
+     "6(4)",
+     "7"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "6"
     ]
    ],
    "live": false
@@ -198024,6 +198008,37 @@
     "name": "Aristarkh Safonov",
     "country": "",
     "seed": "",
+    "winner": true,
+    "roster": []
+   },
+   "winner": 2,
+   "sets": [
+    [
+     "2",
+     "6"
+    ],
+    [
+     "2",
+     "6"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-egy-2026-036",
+   "draw": "Main Draw",
+   "round": "Final",
+   "p1": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Aristarkh Safonov",
+    "country": "",
+    "seed": "",
     "winner": false,
     "roster": []
    },
@@ -198969,24 +198984,24 @@
     "name": "Edoardo Cherie Ligniere",
     "country": "ITA",
     "seed": "3",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-clemson-edoardo-cherie-ligniere"
     ]
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "1"
     ],
     [
-     "",
-     ""
+     "6(3)",
+     "7"
     ],
     [
-     "",
-     ""
+     "6(5)",
+     "7"
     ]
    ],
    "live": false
@@ -199001,6 +199016,41 @@
     "seed": "",
     "winner": false,
     "roster": []
+   },
+   "p2": {
+    "name": "Mohammad Alkotop",
+    "country": "JOR",
+    "seed": "",
+    "winner": true,
+    "roster": [
+     "ucf-mohammad-alkotop"
+    ]
+   },
+   "winner": 2,
+   "sets": [
+    [
+     "6(3)",
+     "7"
+    ],
+    [
+     "5",
+     "7"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-pak-2026-004",
+   "draw": "Main Draw",
+   "round": "Final",
+   "p1": {
+    "name": "Edoardo Cherie Ligniere",
+    "country": "ITA",
+    "seed": "3",
+    "winner": false,
+    "roster": [
+     "alumni-clemson-edoardo-cherie-ligniere"
+    ]
    },
    "p2": {
     "name": "Mohammad Alkotop",
@@ -200991,6 +201041,37 @@
     "roster": [
      "alumni-university-of-texas-at-austin-pierre-yves-bailly"
     ]
+   },
+   "p2": {
+    "name": "Kosuke Ogura",
+    "country": "JPN",
+    "seed": "8",
+    "winner": true,
+    "roster": []
+   },
+   "winner": 2,
+   "sets": [
+    [
+     "4",
+     "6"
+    ],
+    [
+     "3",
+     "6"
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-005",
+   "draw": "Main Draw",
+   "round": "Final",
+   "p1": {
+    "name": "Chan-Yeong Oh",
+    "country": "KOR",
+    "seed": "",
+    "winner": false,
+    "roster": []
    },
    "p2": {
     "name": "Kosuke Ogura",
@@ -212377,12 +212458,12 @@
     "slot": 28
    },
    "p2": {
-    "name": "Storck Franca",
-    "country": "",
+    "name": "Leonardo Storck Franca",
+    "country": "Brazil",
     "seed": "",
     "winner": false,
     "roster": [],
-    "rank": null,
+    "rank": 1262,
     "key": "WC",
     "slot": 29
    },
@@ -228873,6 +228954,83 @@
   {
    "tournament": "te-nonthaburi-3-challenger-2026",
    "draw": "Main Draw",
+   "round": "Semifinals",
+   "p1": {
+    "name": "Max Purcell",
+    "country": "Australia",
+    "seed": "",
+    "winner": true,
+    "roster": [],
+    "rank": 626,
+    "key": "Q",
+    "slot": 26
+   },
+   "p2": {
+    "name": "Maximus Jones",
+    "country": "Thailand",
+    "seed": "",
+    "winner": false,
+    "roster": [],
+    "rank": 484,
+    "slot": 19
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "1"
+    ],
+    [
+     "6",
+     "3"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-3-challenger-2026",
+   "draw": "Main Draw",
+   "round": "Semifinals",
+   "p1": {
+    "name": "Matthew Dellavedova",
+    "country": "Australia",
+    "seed": "1",
+    "winner": true,
+    "roster": [],
+    "rank": 218,
+    "slot": 0
+   },
+   "p2": {
+    "name": "Casey Hoole",
+    "country": "Australia",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "alumni-university-of-south-carolina-casey-hoole"
+    ],
+    "rank": 606,
+    "slot": 11
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "4",
+     "6"
+    ],
+    [
+     "7",
+     "6(2)"
+    ],
+    [
+     "6",
+     "2"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-3-challenger-2026",
+   "draw": "Main Draw",
    "round": "Quarterfinals",
    "p1": {
     "name": "Max Purcell",
@@ -228915,7 +229073,7 @@
     "name": "Maximus Jones",
     "country": "Thailand",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [],
     "rank": 484,
     "slot": 19
@@ -228929,9 +229087,9 @@
     "rank": null,
     "slot": 21
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [],
-   "live": true
+   "live": false
   },
   {
    "tournament": "te-nonthaburi-3-challenger-2026",

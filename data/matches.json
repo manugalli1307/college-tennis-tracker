@@ -82953,7 +82953,7 @@
    "name": "Archie Stewart",
    "country": "NZL",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -82965,19 +82965,15 @@
     "alumni-nc-state-fons-van-sambeek"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "7",
+    "6(4)"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "0"
    ]
   ],
   "live": false
@@ -84064,16 +84060,8 @@
   "winner": 0,
   "sets": [
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "5",
+    "4"
    ]
   ],
   "live": false
@@ -85894,24 +85882,24 @@
    "name": "Edoardo Cherie Ligniere",
    "country": "ITA",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-clemson-edoardo-cherie-ligniere"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "1"
    ],
    [
-    "",
-    ""
+    "6(3)",
+    "7"
    ],
    [
-    "",
-    ""
+    "6(5)",
+    "7"
    ]
   ],
   "live": false
@@ -85926,6 +85914,41 @@
    "seed": "",
    "winner": false,
    "roster": []
+  },
+  "p2": {
+   "name": "Mohammad Alkotop",
+   "country": "JOR",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "ucf-mohammad-alkotop"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "6(3)",
+    "7"
+   ],
+   [
+    "5",
+    "7"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-pak-2026-004",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Edoardo Cherie Ligniere",
+   "country": "ITA",
+   "seed": "3",
+   "winner": false,
+   "roster": [
+    "alumni-clemson-edoardo-cherie-ligniere"
+   ]
   },
   "p2": {
    "name": "Mohammad Alkotop",
@@ -86901,22 +86924,18 @@
    "name": "Kosuke Ogura",
    "country": "JPN",
    "seed": "8",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "4",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "3",
+    "6"
    ]
   ],
   "live": true
@@ -99917,6 +99936,47 @@
    [
     "6",
     "4"
+   ],
+   [
+    "6",
+    "2"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-nonthaburi-3-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Matthew Dellavedova",
+   "country": "Australia",
+   "seed": "1",
+   "winner": true,
+   "roster": [],
+   "rank": 218,
+   "slot": 0
+  },
+  "p2": {
+   "name": "Casey Hoole",
+   "country": "Australia",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-university-of-south-carolina-casey-hoole"
+   ],
+   "rank": 606,
+   "slot": 11
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "4",
+    "6"
+   ],
+   [
+    "7",
+    "6(2)"
    ],
    [
     "6",
