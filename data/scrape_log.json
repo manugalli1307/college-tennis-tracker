@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T03:00:07+00:00",
+ "updated": "2026-12-13T09:22:17+00:00",
  "atp": [
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n13.12. 03:58, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
+   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n13.12. 10:21, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
   },
   {
    "step": "challenger levels",
@@ -259,7 +259,7 @@
    "step": "event",
    "id": "te-blumenau-challenger-2026",
    "name": "Blumenau Challenger",
-   "status": "current",
+   "status": "upcoming",
    "entries": 4,
    "matches": 0,
    "data": true
@@ -283,22 +283,22 @@
    "id": "te-la-paz-2-challenger-2026",
    "name": "La Paz 2 Challenger",
    "status": "upcoming",
-   "entries": 0,
+   "entries": 13,
    "matches": 0,
-   "data": false
+   "data": true
   },
   {
    "step": "event",
    "id": "te-nonthaburi-4-challenger-2026",
    "name": "Nonthaburi 4 Challenger",
    "status": "upcoming",
-   "entries": 6,
+   "entries": 7,
    "matches": 0,
    "data": true
   },
   {
    "step": "profiles opened",
-   "count": 71
+   "count": 1
   }
  ],
  "ranks": [
