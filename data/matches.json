@@ -82969,7 +82969,7 @@
   "sets": [
    [
     "7",
-    "6(4)"
+    "6(3)"
    ],
    [
     "6",
@@ -83545,22 +83545,18 @@
    "name": "Noah Lopez",
    "country": "SUI",
    "seed": "5",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "2",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "4",
+    "6"
    ]
   ],
   "live": false
@@ -84045,7 +84041,7 @@
    "name": "Cesar Bouchelaghem",
    "country": "FRA",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-washington-cesar-bouchelaghem"
    ]
@@ -84057,11 +84053,52 @@
    "winner": false,
    "roster": []
   },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "6",
+    "3"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-tun-2026-051",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Cesar Bouchelaghem",
+   "country": "FRA",
+   "seed": "1",
+   "winner": false,
+   "roster": [
+    "alumni-washington-cesar-bouchelaghem"
+   ]
+  },
+  "p2": {
+   "name": "Aljaz Jeran",
+   "country": "SLO",
+   "seed": "8",
+   "winner": false,
+   "roster": []
+  },
   "winner": 0,
   "sets": [
    [
-    "5",
-    "4"
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
    ]
   ],
   "live": false
@@ -84966,24 +85003,20 @@
    "name": "Manvydas Balciunas",
    "country": "NED",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "university-of-san-diego-manvydas-balciunas"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "6(5)",
+    "7"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "2",
+    "6"
    ]
   ],
   "live": false
@@ -84999,6 +85032,41 @@
    "winner": false,
    "roster": [
     "alumni-uc-irvine-noah-zamora"
+   ]
+  },
+  "p2": {
+   "name": "Olaf Pieczkowski",
+   "country": "POL",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "lsu-olaf-pieczkowski"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "2",
+    "6"
+   ],
+   [
+    "1",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-usa-2026-055",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Manvydas Balciunas",
+   "country": "NED",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "university-of-san-diego-manvydas-balciunas"
    ]
   },
   "p2": {
@@ -85499,24 +85567,20 @@
    "name": "Yannick Theodor Alexandrescou",
    "country": "FRA",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": [
     "duke-yannick-theodor-alexandrescou"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "5",
+    "7"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "1",
+    "6"
    ]
   ],
   "live": false
@@ -85532,6 +85596,43 @@
    "winner": false,
    "roster": [
     "alumni-charlotte-ivan-dreycopp"
+   ]
+  },
+  "p2": {
+   "name": "Rodrigo Alujas",
+   "country": "MEX",
+   "seed": "2",
+   "winner": true,
+   "roster": []
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "4",
+    "6"
+   ],
+   [
+    "7",
+    "5"
+   ],
+   [
+    "1",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-chi-2026-007",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Yannick Theodor Alexandrescou",
+   "country": "FRA",
+   "seed": "3",
+   "winner": false,
+   "roster": [
+    "duke-yannick-theodor-alexandrescou"
    ]
   },
   "p2": {
@@ -88952,7 +89053,7 @@
    "roster": [
     "alumni-miami-fl-adrien-burdet"
    ],
-   "rank": 1114
+   "rank": 1118
   },
   "winner": 1,
   "sets": [
@@ -89092,7 +89193,7 @@
    "roster": [
     "alumni-miami-fl-adrien-burdet"
    ],
-   "rank": 1114
+   "rank": 1118
   },
   "p2": {
    "name": "Noah Karma",
@@ -90508,7 +90609,7 @@
    "roster": [
     "alumni-tennessee-blaise-bicknell"
    ],
-   "rank": 389,
+   "rank": 388,
    "slot": 8
   },
   "winner": 1,
@@ -90588,7 +90689,7 @@
    "roster": [
     "alumni-university-of-florida-axel-nefve"
    ],
-   "rank": 816,
+   "rank": 729,
    "key": "Q",
    "slot": 20
   },
@@ -90628,7 +90729,7 @@
    "roster": [
     "university-of-oklahoma-luciano-ambrogi"
    ],
-   "rank": 347,
+   "rank": 341,
    "slot": 31
   },
   "winner": 1,
@@ -90748,7 +90849,7 @@
    "roster": [
     "alumni-university-of-florida-axel-nefve"
    ],
-   "rank": 816,
+   "rank": 729,
    "key": "Q",
    "slot": 20
   },
@@ -90758,7 +90859,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 739,
+   "rank": 746,
    "slot": 22
   },
   "winner": 1,
@@ -90832,7 +90933,7 @@
    "roster": [
     "tcu-oliver-bonding"
    ],
-   "rank": 521,
+   "rank": 529,
    "slot": 13
   },
   "winner": 1,
@@ -90864,7 +90965,7 @@
    "roster": [
     "alumni-tennessee-blaise-bicknell"
    ],
-   "rank": 389,
+   "rank": 388,
    "slot": 8
   },
   "p2": {
@@ -90875,7 +90976,7 @@
    "roster": [
     "alumni-california-theodore-dean"
    ],
-   "rank": 810,
+   "rank": 900,
    "slot": 11
   },
   "winner": 1,
@@ -90907,7 +91008,7 @@
    "roster": [
     "university-of-oklahoma-luciano-ambrogi"
    ],
-   "rank": 347,
+   "rank": 341,
    "slot": 31
   },
   "p2": {
@@ -90918,7 +91019,7 @@
    "roster": [
     "wake-forest-joaquin-guilleme"
    ],
-   "rank": 907,
+   "rank": 911,
    "slot": 29
   },
   "winner": 1,
@@ -90957,7 +91058,7 @@
    "roster": [
     "alumni-university-of-florida-lorenzo-claverie"
    ],
-   "rank": 667,
+   "rank": 625,
    "slot": 1
   },
   "winner": 1,
@@ -90997,7 +91098,7 @@
    "roster": [
     "alumni-ucla-jeffrey-fradkin"
    ],
-   "rank": 1613,
+   "rank": 1616,
    "key": "LL",
    "slot": 2
   },
@@ -91026,7 +91127,7 @@
    "roster": [
     "alumni-university-of-florida-axel-nefve"
    ],
-   "rank": 816,
+   "rank": 729,
    "key": "Q",
    "slot": 20
   },
@@ -91038,7 +91139,7 @@
    "roster": [
     "alumni-ucf-alan-fernando-rubio-fierros"
    ],
-   "rank": 896,
+   "rank": 901,
    "slot": 21
   },
   "winner": 1,
@@ -91103,7 +91204,7 @@
    "roster": [
     "university-of-oklahoma-luciano-ambrogi"
    ],
-   "rank": 347,
+   "rank": 341,
    "slot": 31
   },
   "p2": {
@@ -91112,7 +91213,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 1656,
+   "rank": 1658,
    "key": "Q",
    "slot": 30
   },
@@ -91150,7 +91251,7 @@
    "roster": [
     "alumni-western-michigan-benjamin-thomas-george"
    ],
-   "rank": 1018,
+   "rank": 1028,
    "slot": 17
   },
   "winner": 1,
@@ -91187,7 +91288,7 @@
    "roster": [
     "duke-yannick-theodor-alexandrescou"
    ],
-   "rank": 815,
+   "rank": 818,
    "slot": 5
   },
   "winner": 1,
@@ -91219,7 +91320,7 @@
    "roster": [
     "tcu-oliver-bonding"
    ],
-   "rank": 521,
+   "rank": 529,
    "slot": 13
   },
   "p2": {
@@ -91260,7 +91361,7 @@
    "roster": [
     "alumni-california-theodore-dean"
    ],
-   "rank": 810,
+   "rank": 900,
    "slot": 11
   },
   "p2": {
@@ -91309,7 +91410,7 @@
    "roster": [
     "arizona-state-ofek-shimanov"
    ],
-   "rank": 831,
+   "rank": 932,
    "key": "Q",
    "slot": 25
   },
@@ -91338,7 +91439,7 @@
    "roster": [
     "wake-forest-joaquin-guilleme"
    ],
-   "rank": 907,
+   "rank": 911,
    "slot": 29
   },
   "p2": {
@@ -91388,7 +91489,7 @@
    "roster": [
     "alumni-miami-fl-jesse-flores"
    ],
-   "rank": 758,
+   "rank": 766,
    "slot": 27
   },
   "winner": 1,
@@ -91416,7 +91517,7 @@
    "roster": [
     "alumni-tennessee-blaise-bicknell"
    ],
-   "rank": 389,
+   "rank": 388,
    "slot": 8
   },
   "p2": {
@@ -91427,7 +91528,7 @@
    "roster": [
     "mississippi-state-segundo-goity-zapico"
    ],
-   "rank": 1192,
+   "rank": 1194,
    "slot": 9
   },
   "winner": 1,
@@ -91457,7 +91558,7 @@
    "seed": "",
    "winner": true,
    "roster": [],
-   "rank": 1656
+   "rank": 1658
   },
   "p2": {
    "name": "Elijah Strode",
@@ -91498,7 +91599,7 @@
    "roster": [
     "arizona-state-ofek-shimanov"
    ],
-   "rank": 831
+   "rank": 932
   },
   "p2": {
    "name": "Jeffrey Fradkin",
@@ -91508,7 +91609,7 @@
    "roster": [
     "alumni-ucla-jeffrey-fradkin"
    ],
-   "rank": 1613
+   "rank": 1616
   },
   "winner": 1,
   "sets": [
@@ -91539,7 +91640,7 @@
    "roster": [
     "alumni-university-of-florida-axel-nefve"
    ],
-   "rank": 816
+   "rank": 729
   },
   "p2": {
    "name": "Brandon Perez",
@@ -91549,7 +91650,7 @@
    "roster": [
     "alumni-old-dominion-brandon-perez"
    ],
-   "rank": 1659
+   "rank": 1456
   },
   "winner": 1,
   "sets": [
@@ -91613,7 +91714,7 @@
    "seed": "",
    "winner": true,
    "roster": [],
-   "rank": 1656
+   "rank": 1658
   },
   "p2": {
    "name": "Herbert Jody Maginley",
@@ -91623,7 +91724,7 @@
    "roster": [
     "alumni-northern-kentucky-jody-maginley"
    ],
-   "rank": 1525
+   "rank": 1530
   },
   "winner": 1,
   "sets": [],
@@ -91641,7 +91742,7 @@
    "roster": [
     "alumni-ucla-jeffrey-fradkin"
    ],
-   "rank": 1613
+   "rank": 1616
   },
   "p2": {
    "name": "Stephen Slocombe",
@@ -91676,7 +91777,7 @@
    "roster": [
     "alumni-old-dominion-brandon-perez"
    ],
-   "rank": 1659
+   "rank": 1456
   },
   "p2": {
    "name": "Sebastian Diaz",
@@ -91719,7 +91820,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 2100
+   "rank": 2091
   },
   "winner": 1,
   "sets": [
@@ -92009,7 +92110,7 @@
    "roster": [
     "alumni-auburn-conner-huertas-del-pino"
    ],
-   "rank": 614
+   "rank": 620
   },
   "p2": {
    "name": "Gabriel Schenekenberg",
@@ -92052,7 +92153,7 @@
    "roster": [
     "alumni-west-florida-nicolas-barrientos"
    ],
-   "rank": 1252
+   "rank": 1259
   },
   "winner": 1,
   "sets": [],
@@ -92078,7 +92179,7 @@
    "roster": [
     "alumni-louisville-natan-rodrigues"
    ],
-   "rank": 1004
+   "rank": 1015
   },
   "winner": 1,
   "sets": [
@@ -92105,7 +92206,7 @@
    "roster": [
     "alumni-auburn-conner-huertas-del-pino"
    ],
-   "rank": 614
+   "rank": 620
   },
   "p2": {
    "name": "Breno Braga",
@@ -92249,7 +92350,7 @@
    "roster": [
     "alumni-west-florida-nicolas-barrientos"
    ],
-   "rank": 1252
+   "rank": 1259
   },
   "p2": {
    "name": "Marcelo Zormann",
@@ -92293,7 +92394,7 @@
    "roster": [
     "alumni-university-of-florida-lorenzo-claverie"
    ],
-   "rank": 667,
+   "rank": 625,
    "key": "Q",
    "slot": 2
   },
@@ -92331,7 +92432,7 @@
    "roster": [
     "alumni-wichita-state-murkel-dellien"
    ],
-   "rank": 510,
+   "rank": 471,
    "slot": 29
   },
   "winner": 1,
@@ -92476,7 +92577,7 @@
    "roster": [
     "alumni-university-of-florida-lorenzo-claverie"
    ],
-   "rank": 667,
+   "rank": 625,
    "key": "Q",
    "slot": 2
   },
@@ -92528,7 +92629,7 @@
    "roster": [
     "university-of-oklahoma-luciano-ambrogi"
    ],
-   "rank": 347,
+   "rank": 341,
    "key": "Q",
    "slot": 24
   },
@@ -92557,7 +92658,7 @@
    "roster": [
     "alumni-wichita-state-murkel-dellien"
    ],
-   "rank": 510,
+   "rank": 471,
    "slot": 29
   },
   "p2": {
@@ -92566,7 +92667,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 833,
+   "rank": 811,
    "key": "LL",
    "slot": 28
   },
@@ -92641,7 +92742,7 @@
    "roster": [
     "alumni-miami-fl-jesse-flores"
    ],
-   "rank": 758
+   "rank": 766
   },
   "winner": 1,
   "sets": [
@@ -92668,7 +92769,7 @@
    "roster": [
     "university-of-oklahoma-luciano-ambrogi"
    ],
-   "rank": 347
+   "rank": 341
   },
   "p2": {
    "name": "Brandon Perez",
@@ -92678,7 +92779,7 @@
    "roster": [
     "alumni-old-dominion-brandon-perez"
    ],
-   "rank": 1659
+   "rank": 1456
   },
   "winner": 1,
   "sets": [
@@ -92709,7 +92810,7 @@
    "roster": [
     "alumni-university-of-florida-lorenzo-claverie"
    ],
-   "rank": 667
+   "rank": 625
   },
   "p2": {
    "name": "Alexander Bernard",
@@ -92719,7 +92820,7 @@
    "roster": [
     "alumni-ohio-state-alexander-bernard"
    ],
-   "rank": 1312
+   "rank": 1234
   },
   "winner": 1,
   "sets": [
@@ -92789,7 +92890,7 @@
    "roster": [
     "alumni-ohio-state-alexander-bernard"
    ],
-   "rank": 1312
+   "rank": 1234
   },
   "p2": {
    "name": "Jairo Hernando Castaneda Moncada",
@@ -92863,7 +92964,7 @@
    "roster": [
     "alumni-old-dominion-brandon-perez"
    ],
-   "rank": 1659
+   "rank": 1456
   },
   "p2": {
    "name": "Frazier Rengifo",
@@ -92873,7 +92974,7 @@
    "roster": [
     "alumni-etsu-frazier-rengifo"
    ],
-   "rank": 1007
+   "rank": 1019
   },
   "winner": 1,
   "sets": [
@@ -93177,7 +93278,7 @@
    "roster": [
     "alumni-alabama-filip-jeff-planinsek"
    ],
-   "rank": 488,
+   "rank": 477,
    "slot": 26
   },
   "winner": 1,
@@ -93214,7 +93315,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 714,
+   "rank": 687,
    "slot": 18
   },
   "winner": 1,
@@ -93326,7 +93427,7 @@
    "roster": [
     "alumni-alabama-filip-jeff-planinsek"
    ],
-   "rank": 488,
+   "rank": 477,
    "slot": 26
   },
   "p2": {
@@ -93755,7 +93856,7 @@
    "seed": "9",
    "winner": false,
    "roster": [],
-   "rank": 835
+   "rank": 828
   },
   "winner": 1,
   "sets": [
@@ -93829,7 +93930,7 @@
    "roster": [
     "alumni-miami-fl-vladislav-melnic"
    ],
-   "rank": 1039
+   "rank": 1027
   },
   "winner": 1,
   "sets": [
@@ -94006,7 +94107,7 @@
    "roster": [
     "alumni-miami-fl-vladislav-melnic"
    ],
-   "rank": 1039
+   "rank": 1027
   },
   "p2": {
    "name": "Denys Klok",
@@ -94162,7 +94263,7 @@
    "roster": [
     "alumni-tennessee-giles-hussey"
    ],
-   "rank": 321,
+   "rank": 322,
    "slot": 8
   },
   "winner": 1,
@@ -94388,7 +94489,7 @@
    "roster": [
     "alumni-tennessee-giles-hussey"
    ],
-   "rank": 321,
+   "rank": 322,
    "slot": 8
   },
   "p2": {
@@ -94686,7 +94787,7 @@
    "roster": [
     "alumni-louisville-federico-agustin-gomez"
    ],
-   "rank": 349,
+   "rank": 258,
    "slot": 0
   },
   "p2": {
@@ -94723,7 +94824,7 @@
    "roster": [
     "alumni-louisville-federico-agustin-gomez"
    ],
-   "rank": 349,
+   "rank": 258,
    "slot": 0
   },
   "p2": {
@@ -94769,7 +94870,7 @@
    "roster": [
     "alumni-baylor-university-matias-soto"
    ],
-   "rank": 259,
+   "rank": 251,
    "slot": 31
   },
   "winner": 1,
@@ -94801,7 +94902,7 @@
    "roster": [
     "alumni-louisville-federico-agustin-gomez"
    ],
-   "rank": 349,
+   "rank": 258,
    "slot": 0
   },
   "p2": {
@@ -94876,7 +94977,7 @@
    "roster": [
     "alumni-baylor-university-matias-soto"
    ],
-   "rank": 259,
+   "rank": 251,
    "slot": 31
   },
   "p2": {
@@ -94887,7 +94988,7 @@
    "roster": [
     "alumni-university-of-florida-axel-nefve"
    ],
-   "rank": 816,
+   "rank": 729,
    "key": "Q",
    "slot": 28
   },
@@ -94916,7 +95017,7 @@
    "roster": [
     "alumni-charlotte-ivan-dreycopp"
    ],
-   "rank": 1157,
+   "rank": 956,
    "key": "Q",
    "slot": 4
   },
@@ -94949,7 +95050,7 @@
    "roster": [
     "alumni-louisville-federico-agustin-gomez"
    ],
-   "rank": 349,
+   "rank": 258,
    "slot": 0
   },
   "p2": {
@@ -94995,7 +95096,7 @@
    "roster": [
     "alumni-baylor-university-ryan-dickerson"
    ],
-   "rank": 852,
+   "rank": 792,
    "slot": 12
   },
   "winner": 1,
@@ -95032,7 +95133,7 @@
    "roster": [
     "alumni-bryant-matt-kuhar"
    ],
-   "rank": 946,
+   "rank": 872,
    "slot": 19
   },
   "winner": 1,
@@ -95060,7 +95161,7 @@
    "roster": [
     "alumni-louisville-federico-agustin-gomez"
    ],
-   "rank": 349,
+   "rank": 258,
    "slot": 0
   },
   "p2": {
@@ -95136,7 +95237,7 @@
    "roster": [
     "alumni-university-of-florida-axel-nefve"
    ],
-   "rank": 816,
+   "rank": 729,
    "key": "Q",
    "slot": 28
   },
@@ -95146,7 +95247,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 771,
+   "rank": 740,
    "slot": 29
   },
   "winner": 1,
@@ -95174,7 +95275,7 @@
    "roster": [
     "alumni-baylor-university-matias-soto"
    ],
-   "rank": 259,
+   "rank": 251,
    "slot": 31
   },
   "p2": {
@@ -95183,7 +95284,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 1016,
+   "rank": 1026,
    "slot": 30
   },
   "winner": 1,
@@ -95215,7 +95316,7 @@
    "roster": [
     "alumni-charlotte-ivan-dreycopp"
    ],
-   "rank": 1157,
+   "rank": 956,
    "key": "Q",
    "slot": 4
   },
@@ -95253,7 +95354,7 @@
    "roster": [
     "alumni-baylor-university-ryan-dickerson"
    ],
-   "rank": 852,
+   "rank": 792,
    "slot": 12
   },
   "p2": {
@@ -95327,7 +95428,7 @@
    "roster": [
     "alumni-bryant-matt-kuhar"
    ],
-   "rank": 946,
+   "rank": 872,
    "slot": 19
   },
   "p2": {
@@ -95392,7 +95493,7 @@
    "roster": [
     "alumni-charlotte-ivan-dreycopp"
    ],
-   "rank": 1157
+   "rank": 956
   },
   "p2": {
    "name": "Milledge Cossu",
@@ -95429,7 +95530,7 @@
    "roster": [
     "alumni-university-of-florida-axel-nefve"
    ],
-   "rank": 816
+   "rank": 729
   },
   "p2": {
    "name": "Matias Olivero",
@@ -95472,7 +95573,7 @@
    "roster": [
     "alumni-ucla-jeffrey-fradkin"
    ],
-   "rank": 1613
+   "rank": 1616
   },
   "winner": 1,
   "sets": [
@@ -95499,7 +95600,7 @@
    "roster": [
     "alumni-university-of-florida-axel-nefve"
    ],
-   "rank": 816
+   "rank": 729
   },
   "p2": {
    "name": "Jayson Blando",
@@ -95542,7 +95643,7 @@
    "seed": "4",
    "winner": false,
    "roster": [],
-   "rank": 775
+   "rank": 773
   },
   "winner": 1,
   "sets": [
@@ -95577,7 +95678,7 @@
    "roster": [
     "alumni-oral-roberts-ezequiel-monferrer"
    ],
-   "rank": 1100
+   "rank": 1104
   },
   "winner": 1,
   "sets": [
@@ -95616,7 +95717,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 2287
+   "rank": 2278
   },
   "winner": 1,
   "sets": [
@@ -95643,7 +95744,7 @@
    "roster": [
     "alumni-charlotte-ivan-dreycopp"
    ],
-   "rank": 1157
+   "rank": 956
   },
   "p2": {
    "name": "Diego Ortiz Gamonal",
@@ -96218,7 +96319,7 @@
    "roster": [
     "alumni-ohio-state-cannon-kingsley"
    ],
-   "rank": 568,
+   "rank": 574,
    "slot": 17
   },
   "winner": 1,
@@ -97419,6 +97520,47 @@
  {
   "tournament": "te-copenhagen-challenger-2026",
   "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Johannus Monday",
+   "country": "Great Britain",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-tennessee-johannus-monday"
+   ],
+   "rank": 460,
+   "slot": 29
+  },
+  "p2": {
+   "name": "Daniel Rincon",
+   "country": "Spain",
+   "seed": "3",
+   "winner": false,
+   "roster": [],
+   "rank": 227,
+   "slot": 23
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6(3)",
+    "7"
+   ],
+   [
+    "6",
+    "2"
+   ],
+   [
+    "7",
+    "6(4)"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-copenhagen-challenger-2026",
+  "draw": "Main Draw",
   "round": "Quarterfinals",
   "p1": {
    "name": "Buvaysar Gadamauri",
@@ -97877,7 +98019,7 @@
    "roster": [
     "alumni-baylor-university-oskar-brostrom-poulsen"
    ],
-   "rank": 716,
+   "rank": 720,
    "key": "WC",
    "slot": 12
   },
@@ -98292,7 +98434,7 @@
    "roster": [
     "alumni-ole-miss-nikola-slavic"
    ],
-   "rank": 787
+   "rank": 789
   },
   "winner": 1,
   "sets": [
@@ -98446,7 +98588,7 @@
    "roster": [
     "tcu-oliver-bonding"
    ],
-   "rank": 521
+   "rank": 529
   },
   "winner": 1,
   "sets": [
@@ -98557,7 +98699,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 835
+   "rank": 828
   },
   "winner": 1,
   "sets": [
@@ -98584,7 +98726,7 @@
    "roster": [
     "alumni-ole-miss-nikola-slavic"
    ],
-   "rank": 787
+   "rank": 789
   },
   "p2": {
    "name": "James Mackinlay",
@@ -98627,7 +98769,7 @@
    "roster": [
     "alumni-miami-fl-vladislav-melnic"
    ],
-   "rank": 1039
+   "rank": 1027
   },
   "winner": 1,
   "sets": [
@@ -98638,6 +98780,86 @@
    [
     "6",
     "3"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-la-paz-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Lucas Andrade Da Silva",
+   "country": "Brazil",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-south-carolina-lucas-andrade-da-silva"
+   ],
+   "rank": 534,
+   "slot": 20
+  },
+  "p2": {
+   "name": "Luciano Emanuel Ambrogi",
+   "country": "Argentina",
+   "seed": "2",
+   "winner": false,
+   "roster": [
+    "university-of-oklahoma-luciano-ambrogi"
+   ],
+   "rank": 341,
+   "slot": 31
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "7",
+    "6(1)"
+   ],
+   [
+    "7",
+    "6(4)"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-la-paz-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Luis Carlos Alvarez Valdes",
+   "country": "Mexico",
+   "seed": "3",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-oklahoma-luis-carlos-alvarez"
+   ],
+   "rank": 362,
+   "slot": 8
+  },
+  "p2": {
+   "name": "Mateus Alves",
+   "country": "Brazil",
+   "seed": "7",
+   "winner": false,
+   "roster": [],
+   "rank": 412,
+   "slot": 7
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "7",
+    "6(7)"
+   ],
+   [
+    "6(4)",
+    "7"
+   ],
+   [
+    "6",
+    "1"
    ]
   ],
   "live": false
@@ -98663,7 +98885,7 @@
    "seed": "6",
    "winner": false,
    "roster": [],
-   "rank": 388,
+   "rank": 389,
    "slot": 16
   },
   "winner": 1,
@@ -98732,7 +98954,7 @@
    "roster": [
     "university-of-oklahoma-luciano-ambrogi"
    ],
-   "rank": 347,
+   "rank": 341,
    "slot": 31
   },
   "p2": {
@@ -98770,7 +98992,7 @@
    "roster": [
     "university-of-oklahoma-luciano-ambrogi"
    ],
-   "rank": 347,
+   "rank": 341,
    "slot": 31
   },
   "p2": {
@@ -98781,7 +99003,7 @@
    "roster": [
     "alumni-georgia-tech-keshav-chopra"
    ],
-   "rank": 641,
+   "rank": 664,
    "slot": 28
   },
   "winner": 1,
@@ -98923,7 +99145,7 @@
    "roster": [
     "alumni-georgia-tech-keshav-chopra"
    ],
-   "rank": 641,
+   "rank": 664,
    "slot": 28
   },
   "p2": {
@@ -98963,7 +99185,7 @@
    "roster": [
     "university-of-oklahoma-luciano-ambrogi"
    ],
-   "rank": 347,
+   "rank": 341,
    "slot": 31
   },
   "p2": {
@@ -98972,7 +99194,7 @@
    "seed": "",
    "winner": false,
    "roster": [],
-   "rank": 491,
+   "rank": 496,
    "slot": 30
   },
   "winner": 1,
@@ -99013,7 +99235,7 @@
    "roster": [
     "alumni-wichita-state-murkel-dellien"
    ],
-   "rank": 510,
+   "rank": 471,
    "slot": 1
   },
   "winner": 1,
@@ -99054,7 +99276,7 @@
    "roster": [
     "alumni-baylor-university-ryan-dickerson"
    ],
-   "rank": 852,
+   "rank": 792,
    "slot": 14
   },
   "winner": 1,
@@ -99160,7 +99382,7 @@
    "seed": "6",
    "winner": true,
    "roster": [],
-   "rank": 388,
+   "rank": 389,
    "slot": 16
   },
   "p2": {
@@ -99171,7 +99393,7 @@
    "roster": [
     "alumni-old-dominion-brandon-perez"
    ],
-   "rank": 1659,
+   "rank": 1456,
    "key": "Q",
    "slot": 17
   },
@@ -99241,7 +99463,7 @@
    "roster": [
     "alumni-old-dominion-brandon-perez"
    ],
-   "rank": 1659
+   "rank": 1456
   },
   "p2": {
    "name": "Felipe De Dios",
@@ -99315,7 +99537,7 @@
    "roster": [
     "alumni-old-dominion-brandon-perez"
    ],
-   "rank": 1659
+   "rank": 1456
   },
   "p2": {
    "name": "Robin Eldin",
@@ -99325,7 +99547,7 @@
    "roster": [
     "alumni-north-georgia-robin-eldin"
    ],
-   "rank": 2100
+   "rank": 2167
   },
   "winner": 1,
   "sets": [
@@ -99364,7 +99586,7 @@
    "roster": [
     "middle-tennessee-santiago-lora"
    ],
-   "rank": 1532
+   "rank": 2091
   },
   "winner": 1,
   "sets": [
@@ -99603,7 +99825,7 @@
    "roster": [
     "alumni-tennessee-giles-hussey"
    ],
-   "rank": 321,
+   "rank": 322,
    "slot": 16
   },
   "winner": 1,
@@ -99894,7 +100116,7 @@
    "roster": [
     "alumni-miami-fl-adrien-burdet"
    ],
-   "rank": 1114
+   "rank": 1118
   },
   "winner": 1,
   "sets": [
@@ -100352,6 +100574,85 @@
  {
   "tournament": "te-trnava-2-challenger-2026",
   "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Lui Maxted",
+   "country": "Great Britain",
+   "seed": "6",
+   "winner": true,
+   "roster": [
+    "alumni-tcu-lui-maxted"
+   ],
+   "rank": 305,
+   "slot": 24
+  },
+  "p2": {
+   "name": "Max Wiskandt",
+   "country": "Germany",
+   "seed": "5",
+   "winner": false,
+   "roster": [],
+   "rank": 375,
+   "slot": 16
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "3"
+   ],
+   [
+    "6",
+    "2"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-trnava-2-challenger-2026",
+  "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Milos Karol",
+   "country": "Slovakia",
+   "seed": "",
+   "winner": true,
+   "roster": [],
+   "rank": 619,
+   "key": "WC",
+   "slot": 9
+  },
+  "p2": {
+   "name": "Ivan Ivanov",
+   "country": "Bulgaria",
+   "seed": "9",
+   "winner": false,
+   "roster": [
+    "alumni-washburn-ivan-ivanov"
+   ],
+   "rank": null,
+   "slot": 0
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "4",
+    "6"
+   ],
+   [
+    "6",
+    "2"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-trnava-2-challenger-2026",
+  "draw": "Main Draw",
   "round": "Quarterfinals",
   "p1": {
    "name": "Lui Maxted",
@@ -100570,7 +100871,7 @@
    "roster": [
     "alumni-kentucky-antoine-ghibaudo"
    ],
-   "rank": 505,
+   "rank": 511,
    "slot": 10
   },
   "winner": 1,
@@ -100875,7 +101176,7 @@
    "roster": [
     "alumni-kentucky-antoine-ghibaudo"
    ],
-   "rank": 505,
+   "rank": 511,
    "slot": 10
   },
   "p2": {
@@ -100922,7 +101223,7 @@
    "roster": [
     "alumni-alabama-filip-jeff-planinsek"
    ],
-   "rank": 488,
+   "rank": 477,
    "slot": 12
   },
   "winner": 1,
@@ -101062,7 +101363,7 @@
    "seed": "10",
    "winner": true,
    "roster": [],
-   "rank": 714
+   "rank": 687
   },
   "p2": {
    "name": "Filippo Moroni",
@@ -101072,7 +101373,7 @@
    "roster": [
     "alumni-wake-forest-filippo-moroni"
    ],
-   "rank": 887
+   "rank": 889
   },
   "winner": 1,
   "sets": [
@@ -101242,6 +101543,34 @@
  {
   "tournament": "te-rio-de-janeiro-challenger-2026",
   "draw": "Main Draw",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Gonzalo Villanueva",
+   "country": "Argentina",
+   "seed": "4",
+   "winner": false,
+   "roster": [],
+   "rank": 333,
+   "slot": 23
+  },
+  "p2": {
+   "name": "Federico Agustin Gomez",
+   "country": "Argentina",
+   "seed": "5",
+   "winner": false,
+   "roster": [
+    "alumni-louisville-federico-agustin-gomez"
+   ],
+   "rank": 258,
+   "slot": 24
+  },
+  "winner": 0,
+  "sets": [],
+  "live": true
+ },
+ {
+  "tournament": "te-rio-de-janeiro-challenger-2026",
+  "draw": "Main Draw",
   "round": "Quarterfinals",
   "p1": {
    "name": "Leonardo Storck Franca",
@@ -101289,7 +101618,7 @@
    "roster": [
     "alumni-louisville-federico-agustin-gomez"
    ],
-   "rank": 349,
+   "rank": 258,
    "slot": 24
   },
   "p2": {
@@ -101330,7 +101659,7 @@
    "roster": [
     "alumni-louisville-federico-agustin-gomez"
    ],
-   "rank": 349,
+   "rank": 258,
    "slot": 24
   },
   "p2": {
@@ -101409,7 +101738,7 @@
    "roster": [
     "alumni-louisville-federico-agustin-gomez"
    ],
-   "rank": 349,
+   "rank": 258,
    "slot": 24
   },
   "p2": {
@@ -101500,7 +101829,7 @@
    "roster": [
     "alumni-auburn-conner-huertas-del-pino"
    ],
-   "rank": 614,
+   "rank": 620,
    "slot": 22
   },
   "winner": 1,
