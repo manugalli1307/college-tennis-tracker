@@ -210917,7 +210917,7 @@
     "name": "Juan Bautista Torres",
     "country": "ARG",
     "seed": "1",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -210927,19 +210927,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "2"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "1"
     ]
    ],
    "live": false
@@ -211960,6 +211956,584 @@
    "live": false
   }
  ],
+ "m-itf-sgp-2026-006": [
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Arthur Weber",
+    "country": "FRA",
+    "seed": "1",
+    "winner": false,
+    "roster": [
+     "alumni-saint-marys-california-arthur-weber"
+    ]
+   },
+   "p2": {
+    "name": "Yua Taka",
+    "country": "JPN",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Thantub Suksumrarn",
+    "country": "THA",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Yuichiro Inui",
+    "country": "JPN",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Mikal Statham",
+    "country": "NZL",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Alexander Chang",
+    "country": "USA",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Duckhee Lee",
+    "country": "KOR",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Calvin Mueller",
+    "country": "GER",
+    "seed": "6",
+    "winner": false,
+    "roster": [
+     "alumni-nebraska-calvin-mueller"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Vignesh Gogineni",
+    "country": "USA",
+    "seed": "3",
+    "winner": false,
+    "roster": [
+     "alumni-yale-vignesh-gogineni"
+    ]
+   },
+   "p2": {
+    "name": "Arjun Mehrotra",
+    "country": "AUS",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Ryotaro Taguchi",
+    "country": "JPN",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Yan Cheng CHEN",
+    "country": "TPE",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Jaden Dewandaka Tan",
+    "country": "INA",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Karl Kazuma Lee",
+    "country": "USA",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "alumni-usc-karl-kazuma-lee"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Ty Host",
+    "country": "AUS",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "university-of-florida-ty-host"
+    ]
+   },
+   "p2": {
+    "name": "Noritaka Koizumi",
+    "country": "JPN",
+    "seed": "7",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Maximilian Marterer",
+    "country": "GER",
+    "seed": "5",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Nathan Anthony Barki",
+    "country": "INA",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Yeongseok Jeong",
+    "country": "KOR",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Michael Dylan Jimenez",
+    "country": "SGP",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Pranav Karthik",
+    "country": "IND",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Chan-Yeong Oh",
+    "country": "KOR",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Hugo Car",
+    "country": "FRA",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "alumni-usf-hugo-car"
+    ]
+   },
+   "p2": {
+    "name": "Aaron Funk",
+    "country": "GER",
+    "seed": "4",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Pierre Yves Bailly",
+    "country": "BEL",
+    "seed": "8",
+    "winner": false,
+    "roster": [
+     "alumni-university-of-texas-at-austin-pierre-yves-bailly"
+    ]
+   },
+   "p2": {
+    "name": "Maximus Zavier Wong",
+    "country": "SGP",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Imran Daniel Abdul Hazli",
+    "country": "MAS",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Denis Vishenchuk Vishenko",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Kazuki Nishiwaki",
+    "country": "JPN",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Shu Matsuoka",
+    "country": "JPN",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "alumni-arizona-state-shu-matsuoka"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Shaheed Alam",
+    "country": "SGP",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Sasikumar Mukund",
+    "country": "IND",
+    "seed": "2",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  }
+ ],
  "m-itf-nzl-2026-003": [
   {
    "tournament": "m-itf-nzl-2026-003",
@@ -212003,8 +212577,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Hong-Lin Fu",
+    "country": "TPE",
     "seed": "",
     "winner": false,
     "roster": []
@@ -212271,8 +212845,8 @@
     ]
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Darcy Nicholls",
+    "country": "AUS",
     "seed": "",
     "winner": false,
     "roster": []
@@ -212299,8 +212873,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Eric Tripathi",
+    "country": "AUS",
     "seed": "",
     "winner": false,
     "roster": []
@@ -212334,8 +212908,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Sam Wensley",
+    "country": "AUS",
     "seed": "",
     "winner": false,
     "roster": []
@@ -212369,11 +212943,13 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Matthew Shearer",
+    "country": "NZL",
     "seed": "",
     "winner": false,
-    "roster": []
+    "roster": [
+     "alumni-nebraska-matthew-shearer"
+    ]
    },
    "p2": {
     "name": "Oscar Brown",
@@ -212441,8 +213017,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Nehal Naidoo",
+    "country": "NZL",
     "seed": "",
     "winner": false,
     "roster": []
@@ -212483,8 +213059,8 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Nikolas Baker",
+    "country": "AUS",
     "seed": "",
     "winner": false,
     "roster": []
@@ -212511,8 +213087,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Elias Julian Werner",
+    "country": "GER",
     "seed": "",
     "winner": false,
     "roster": []
@@ -216975,12 +217551,12 @@
     "slot": 12
    },
    "p2": {
-    "name": "Ilkel",
-    "country": "",
+    "name": "Cem Ilkel",
+    "country": "Turkey",
     "seed": "",
     "winner": false,
     "roster": [],
-    "rank": null,
+    "rank": 1642,
     "key": "Q",
     "slot": 13
    },
@@ -217189,12 +217765,12 @@
    "draw": "Qualifying",
    "round": "Round of 16",
    "p1": {
-    "name": "Ilkel",
-    "country": "",
+    "name": "Cem Ilkel",
+    "country": "Turkey",
     "seed": "",
     "winner": true,
     "roster": [],
-    "rank": null
+    "rank": 1642
    },
    "p2": {
     "name": "Frydrych",
@@ -217442,12 +218018,12 @@
    "draw": "Qualifying",
    "round": "1st Round",
    "p1": {
-    "name": "Ilkel",
-    "country": "",
+    "name": "Cem Ilkel",
+    "country": "Turkey",
     "seed": "",
     "winner": true,
     "roster": [],
-    "rank": null
+    "rank": 1642
    },
    "p2": {
     "name": "Robert Guna",
@@ -222590,12 +223166,12 @@
     "rank": 914
    },
    "p2": {
-    "name": "Simundza",
-    "country": "",
+    "name": "Josip Simundza",
+    "country": "Croatia",
     "seed": "4",
     "winner": false,
     "roster": [],
-    "rank": null
+    "rank": 705
    },
    "winner": 1,
    "sets": [
@@ -223032,12 +223608,12 @@
    "draw": "Qualifying",
    "round": "1st Round",
    "p1": {
-    "name": "Simundza",
-    "country": "",
+    "name": "Josip Simundza",
+    "country": "Croatia",
     "seed": "4",
     "winner": true,
     "roster": [],
-    "rank": null
+    "rank": 705
    },
    "p2": {
     "name": "Hausberger",
@@ -230886,12 +231462,12 @@
     "slot": 24
    },
    "p2": {
-    "name": "Simundza",
-    "country": "",
+    "name": "Josip Simundza",
+    "country": "Croatia",
     "seed": "",
     "winner": false,
     "roster": [],
-    "rank": null,
+    "rank": 705,
     "key": "Q",
     "slot": 25
    },
@@ -231360,12 +231936,12 @@
    "draw": "Qualifying",
    "round": "Round of 16",
    "p1": {
-    "name": "Simundza",
-    "country": "",
+    "name": "Josip Simundza",
+    "country": "Croatia",
     "seed": "4",
     "winner": true,
     "roster": [],
-    "rank": null
+    "rank": 705
    },
    "p2": {
     "name": "Yan Cheng Chen",
@@ -231537,12 +232113,12 @@
     "rank": 1065
    },
    "p2": {
-    "name": "Srisen",
-    "country": "",
+    "name": "Tri Srisen",
+    "country": "Thailand",
     "seed": "",
     "winner": false,
     "roster": [],
-    "rank": null
+    "rank": 2091
    },
    "winner": 1,
    "sets": [
@@ -231830,12 +232406,12 @@
    "draw": "Qualifying",
    "round": "1st Round",
    "p1": {
-    "name": "Simundza",
-    "country": "",
+    "name": "Josip Simundza",
+    "country": "Croatia",
     "seed": "4",
     "winner": true,
     "roster": [],
-    "rank": null
+    "rank": 705
    },
    "p2": {
     "name": "Pantaratorn",
@@ -238396,12 +238972,12 @@
     "slot": 0
    },
    "p2": {
-    "name": "Qualifier",
-    "country": "",
+    "name": "Simundza",
+    "country": "Croatia",
     "seed": "",
     "winner": false,
     "roster": [],
-    "rank": null,
+    "rank": 705,
     "slot": 1,
     "key": "Q"
    },
@@ -238504,12 +239080,12 @@
     "slot": 8
    },
    "p2": {
-    "name": "Qualifier",
-    "country": "",
+    "name": "Delaney",
+    "country": "Australia",
     "seed": "",
     "winner": false,
     "roster": [],
-    "rank": null,
+    "rank": 1065,
     "slot": 9,
     "key": "Q"
    },
@@ -238574,7 +239150,7 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "Qualifier",
+    "name": "Dev",
     "country": "",
     "seed": "",
     "winner": false,
@@ -238627,12 +239203,12 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "Qualifier",
-    "country": "",
+    "name": "Delage",
+    "country": "France",
     "seed": "",
     "winner": false,
     "roster": [],
-    "rank": null,
+    "rank": 578,
     "slot": 18,
     "key": "Q"
    },
@@ -238654,12 +239230,12 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "Qualifier",
-    "country": "",
+    "name": "Hong",
+    "country": "South Korea",
     "seed": "",
     "winner": false,
     "roster": [],
-    "rank": null,
+    "rank": 790,
     "slot": 20,
     "key": "Q"
    },
@@ -238736,7 +239312,7 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "Qualifier",
+    "name": "M Rifki",
     "country": "",
     "seed": "",
     "winner": false,
@@ -238803,16 +239379,225 @@
     "slot": 30
    },
    "p2": {
-    "name": "Dellavedova",
-    "country": "Australia",
-    "seed": "2",
+    "name": "Honda",
+    "country": "Japan",
+    "seed": "",
     "winner": false,
     "roster": [],
-    "rank": 218,
-    "slot": 31
+    "rank": 492,
+    "slot": 31,
+    "key": "LL"
    },
    "winner": 0,
    "sets": [],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-4-challenger-2026",
+   "draw": "Qualifying",
+   "round": "Round of 16",
+   "p1": {
+    "name": "M Rifki",
+    "country": "",
+    "seed": "2",
+    "winner": true,
+    "roster": [],
+    "rank": null
+   },
+   "p2": {
+    "name": "Daniil Sarksian",
+    "country": "Russia",
+    "seed": "10",
+    "winner": false,
+    "roster": [],
+    "rank": 804
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "1"
+    ],
+    [
+     "6",
+     "4"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-4-challenger-2026",
+   "draw": "Qualifying",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Jesse Delaney",
+    "country": "Australia",
+    "seed": "",
+    "winner": true,
+    "roster": [],
+    "rank": 1065
+   },
+   "p2": {
+    "name": "Pantaratorn",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": [],
+    "rank": null
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "7",
+     "6(6)"
+    ],
+    [
+     "7",
+     "6(0)"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-4-challenger-2026",
+   "draw": "Qualifying",
+   "round": "Round of 16",
+   "p1": {
+    "name": "S D Prajwal Dev",
+    "country": "India",
+    "seed": "12",
+    "winner": true,
+    "roster": [],
+    "rank": 841
+   },
+   "p2": {
+    "name": "Parth Aggarwal",
+    "country": "India",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "alumni-kentucky-parth-aggarwal"
+    ],
+    "rank": 1500
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "1"
+    ],
+    [
+     "6",
+     "2"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-4-challenger-2026",
+   "draw": "Qualifying",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Josip Simundza",
+    "country": "Croatia",
+    "seed": "7",
+    "winner": true,
+    "roster": [],
+    "rank": 705
+   },
+   "p2": {
+    "name": "Naoya Honda",
+    "country": "Japan",
+    "seed": "1",
+    "winner": false,
+    "roster": [],
+    "rank": 492
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "7",
+     "5"
+    ],
+    [
+     "6",
+     "1"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-4-challenger-2026",
+   "draw": "Qualifying",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Pierre Delage",
+    "country": "France",
+    "seed": "3",
+    "winner": true,
+    "roster": [],
+    "rank": 578
+   },
+   "p2": {
+    "name": "De Cuyper",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": [],
+    "rank": null
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "1"
+    ],
+    [
+     "3",
+     "6"
+    ],
+    [
+     "6",
+     "2"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-4-challenger-2026",
+   "draw": "Qualifying",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Seong Chan Hong",
+    "country": "South Korea",
+    "seed": "9",
+    "winner": true,
+    "roster": [],
+    "rank": 790
+   },
+   "p2": {
+    "name": "Tai Sach",
+    "country": "Australia",
+    "seed": "4",
+    "winner": false,
+    "roster": [],
+    "rank": 590
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "4"
+    ],
+    [
+     "3",
+     "6"
+    ],
+    [
+     "6",
+     "3"
+    ]
+   ],
    "live": false
   },
   {
@@ -238927,12 +239712,12 @@
    "draw": "Qualifying",
    "round": "1st Round",
    "p1": {
-    "name": "Dev",
-    "country": "",
+    "name": "S D Prajwal Dev",
+    "country": "India",
     "seed": "12",
     "winner": true,
     "roster": [],
-    "rank": null
+    "rank": 841
    },
    "p2": {
     "name": "Lomakin",
@@ -238963,7 +239748,7 @@
     "name": "Jesse Delaney",
     "country": "Australia",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [],
     "rank": 1065
    },
@@ -238975,9 +239760,22 @@
     "roster": [],
     "rank": null
    },
-   "winner": 0,
-   "sets": [],
-   "live": true
+   "winner": 1,
+   "sets": [
+    [
+     "6(3)",
+     "7"
+    ],
+    [
+     "6",
+     "2"
+    ],
+    [
+     "2",
+     "0"
+    ]
+   ],
+   "live": false
   },
   {
    "tournament": "te-nonthaburi-4-challenger-2026",

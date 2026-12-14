@@ -7392,60 +7392,6 @@
   "match": "full name"
  },
  {
-  "tournament": "m-itf-sgp-2026-006",
-  "player": "alumni-saint-marys-california-arthur-weber",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-sgp-2026-006",
-  "player": "alumni-yale-vignesh-gogineni",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-sgp-2026-006",
-  "player": "alumni-nebraska-calvin-mueller",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-sgp-2026-006",
-  "player": "alumni-university-of-texas-at-austin-pierre-yves-bailly",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-sgp-2026-006",
-  "player": "alumni-usf-hugo-car",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-sgp-2026-006",
-  "player": "university-of-florida-ty-host",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-sgp-2026-006",
-  "player": "alumni-arizona-state-shu-matsuoka",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-sgp-2026-006",
-  "player": "alumni-usc-karl-kazuma-lee",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-sgp-2026-006",
-  "player": "alumni-uc-irvine-hiroki-sakagawa",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
   "tournament": "m-itf-per-2026-003",
   "player": "lsu-enzo-kohlmann-de-freitas",
   "section": "Main Draw Direct Acceptance",
@@ -8377,12 +8323,6 @@
  },
  {
   "tournament": "m-itf-ina-2026-005",
-  "player": "university-of-illinois-at-urbana-champaign-hayden-jones",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-005",
   "player": "alumni-nebraska-calvin-mueller",
   "section": "Qualifying",
   "match": "full name"
@@ -8491,6 +8431,12 @@
  },
  {
   "tournament": "m-itf-tun-2026-055",
+  "player": "tcu-matthieu-chambonniere",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2026-055",
   "player": "university-of-florida-alaa-trifi",
   "section": "Qualifying",
   "match": "full name"
@@ -8545,12 +8491,6 @@
  },
  {
   "tournament": "m-itf-tun-2026-055",
-  "player": "alumni-florida-state-marcus-walters",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tun-2026-055",
   "player": "alumni-weber-state-kris-van-wyk",
   "section": "Qualifying",
   "match": "full name"
@@ -8558,12 +8498,6 @@
  {
   "tournament": "m-itf-tun-2026-055",
   "player": "alumni-university-of-georgia-william-jansen",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tun-2026-055",
-  "player": "alumni-north-carolina-roan-jones",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -8598,8 +8532,20 @@
   "match": "full name"
  },
  {
+  "tournament": "m-itf-tun-2026-055",
+  "player": "alumni-kentucky-parth-aggarwal",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
   "tournament": "m-itf-ina-2026-006",
   "player": "ucla-spencer-johnson",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "player": "university-of-florida-sebastian-gima",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
@@ -8625,12 +8571,6 @@
   "tournament": "m-itf-ina-2026-006",
   "player": "alumni-saint-marys-california-arthur-weber",
   "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "university-of-florida-sebastian-gima",
-  "section": "Qualifying",
   "match": "full name"
  },
  {
@@ -8701,12 +8641,6 @@
  },
  {
   "tournament": "m-itf-mar-2026-007",
-  "player": "alumni-mississippi-state-giovanni-oradini",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
   "player": "alumni-university-of-georgia-arda-azkara",
   "section": "Qualifying",
   "match": "full name"
@@ -8732,12 +8666,6 @@
  {
   "tournament": "m-itf-mar-2026-007",
   "player": "alumni-university-of-georgia-william-jansen",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
-  "player": "alumni-north-carolina-roan-jones",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -10188,6 +10116,54 @@
   "match": "draw"
  },
  {
+  "tournament": "m-itf-sgp-2026-006",
+  "player": "alumni-saint-marys-california-arthur-weber",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "player": "alumni-nebraska-calvin-mueller",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "player": "alumni-yale-vignesh-gogineni",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "player": "alumni-usc-karl-kazuma-lee",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "player": "university-of-florida-ty-host",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "player": "alumni-usf-hugo-car",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "player": "alumni-university-of-texas-at-austin-pierre-yves-bailly",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "player": "alumni-arizona-state-shu-matsuoka",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
   "tournament": "m-itf-nzl-2026-003",
   "player": "alumni-oklahoma-state-isaac-becroft",
   "section": "Main Draw",
@@ -10238,6 +10214,12 @@
  {
   "tournament": "m-itf-nzl-2026-003",
   "player": "alumni-nc-state-fons-van-sambeek",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-nzl-2026-003",
+  "player": "alumni-nebraska-matthew-shearer",
   "section": "Main Draw",
   "match": "draw"
  },

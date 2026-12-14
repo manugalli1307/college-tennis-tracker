@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T02:46:49+00:00",
+ "updated": "2026-12-14T09:51:32+00:00",
  "atp": [
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n14.12. 03:38, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
+   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n14.12. 10:42, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
   },
   {
    "step": "challenger levels",
@@ -239,24 +239,24 @@
    "name": "Nonthaburi 4 Challenger",
    "status": "current",
    "entries": 7,
-   "matches": 3,
+   "matches": 4,
    "data": true
   },
   {
    "step": "profiles opened",
-   "count": 91
+   "count": 1
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
    "searched": 400,
-   "matched": 356
+   "matched": 388
   },
   {
    "step": "career high",
    "tried": 120,
-   "read": 82
+   "read": 52
   }
  ]
 }
