@@ -1,68 +1,14 @@
 {
- "updated": "2026-12-13T09:22:17+00:00",
+ "updated": "2026-12-14T02:46:49+00:00",
  "atp": [
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n13.12. 10:21, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
+   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n14.12. 03:38, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
   },
   {
    "step": "challenger levels",
-   "found": 23
-  },
-  {
-   "step": "event",
-   "id": "te-ankara-challenger-2026",
-   "name": "Ankara Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 14,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-hersonissos-6-challenger-2026",
-   "name": "Hersonissos 6 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 22,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-monastir-2-challenger-2026",
-   "name": "Monastir 2 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 25,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-playford-2-challenger-2026",
-   "name": "Playford 2 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 29,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-san-salvador-challenger-2026",
-   "name": "San Salvador Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 35,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-yokohama-challenger-2026",
-   "name": "Yokohama Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 7,
-   "data": true
+   "found": 17
   },
   {
    "step": "event",
@@ -131,26 +77,26 @@
    "step": "event",
    "id": "te-copenhagen-challenger-2026",
    "name": "Copenhagen Challenger",
-   "status": "current",
-   "entries": 26,
-   "matches": 33,
+   "status": "past",
+   "entries": 0,
+   "matches": 34,
    "data": true
   },
   {
    "step": "event",
    "id": "te-la-paz-challenger-2026",
    "name": "La Paz Challenger",
-   "status": "current",
-   "entries": 14,
-   "matches": 21,
+   "status": "past",
+   "entries": 0,
+   "matches": 22,
    "data": true
   },
   {
    "step": "event",
    "id": "te-monastir-3-challenger-2026",
    "name": "Monastir 3 Challenger",
-   "status": "current",
-   "entries": 12,
+   "status": "past",
+   "entries": 0,
    "matches": 15,
    "data": true
   },
@@ -158,8 +104,8 @@
    "step": "event",
    "id": "te-nonthaburi-3-challenger-2026",
    "name": "Nonthaburi 3 Challenger",
-   "status": "current",
-   "entries": 7,
+   "status": "past",
+   "entries": 0,
    "matches": 11,
    "data": true
   },
@@ -167,9 +113,9 @@
    "step": "event",
    "id": "te-trnava-2-challenger-2026",
    "name": "Trnava 2 Challenger",
-   "status": "current",
-   "entries": 18,
-   "matches": 25,
+   "status": "past",
+   "entries": 0,
+   "matches": 26,
    "data": true
   },
   {
@@ -259,7 +205,7 @@
    "step": "event",
    "id": "te-blumenau-challenger-2026",
    "name": "Blumenau Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 4,
    "matches": 0,
    "data": true
@@ -273,44 +219,44 @@
    "step": "event",
    "id": "te-guanzate-challenger-2026",
    "name": "Guanzate Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 14,
-   "matches": 0,
+   "matches": 6,
    "data": true
   },
   {
    "step": "event",
    "id": "te-la-paz-2-challenger-2026",
    "name": "La Paz 2 Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 13,
-   "matches": 0,
+   "matches": 3,
    "data": true
   },
   {
    "step": "event",
    "id": "te-nonthaburi-4-challenger-2026",
    "name": "Nonthaburi 4 Challenger",
-   "status": "upcoming",
+   "status": "current",
    "entries": 7,
-   "matches": 0,
+   "matches": 3,
    "data": true
   },
   {
    "step": "profiles opened",
-   "count": 1
+   "count": 91
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
-   "searched": 0,
-   "matched": 0
+   "searched": 400,
+   "matched": 356
   },
   {
    "step": "career high",
-   "tried": 0,
-   "read": 0
+   "tried": 120,
+   "read": 82
   }
  ]
 }
