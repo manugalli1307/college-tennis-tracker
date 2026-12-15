@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T12:14:37+00:00",
+ "updated": "2026-12-15T15:38:38+00:00",
  "atp": [
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n15.12. 13:11, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
+   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n15.12. 16:35, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
   },
   {
    "step": "challenger levels",
@@ -198,7 +198,7 @@
    "name": "Guanzate Challenger",
    "status": "current",
    "entries": 17,
-   "matches": 13,
+   "matches": 15,
    "data": true
   },
   {
@@ -235,19 +235,19 @@
   },
   {
    "step": "profiles opened",
-   "count": 47
+   "count": 0
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
-   "searched": 46,
-   "matched": 45
+   "searched": 0,
+   "matched": 0
   },
   {
    "step": "career high",
    "tried": 120,
-   "read": 33
+   "read": 68
   }
  ]
 }

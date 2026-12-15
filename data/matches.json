@@ -92731,7 +92731,7 @@
    "name": "Ryan Peniston",
    "country": "GBR",
    "seed": "5",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-memphis-ryan-peniston"
    ]
@@ -92743,19 +92743,15 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "1"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "7",
+    "5"
    ]
   ],
   "live": false
@@ -92813,6 +92809,43 @@
   "p2": {
    "name": "",
    "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-tun-2026-052",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Ryan Peniston",
+   "country": "GBR",
+   "seed": "5",
+   "winner": false,
+   "roster": [
+    "alumni-memphis-ryan-peniston"
+   ]
+  },
+  "p2": {
+   "name": "Theo Herrmann",
+   "country": "FRA",
    "seed": "",
    "winner": false,
    "roster": []
@@ -93381,7 +93414,7 @@
    "name": "Mateo Barreiros Reyes",
    "country": "BRA",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-university-of-georgia-mateo-barreiros-reyes"
    ]
@@ -93393,19 +93426,15 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "0"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "0"
    ]
   ],
   "live": false
@@ -93425,24 +93454,20 @@
    "name": "Salvador Price",
    "country": "COL",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "miami-fl-salvador-price"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "1",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "0",
+    "1"
    ]
   ],
   "live": false
@@ -93561,6 +93586,80 @@
   "live": false
  },
  {
+  "tournament": "m-itf-per-2026-003",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Mateo Barreiros Reyes",
+   "country": "BRA",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-university-of-georgia-mateo-barreiros-reyes"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-per-2026-003",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Salvador Price",
+   "country": "COL",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "miami-fl-salvador-price"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": false
+ },
+ {
   "tournament": "m-itf-tun-2026-053",
   "draw": "Main Draw",
   "round": "1st Round",
@@ -93577,22 +93676,18 @@
    "name": "Lorenzo Carboni",
    "country": "ITA",
    "seed": "7",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "2",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "4",
+    "6"
    ]
   ],
   "live": false
@@ -93657,6 +93752,43 @@
    "roster": [
     "alumni-st-johns-diogo-marques"
    ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-tun-2026-053",
+  "draw": "Main Draw",
+  "round": "1st Round",
+  "p1": {
+   "name": "Romain Gales",
+   "country": "FRA",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "clemson-romain-gales"
+   ]
+  },
+  "p2": {
+   "name": "Oleksandr Ovcharenko",
+   "country": "UKR",
+   "seed": "3",
+   "winner": false,
+   "roster": []
   },
   "winner": 0,
   "sets": [
@@ -104102,6 +104234,92 @@
    [
     "6",
     "1"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-guanzate-challenger-2026",
+  "draw": "Main Draw",
+  "round": "1st Round",
+  "p1": {
+   "name": "Gabriel Debru",
+   "country": "France",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-texas-at-austin-gabriel-debru"
+   ],
+   "rank": 464,
+   "slot": 25
+  },
+  "p2": {
+   "name": "Yanaki Milev",
+   "country": "Bulgaria",
+   "seed": "",
+   "winner": false,
+   "roster": [],
+   "rank": 524,
+   "key": "LL",
+   "slot": 24
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6(3)",
+    "7"
+   ],
+   [
+    "6",
+    "2"
+   ],
+   [
+    "7",
+    "6(4)"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "te-guanzate-challenger-2026",
+  "draw": "Main Draw",
+  "round": "1st Round",
+  "p1": {
+   "name": "Peter Makk",
+   "country": "Hungary",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-usc-peter-makk"
+   ],
+   "rank": 470,
+   "slot": 10
+  },
+  "p2": {
+   "name": "Giulio Perego",
+   "country": "Italy",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-texas-a-m-university-giulio-perego"
+   ],
+   "rank": 682,
+   "key": "Q",
+   "slot": 11
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "7",
+    "6(2)"
+   ],
+   [
+    "4",
+    "6"
+   ],
+   [
+    "7",
+    "6(5)"
    ]
   ],
   "live": false
