@@ -1,23 +1,14 @@
 {
- "updated": "2026-12-14T09:51:32+00:00",
+ "updated": "2026-12-15T12:14:37+00:00",
  "atp": [
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n14.12. 10:42, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
+   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n15.12. 13:11, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
   },
   {
    "step": "challenger levels",
-   "found": 17
-  },
-  {
-   "step": "event",
-   "id": "te-florianopolis-challenger-2026",
-   "name": "Florianopolis Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 8,
-   "data": true
+   "found": 16
   },
   {
    "step": "event",
@@ -122,8 +113,8 @@
    "step": "event",
    "id": "te-rio-de-janeiro-challenger-2026",
    "name": "Rio de Janeiro Challenger",
-   "status": "current",
-   "entries": 4,
+   "status": "past",
+   "entries": 0,
    "matches": 9,
    "data": true
   },
@@ -203,6 +194,33 @@
   },
   {
    "step": "event",
+   "id": "te-guanzate-challenger-2026",
+   "name": "Guanzate Challenger",
+   "status": "current",
+   "entries": 17,
+   "matches": 13,
+   "data": true
+  },
+  {
+   "step": "event",
+   "id": "te-la-paz-2-challenger-2026",
+   "name": "La Paz 2 Challenger",
+   "status": "current",
+   "entries": 15,
+   "matches": 5,
+   "data": true
+  },
+  {
+   "step": "event",
+   "id": "te-nonthaburi-4-challenger-2026",
+   "name": "Nonthaburi 4 Challenger",
+   "status": "current",
+   "entries": 7,
+   "matches": 8,
+   "data": true
+  },
+  {
+   "step": "event",
    "id": "te-blumenau-challenger-2026",
    "name": "Blumenau Challenger",
    "status": "current",
@@ -216,47 +234,20 @@
    "problem": "aguilar cardozo appears twice in 1st Round"
   },
   {
-   "step": "event",
-   "id": "te-guanzate-challenger-2026",
-   "name": "Guanzate Challenger",
-   "status": "current",
-   "entries": 14,
-   "matches": 6,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-la-paz-2-challenger-2026",
-   "name": "La Paz 2 Challenger",
-   "status": "current",
-   "entries": 13,
-   "matches": 3,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-nonthaburi-4-challenger-2026",
-   "name": "Nonthaburi 4 Challenger",
-   "status": "current",
-   "entries": 7,
-   "matches": 4,
-   "data": true
-  },
-  {
    "step": "profiles opened",
-   "count": 1
+   "count": 47
   }
  ],
  "ranks": [
   {
    "step": "rank lookup",
-   "searched": 400,
-   "matched": 388
+   "searched": 46,
+   "matched": 45
   },
   {
    "step": "career high",
    "tried": 120,
-   "read": 52
+   "read": 33
   }
  ]
 }

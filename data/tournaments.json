@@ -2136,7 +2136,7 @@
   "country": "",
   "start": "2026-12-08",
   "end": "2026-12-14",
-  "status": "current",
+  "status": "past",
   "url": "https://www.tennisexplorer.com/rio-de-janeiro-challenger/2026/atp-men/",
   "prize": 63000,
   "level": 50
@@ -2152,19 +2152,6 @@
   "status": "current",
   "url": "https://www.tennisexplorer.com/next-gen-atp-finals/2026/atp-men/",
   "prize": 2000000
- },
- {
-  "id": "te-blumenau-challenger-2026",
-  "name": "Blumenau Challenger",
-  "category": "ATP Challenger",
-  "tour": "ATP Challenger",
-  "country": "",
-  "start": "2026-12-14",
-  "end": "2026-12-20",
-  "status": "current",
-  "url": "https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/",
-  "prize": 63000,
-  "level": 50
  },
  {
   "id": "te-guanzate-challenger-2026",
@@ -2290,6 +2277,19 @@
   "end": "2026-12-20",
   "status": "current",
   "url": "https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/",
+  "prize": 63000,
+  "level": 50
+ },
+ {
+  "id": "te-blumenau-challenger-2026",
+  "name": "Blumenau Challenger",
+  "category": "ATP Challenger",
+  "tour": "ATP Challenger",
+  "country": "",
+  "start": "2026-12-15",
+  "end": "2026-12-21",
+  "status": "current",
+  "url": "https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/",
   "prize": 63000,
   "level": 50
  },
