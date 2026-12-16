@@ -1,227 +1,19 @@
 {
- "updated": "2026-12-16T09:45:39+00:00",
+ "updated": "2026-12-16T20:34:17+00:00",
  "atp": [
+  {
+   "step": "calendar 2026",
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
+   "page": "title='Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0\\nFOOTBALL\\nTENNIS\\nBASKETBALL'"
+  },
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n16.12. 10:42, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
+   "page": "title='Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0\\nFOOTBALL\\nTENNIS\\nBASKETBALL'"
   },
   {
    "step": "challenger levels",
-   "found": 16
-  },
-  {
-   "step": "event",
-   "id": "te-bogota-challenger-2026",
-   "name": "Bogotá Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 16,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-chisinau-2-challenger-2026",
-   "name": "Chisinau 2 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 31,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-soma-bay-2-challenger-2026",
-   "name": "Soma Bay 2 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 16,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-temuco-challenger-2026",
-   "name": "Temuco Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 28,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-trnava-challenger-2026",
-   "name": "Trnava Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 23,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-hersonissos-7-challenger-2026",
-   "name": "Hersonissos 7 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 22,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-copenhagen-challenger-2026",
-   "name": "Copenhagen Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 34,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-la-paz-challenger-2026",
-   "name": "La Paz Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 22,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-monastir-3-challenger-2026",
-   "name": "Monastir 3 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 15,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-nonthaburi-3-challenger-2026",
-   "name": "Nonthaburi 3 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 11,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-trnava-2-challenger-2026",
-   "name": "Trnava 2 Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 26,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-rio-de-janeiro-challenger-2026",
-   "name": "Rio de Janeiro Challenger",
-   "status": "past",
-   "entries": 0,
-   "matches": 9,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-next-gen-atp-finals-2026",
-   "name": "Next Gen ATP Finals ATP",
-   "status": "past",
-   "entries": 0,
-   "matches": 0,
-   "data": true
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "darwin blanch appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "martin landaluce appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "rei sakamoto appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "moise kouame appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "jan kumstat appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "pierluigi basile appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "martin landaluce appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "darwin blanch appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "jan kumstat appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "moise kouame appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "rei sakamoto appears twice in Round"
-  },
-  {
-   "step": "draw check",
-   "id": "te-next-gen-atp-finals-2026",
-   "problem": "pierluigi basile appears twice in Round"
-  },
-  {
-   "step": "event",
-   "id": "te-guanzate-challenger-2026",
-   "name": "Guanzate Challenger",
-   "status": "current",
-   "entries": 17,
-   "matches": 16,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-la-paz-2-challenger-2026",
-   "name": "La Paz 2 Challenger",
-   "status": "current",
-   "entries": 15,
-   "matches": 14,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-nonthaburi-4-challenger-2026",
-   "name": "Nonthaburi 4 Challenger",
-   "status": "current",
-   "entries": 7,
-   "matches": 9,
-   "data": true
-  },
-  {
-   "step": "event",
-   "id": "te-blumenau-challenger-2026",
-   "name": "Blumenau Challenger",
-   "status": "current",
-   "entries": 4,
-   "matches": 2,
-   "data": true
+   "found": 0
   },
   {
    "step": "profiles opened",
@@ -237,7 +29,7 @@
   {
    "step": "career high",
    "tried": 120,
-   "read": 115
+   "read": 0
   }
  ]
 }
