@@ -93252,7 +93252,7 @@
    "name": "Ty Host",
    "country": "AUS",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "university-of-florida-ty-host"
    ]
@@ -93264,19 +93264,15 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "7",
+    "6(3)"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "7",
+    "5"
    ]
   ],
   "live": true
@@ -93289,7 +93285,7 @@
    "name": "Hugo Car",
    "country": "FRA",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-usf-hugo-car"
    ]
@@ -93301,19 +93297,15 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "7",
+    "5"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "1"
    ]
   ],
   "live": true
@@ -93326,7 +93318,7 @@
    "name": "Pierre Yves Bailly",
    "country": "BEL",
    "seed": "8",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-university-of-texas-at-austin-pierre-yves-bailly"
    ]
@@ -93338,19 +93330,15 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "1"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": true
@@ -93430,8 +93418,8 @@
   "draw": "Main Draw",
   "round": "2nd Round",
   "p1": {
-   "name": "",
-   "country": "",
+   "name": "Alexander Chang",
+   "country": "USA",
    "seed": "",
    "winner": false,
    "roster": []
@@ -93513,8 +93501,84 @@
    ]
   },
   "p2": {
-   "name": "",
-   "country": "",
+   "name": "Ty Host",
+   "country": "AUS",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "university-of-florida-ty-host"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Pranav Karthik",
+   "country": "IND",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Hugo Car",
+   "country": "FRA",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-usf-hugo-car"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Pierre Yves Bailly",
+   "country": "BEL",
+   "seed": "8",
+   "winner": false,
+   "roster": [
+    "alumni-university-of-texas-at-austin-pierre-yves-bailly"
+   ]
+  },
+  "p2": {
+   "name": "Imran Daniel Abdul Hazli",
+   "country": "MAS",
    "seed": "",
    "winner": false,
    "roster": []

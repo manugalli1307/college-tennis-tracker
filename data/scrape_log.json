@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T05:15:52+00:00",
+ "updated": "2026-12-16T09:45:39+00:00",
  "atp": [
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n16.12. 06:13, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
+   "page": "title='Tennis Explorer: Tennis WTA & ATP Calendar ATP (men) - 2027' body='\\xa0\\n\\xa0\\n \\n\\xa0New registration\\n|\\n\\xa0Lost password\\n\\xa0\\nTENNISEXPLORER\\n\\xa0\\n\\xa0\\nLIVE SCORES\\n\\xa0\\n16.12. 10:42, GMT+1\\n\\nOn 16 December, TennisExplorer will move to Flashscor'"
   },
   {
    "step": "challenger levels",
@@ -119,11 +119,6 @@
    "data": true
   },
   {
-   "step": "draw check",
-   "id": "te-rio-de-janeiro-challenger-2026",
-   "problem": "federico aguilar cardozo lost 1st Round but is in Round of 16"
-  },
-  {
    "step": "event",
    "id": "te-next-gen-atp-finals-2026",
    "name": "Next Gen ATP Finals ATP",
@@ -230,7 +225,7 @@
   },
   {
    "step": "profiles opened",
-   "count": 55
+   "count": 0
   }
  ],
  "ranks": [
@@ -242,7 +237,7 @@
   {
    "step": "career high",
    "tried": 120,
-   "read": 95
+   "read": 115
   }
  ]
 }

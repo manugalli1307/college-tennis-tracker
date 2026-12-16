@@ -215844,22 +215844,18 @@
     "name": "Alexander Chang",
     "country": "USA",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "5",
+     "7"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6(2)",
+     "7"
     ]
    ],
    "live": true
@@ -216002,7 +215998,7 @@
     "name": "Ty Host",
     "country": "AUS",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [
      "university-of-florida-ty-host"
     ]
@@ -216014,19 +216010,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "7",
+     "6(3)"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "7",
+     "5"
     ]
    ],
    "live": true
@@ -216039,7 +216031,7 @@
     "name": "Maximilian Marterer",
     "country": "GER",
     "seed": "5",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -216049,19 +216041,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "1"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "1"
     ]
    ],
    "live": true
@@ -216105,7 +216093,7 @@
     "name": "Pranav Karthik",
     "country": "IND",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -216115,19 +216103,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "0"
     ]
    ],
    "live": true
@@ -216140,7 +216124,7 @@
     "name": "Hugo Car",
     "country": "FRA",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-usf-hugo-car"
     ]
@@ -216152,19 +216136,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "7",
+     "5"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "1"
     ]
    ],
    "live": true
@@ -216177,7 +216157,7 @@
     "name": "Pierre Yves Bailly",
     "country": "BEL",
     "seed": "8",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-university-of-texas-at-austin-pierre-yves-bailly"
     ]
@@ -216189,19 +216169,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "1"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "3"
     ]
    ],
    "live": true
@@ -216214,7 +216190,7 @@
     "name": "Imran Daniel Abdul Hazli",
     "country": "MAS",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -216224,19 +216200,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "1"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "2"
     ]
    ],
    "live": true
@@ -216347,8 +216319,8 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Alexander Chang",
+    "country": "USA",
     "seed": "",
     "winner": false,
     "roster": []
@@ -216430,8 +216402,45 @@
     ]
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Ty Host",
+    "country": "AUS",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "university-of-florida-ty-host"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "2nd Round",
+   "p1": {
+    "name": "Maximilian Marterer",
+    "country": "GER",
+    "seed": "5",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Yeongseok Jeong",
+    "country": "KOR",
     "seed": "",
     "winner": false,
     "roster": []
@@ -216458,15 +216467,54 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Pranav Karthik",
+    "country": "IND",
     "seed": "",
     "winner": false,
     "roster": []
    },
    "p2": {
-    "name": "Yeongseok Jeong",
-    "country": "KOR",
+    "name": "Hugo Car",
+    "country": "FRA",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "alumni-usf-hugo-car"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": true
+  },
+  {
+   "tournament": "m-itf-sgp-2026-006",
+   "draw": "Main Draw",
+   "round": "2nd Round",
+   "p1": {
+    "name": "Pierre Yves Bailly",
+    "country": "BEL",
+    "seed": "8",
+    "winner": false,
+    "roster": [
+     "alumni-university-of-texas-at-austin-pierre-yves-bailly"
+    ]
+   },
+   "p2": {
+    "name": "Imran Daniel Abdul Hazli",
+    "country": "MAS",
     "seed": "",
     "winner": false,
     "roster": []
@@ -233145,12 +233193,12 @@
     "rank": null
    },
    "p2": {
-    "name": "Mouilleron Salvo",
-    "country": "",
+    "name": "Manuel Mouilleron Salvo",
+    "country": "Argentina",
     "seed": "10",
     "winner": false,
     "roster": [],
-    "rank": null
+    "rank": 1523
    },
    "winner": 1,
    "sets": [
@@ -233347,12 +233395,12 @@
    "draw": "Qualifying",
    "round": "1st Round",
    "p1": {
-    "name": "Mouilleron Salvo",
-    "country": "",
+    "name": "Manuel Mouilleron Salvo",
+    "country": "Argentina",
     "seed": "10",
     "winner": true,
     "roster": [],
-    "rank": null
+    "rank": 1523
    },
    "p2": {
     "name": "Trigo",
@@ -239678,12 +239726,12 @@
     "slot": 9
    },
    "p2": {
-    "name": "Boscardin Dias",
-    "country": "",
+    "name": "Pedro Boscardin Dias",
+    "country": "Brazil",
     "seed": "3",
     "winner": false,
     "roster": [],
-    "rank": null,
+    "rank": 315,
     "slot": 8
    },
    "winner": 1,
@@ -239794,12 +239842,12 @@
     "slot": 30
    },
    "p2": {
-    "name": "Aguilar Cardozo",
-    "country": "",
+    "name": "Joaquin Aguilar Cardozo",
+    "country": "Uruguay",
     "seed": "2",
     "winner": false,
     "roster": [],
-    "rank": null,
+    "rank": 308,
     "slot": 31
    },
    "winner": 1,
@@ -243674,6 +243722,117 @@
   }
  ],
  "te-nonthaburi-4-challenger-2026": [
+  {
+   "tournament": "te-nonthaburi-4-challenger-2026",
+   "draw": "Main Draw",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Robert Strombachs",
+    "country": "Latvia",
+    "seed": "",
+    "winner": true,
+    "roster": [],
+    "rank": 404,
+    "slot": 25
+   },
+   "p2": {
+    "name": "Fitriadi M Rifki",
+    "country": "Indonesia",
+    "seed": "",
+    "winner": false,
+    "roster": [],
+    "rank": 549,
+    "key": "Q",
+    "slot": 26
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "3"
+    ],
+    [
+     "6",
+     "0"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-4-challenger-2026",
+   "draw": "Main Draw",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Marat Sharipov",
+    "country": "Russia",
+    "seed": "3",
+    "winner": true,
+    "roster": [],
+    "rank": 229,
+    "slot": 23
+   },
+   "p2": {
+    "name": "Seong Chan Hong",
+    "country": "South Korea",
+    "seed": "",
+    "winner": false,
+    "roster": [],
+    "rank": 790,
+    "key": "Q",
+    "slot": 20
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "3"
+    ],
+    [
+     "6",
+     "3"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "te-nonthaburi-4-challenger-2026",
+   "draw": "Main Draw",
+   "round": "Round of 16",
+   "p1": {
+    "name": "Castelnuovo",
+    "country": "",
+    "seed": "",
+    "winner": true,
+    "roster": [],
+    "rank": null,
+    "slot": 19
+   },
+   "p2": {
+    "name": "Boogaard",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": [],
+    "rank": null,
+    "slot": 17
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6(6)",
+     "7"
+    ],
+    [
+     "6",
+     "3"
+    ],
+    [
+     "7",
+     "6(5)"
+    ]
+   ],
+   "live": false
+  },
   {
    "tournament": "te-nonthaburi-4-challenger-2026",
    "draw": "Main Draw",
