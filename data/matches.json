@@ -103421,7 +103421,7 @@
    "name": "Mauricio Echazu",
    "country": "PER",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -103433,19 +103433,19 @@
     "alumni-rice-kabeer-kapasi"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
+    "3",
+    "6"
    ],
    [
-    "",
-    ""
+    "6",
+    "1"
    ]
   ],
   "live": false
@@ -103491,7 +103491,7 @@
    "name": "Rodrigo Varillas",
    "country": "PER",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -103503,19 +103503,11 @@
     "kentucky-jaden-weekes"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "4",
+    "1"
    ]
   ],
   "live": false
@@ -103626,8 +103618,8 @@
   "draw": "Main Draw",
   "round": "2nd Round",
   "p1": {
-   "name": "",
-   "country": "",
+   "name": "Alberto Odiseo Alvarado Berrospi",
+   "country": "PER",
    "seed": "",
    "winner": false,
    "roster": []
@@ -104106,7 +104098,7 @@
    "name": "Nathan Cox",
    "country": "USA",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-vanderbilt-nathan-cox"
    ]
@@ -104120,19 +104112,15 @@
     "alumni-ucf-yassine-dlimi"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "4"
    ]
   ],
   "live": false
@@ -104348,6 +104336,43 @@
   "draw": "Main Draw",
   "round": "2nd Round",
   "p1": {
+   "name": "Joaquin Bianchi",
+   "country": "ARG",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Nathan Cox",
+   "country": "USA",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-vanderbilt-nathan-cox"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-dom-2026-003",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
    "name": "Enmanuel Munoz",
    "country": "DOM",
    "seed": "",
@@ -104502,14 +104527,18 @@
    "name": "Harrison Satara",
    "country": "AUS",
    "seed": "7",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "3",
-    "3"
+    "5",
+    "7"
+   ],
+   [
+    "4",
+    "6"
    ]
   ],
   "live": false
@@ -104763,7 +104792,7 @@
    "name": "Isaac Becroft",
    "country": "NZL",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-oklahoma-state-isaac-becroft"
    ]
@@ -104777,19 +104806,15 @@
     "alumni-texas-a-m-university-stefan-storch"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "0"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "7",
+    "5"
    ]
   ],
   "live": false
@@ -104802,7 +104827,7 @@
    "name": "Hayden Jones",
    "country": "AUS",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": [
     "university-of-illinois-at-urbana-champaign-hayden-jones"
    ]
@@ -104816,19 +104841,19 @@
     "kentucky-jack-loutit"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
+    "2",
+    "6"
    ],
    [
-    "",
-    ""
+    "6",
+    "2"
    ]
   ],
   "live": false
@@ -104841,7 +104866,7 @@
    "name": "Daniel Jovanovski",
    "country": "AUS",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "tennessee-daniel-jovanovski"
    ]
@@ -104855,19 +104880,15 @@
     "alumni-unc-wilmington-reece-falck"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "4"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "7",
+    "5"
    ]
   ],
   "live": false
@@ -104880,7 +104901,7 @@
    "name": "Fons Van Sambeek",
    "country": "NED",
    "seed": "5",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-nc-state-fons-van-sambeek"
    ]
@@ -104888,6 +104909,39 @@
   "p2": {
    "name": "Eric Tripathi",
    "country": "AUS",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "6",
+    "2"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-nzl-2026-003",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Chen Dong",
+   "country": "AUS",
+   "seed": "6",
+   "winner": false,
+   "roster": [
+    "alumni-lsu-chen-dong"
+   ]
+  },
+  "p2": {
+   "name": "Corban Crowther",
+   "country": "NZL",
    "seed": "",
    "winner": false,
    "roster": []
@@ -104912,19 +104966,95 @@
  {
   "tournament": "m-itf-nzl-2026-003",
   "draw": "Main Draw",
-  "round": "2nd Round",
+  "round": "Quarter-finals",
   "p1": {
-   "name": "Chen Dong",
-   "country": "AUS",
-   "seed": "6",
+   "name": "Isaac Becroft",
+   "country": "NZL",
+   "seed": "1",
    "winner": false,
    "roster": [
-    "alumni-lsu-chen-dong"
+    "alumni-oklahoma-state-isaac-becroft"
    ]
   },
   "p2": {
-   "name": "Corban Crowther",
-   "country": "NZL",
+   "name": "",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-nzl-2026-003",
+  "draw": "Main Draw",
+  "round": "Quarter-finals",
+  "p1": {
+   "name": "Hayden Jones",
+   "country": "AUS",
+   "seed": "3",
+   "winner": false,
+   "roster": [
+    "university-of-illinois-at-urbana-champaign-hayden-jones"
+   ]
+  },
+  "p2": {
+   "name": "Daniel Jovanovski",
+   "country": "AUS",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "tennessee-daniel-jovanovski"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-nzl-2026-003",
+  "draw": "Main Draw",
+  "round": "Quarter-finals",
+  "p1": {
+   "name": "Fons Van Sambeek",
+   "country": "NED",
+   "seed": "5",
+   "winner": false,
+   "roster": [
+    "alumni-nc-state-fons-van-sambeek"
+   ]
+  },
+  "p2": {
+   "name": "",
+   "country": "",
    "seed": "",
    "winner": false,
    "roster": []

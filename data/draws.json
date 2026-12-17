@@ -237306,22 +237306,18 @@
     "name": "bautista de la Pena",
     "country": "CHI",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "5",
+     "7"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "5",
+     "7"
     ]
    ],
    "live": false
@@ -237671,8 +237667,8 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "bautista de la Pena",
+    "country": "CHI",
     "seed": "",
     "winner": false,
     "roster": []
@@ -238598,22 +238594,22 @@
     "name": "Alberto Odiseo Alvarado Berrospi",
     "country": "PER",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "4"
     ],
     [
-     "",
-     ""
+     "1",
+     "6"
     ],
     [
-     "",
-     ""
+     "4",
+     "6"
     ]
    ],
    "live": false
@@ -238659,7 +238655,7 @@
     "name": "Mauricio Echazu",
     "country": "PER",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -238671,19 +238667,19 @@
      "alumni-rice-kabeer-kapasi"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
+     "3",
+     "6"
     ],
     [
-     "",
-     ""
+     "6",
+     "1"
     ]
    ],
    "live": false
@@ -238833,22 +238829,18 @@
     "name": "Mattia Nannelli",
     "country": "ITA",
     "seed": "5",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "2",
+     "6"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "0",
+     "6"
     ]
    ],
    "live": false
@@ -238892,7 +238884,7 @@
     "name": "Rodrigo Varillas",
     "country": "PER",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -238904,19 +238896,11 @@
      "kentucky-jaden-weekes"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "4",
+     "1"
     ]
    ],
    "live": false
@@ -239120,8 +239104,8 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Alberto Odiseo Alvarado Berrospi",
+    "country": "PER",
     "seed": "",
     "winner": false,
     "roster": []
@@ -239157,8 +239141,8 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Mauricio Echazu",
+    "country": "PER",
     "seed": "",
     "winner": false,
     "roster": []
@@ -239236,9 +239220,9 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
-    "seed": "",
+    "name": "Mattia Nannelli",
+    "country": "ITA",
+    "seed": "5",
     "winner": false,
     "roster": []
    },
@@ -239271,8 +239255,8 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Rodrigo Varillas",
+    "country": "PER",
     "seed": "",
     "winner": false,
     "roster": []
@@ -240365,7 +240349,7 @@
     "name": "Nathan Cox",
     "country": "USA",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-vanderbilt-nathan-cox"
     ]
@@ -240379,19 +240363,15 @@
      "alumni-ucf-yassine-dlimi"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "4"
     ]
    ],
    "live": false
@@ -240784,22 +240764,18 @@
     "name": "Nikita Mashtakov",
     "country": "UKR",
     "seed": "2",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "4",
+     "6"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "4",
+     "6"
     ]
    ],
    "live": false
@@ -240851,11 +240827,13 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Nathan Cox",
+    "country": "USA",
     "seed": "",
     "winner": false,
-    "roster": []
+    "roster": [
+     "alumni-vanderbilt-nathan-cox"
+    ]
    },
    "winner": 0,
    "sets": [
@@ -241067,9 +241045,9 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
-    "seed": "",
+    "name": "Nikita Mashtakov",
+    "country": "UKR",
+    "seed": "2",
     "winner": false,
     "roster": []
    },
@@ -241210,14 +241188,18 @@
     "name": "Harrison Satara",
     "country": "AUS",
     "seed": "7",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "3",
-     "3"
+     "5",
+     "7"
+    ],
+    [
+     "4",
+     "6"
     ]
    ],
    "live": false
@@ -241432,7 +241414,7 @@
     "name": "Sam Wensley",
     "country": "AUS",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -241442,15 +241424,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
      "6",
      "2"
     ],
     [
-     "3",
-     "2"
+     "6",
+     "3"
     ]
    ],
    "live": false
@@ -241602,10 +241584,10 @@
     "name": "Jacob Bradshaw",
     "country": "AUS",
     "seed": "2",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
      "1",
@@ -241613,7 +241595,7 @@
     ],
     [
      "3",
-     "2"
+     "6"
     ]
    ],
    "live": false
@@ -241626,7 +241608,7 @@
     "name": "Isaac Becroft",
     "country": "NZL",
     "seed": "1",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-oklahoma-state-isaac-becroft"
     ]
@@ -241640,19 +241622,15 @@
      "alumni-texas-a-m-university-stefan-storch"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "0"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "7",
+     "5"
     ]
    ],
    "live": false
@@ -241669,9 +241647,9 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
-    "seed": "",
+    "name": "Harrison Satara",
+    "country": "AUS",
+    "seed": "7",
     "winner": false,
     "roster": []
    },
@@ -241700,7 +241678,7 @@
     "name": "Hayden Jones",
     "country": "AUS",
     "seed": "3",
-    "winner": false,
+    "winner": true,
     "roster": [
      "university-of-illinois-at-urbana-champaign-hayden-jones"
     ]
@@ -241714,19 +241692,19 @@
      "kentucky-jack-loutit"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
+     "2",
+     "6"
     ],
     [
-     "",
-     ""
+     "6",
+     "2"
     ]
    ],
    "live": false
@@ -241739,7 +241717,7 @@
     "name": "Daniel Jovanovski",
     "country": "AUS",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [
      "tennessee-daniel-jovanovski"
     ]
@@ -241753,19 +241731,15 @@
      "alumni-unc-wilmington-reece-falck"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "4"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "7",
+     "5"
     ]
    ],
    "live": false
@@ -241778,7 +241752,7 @@
     "name": "Fons Van Sambeek",
     "country": "NED",
     "seed": "5",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-nc-state-fons-van-sambeek"
     ]
@@ -241790,19 +241764,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "2"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "2"
     ]
    ],
    "live": false
@@ -241812,8 +241782,8 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Sam Wensley",
+    "country": "AUS",
     "seed": "",
     "winner": false,
     "roster": []
@@ -241889,6 +241859,119 @@
     "seed": "",
     "winner": false,
     "roster": []
+   },
+   "p2": {
+    "name": "Jacob Bradshaw",
+    "country": "AUS",
+    "seed": "2",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-nzl-2026-003",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Isaac Becroft",
+    "country": "NZL",
+    "seed": "1",
+    "winner": false,
+    "roster": [
+     "alumni-oklahoma-state-isaac-becroft"
+    ]
+   },
+   "p2": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-nzl-2026-003",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Hayden Jones",
+    "country": "AUS",
+    "seed": "3",
+    "winner": false,
+    "roster": [
+     "university-of-illinois-at-urbana-champaign-hayden-jones"
+    ]
+   },
+   "p2": {
+    "name": "Daniel Jovanovski",
+    "country": "AUS",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "tennessee-daniel-jovanovski"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-nzl-2026-003",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Fons Van Sambeek",
+    "country": "NED",
+    "seed": "5",
+    "winner": false,
+    "roster": [
+     "alumni-nc-state-fons-van-sambeek"
+    ]
    },
    "p2": {
     "name": "",
