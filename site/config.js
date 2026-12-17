@@ -7,5 +7,10 @@ window.CT_CONFIG = {
   // How people reach you with corrections, for example "https://instagram.com/yourname" or "mailto:you@example.com". Empty = no contact line.
   contact: "mailto:collegetennisontour@gmail.com",
   // Instagram profile link, for example "https://instagram.com/yourhandle". Empty = not shown.
-  instagram: ""
+  instagram: "",
+  // Accounts (Supabase). The publishable key is meant to be public; row-level security protects the data.
+  supabaseUrl: "https://cdobtablmnobwngkooys.supabase.co",
+  supabaseKey: "sb_publishable_o9BC7d989Xa_QDbHjLTV9w_jcKiLISI",
+  // Set true once the weekly and follow emails are actually being sent.
+  emailsLive: false
 };

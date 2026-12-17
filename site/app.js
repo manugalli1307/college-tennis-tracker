@@ -55,6 +55,7 @@
         var f = loadFollows(), i = f[kind].indexOf(id);
         if (i >= 0) f[kind].splice(i, 1); else f[kind].push(id);
         saveFollows(f);
+        if (window.CTAccount) window.CTAccount.setFollow(kind, id, i < 0);
         b.setAttribute("aria-pressed", i < 0);
         b.textContent = i < 0 ? "★ Following" : "☆ Follow";
       });
@@ -928,10 +929,10 @@
     f.t.forEach(function (k) { if (DATA.teams[k]) DATA.teams[k].players.forEach(function (p) { only[p.id] = true; n++; }); });
     var html = "<h1>Following</h1>";
     if (!n) {
-      app.innerHTML = html + empty("You aren't following anyone yet. Open a player or a team and press Follow. Your list is saved in this browser on this device only.");
+      app.innerHTML = html + empty("You aren't following anyone yet. Open a player or a team and press Follow. " + followNote());
       return;
     }
-    html += '<p class="lede">Your followed players and teams. This list is saved in this browser only.</p>';
+    html += '<p class="lede">Your followed players and teams. ' + followNote() + "</p>";
     var shown = false;
     [["current", "Playing now"], ["upcoming", "Next up"], ["past", "Recent results"]].forEach(function (g) {
       var list = DATA.tournaments.filter(function (t) { return t.status === g[0] && (g[0] !== "past" || isRecent(t)); });
@@ -1101,6 +1102,79 @@
       (alu.length ? '<div class="section"><h2>Former college players</h2><ul class="grid">' + countryRows(alu) + "</ul></div>" : "");
   }
 
+  // ---------- account (optional sign-in) ----------
+  function acctOn() { return !!(window.CTAccount && window.CTAccount.enabled); }
+  function acctUser() { return window.CTAccount && window.CTAccount.user; }
+  function followNote() {
+    if (acctUser()) return "Saved to your account, so it's the same on every device.";
+    return acctOn() ? 'Saved in this browser only. <a href="#/account">Sign in</a> to keep it on every device.' : "Saved in this browser only.";
+  }
+  function updateAcctNav() {
+    var a = document.getElementById("acctnav");
+    if (!a) return;
+    a.hidden = !acctOn();
+    a.textContent = acctUser() ? "Account" : "Sign in";
+  }
+  function pageAccount() {
+    var A = window.CTAccount, mode = "in";
+    app.innerHTML = "<h1>Account</h1>";
+    if (!A || !A.enabled) { app.innerHTML += empty("Accounts are not available right now."); return; }
+    if (!A.ready) { app.innerHTML += '<p class="muted">Loading…</p>'; return; }
+    function say(t, bad) { var m = document.getElementById("amsg"); if (m) { m.textContent = t || ""; m.className = "amsg" + (bad ? " amsg--bad" : ""); } }
+    function val(id) { var e = document.getElementById(id); return e ? e.value.trim() : ""; }
+    if (A.recovery && A.user) {
+      app.innerHTML += '<p class="lede">Choose a new password.</p><form class="aform" id="aform"><label>New password<input id="apw" type="password" autocomplete="new-password" minlength="8" required></label>' +
+        '<button class="btn" type="submit">Save password</button><p id="amsg" class="amsg" role="status"></p></form>';
+      document.getElementById("aform").addEventListener("submit", function (e) {
+        e.preventDefault();
+        A.newPassword(document.getElementById("apw").value).then(function (r) { if (r.error) say(r.error, true); else { say("Password changed."); setTimeout(pageAccount, 800); } });
+      });
+      return;
+    }
+    if (A.user) {
+      var f = loadFollows(), pr = A.prefs || { weekly: false, alerts: false };
+      app.innerHTML += '<p class="lede">Signed in as <strong>' + esc(A.user.email) + '</strong>.</p>' +
+        '<div class="section"><h2>Following</h2><p>You follow ' + plural(f.p.length, "player") + " and " + plural(f.t.length, "team") + '. Your list is saved to your account, so it is the same on every device. <a href="#/following">See your following page</a>.</p></div>' +
+        '<div class="section"><h2>Emails</h2><form class="aform" id="pform">' +
+        '<label class="acheck"><input type="checkbox" id="pweekly"' + (pr.weekly ? " checked" : "") + '> The weekly Headlines email, every Monday</label>' +
+        '<label class="acheck"><input type="checkbox" id="palerts"' + (pr.alerts ? " checked" : "") + '> Updates when players and teams I follow play or win</label>' +
+        '<p class="muted small">Your choices are saved as soon as you change them. ' + (cfgLive() ? "" : "The emails are starting soon; your choice is already saved. ") + 'Every email has an unsubscribe link, and you can turn these off here at any time.</p><p id="amsg" class="amsg" role="status"></p></form></div>' +
+        '<div class="section"><button class="btn" type="button" id="aout">Sign out</button></div>';
+      function savePrefs() { say("Saving…"); A.setPrefs({ weekly: document.getElementById("pweekly").checked, alerts: document.getElementById("palerts").checked }).then(function (r) { say(r && r.error ? "Could not save. Please try again." : "Saved.", r && r.error); }); }
+      document.getElementById("pweekly").addEventListener("change", savePrefs);
+      document.getElementById("palerts").addEventListener("change", savePrefs);
+      document.getElementById("aout").addEventListener("click", function () { A.signOut().then(function () { location.hash = "#/"; }); });
+      return;
+    }
+    function draw() {
+      var up = mode === "up", rs = mode === "reset";
+      app.innerHTML = "<h1>Account</h1>" +
+        '<p class="lede">' + (rs ? "Enter your email and we will send you a link to reset your password." : "Sign in to keep the players and teams you follow on every device, and to get email updates if you want them.") + "</p>" +
+        '<form class="aform" id="aform"><label>Email<input id="aemail" type="email" autocomplete="email" required></label>' +
+        (rs ? "" : '<label>Password<input id="apw" type="password" autocomplete="' + (up ? "new-password" : "current-password") + '" minlength="8" required></label>') +
+        (up ? '<label class="acheck"><input type="checkbox" id="awants" checked> Email me the weekly Headlines and updates about players I follow (you can change this any time)</label>' : "") +
+        '<button class="btn" type="submit">' + (rs ? "Send reset link" : up ? "Create account" : "Sign in") + '</button><p id="amsg" class="amsg" role="status"></p></form>' +
+        '<p class="alinks">' + (rs ? '<a href="#" data-mode="in">Back to sign in</a>' : (up ? '<a href="#" data-mode="in">I already have an account</a>' : '<a href="#" data-mode="up">Create an account</a> · <a href="#" data-mode="reset">Forgot password?</a>')) + "</p>" +
+        '<p class="muted small">We only use your email for your account and the emails you choose. We never sell or share it. Passwords are handled securely by our sign-in provider and we never see them.</p>';
+      Array.prototype.forEach.call(app.querySelectorAll("[data-mode]"), function (l) { l.addEventListener("click", function (e) { e.preventDefault(); mode = l.getAttribute("data-mode"); draw(); }); });
+      document.getElementById("aform").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var email = val("aemail"), pw = (document.getElementById("apw") || {}).value || "", btn = app.querySelector("button[type=submit]");
+        btn.disabled = true; say("One moment…");
+        var done = function (r) {
+          btn.disabled = false;
+          if (r.error) { say(r.error, true); return; }
+          if (rs) say("If there is an account for that email, a reset link is on its way.");
+          else if (up) say(r.confirm ? "Almost done. We sent a confirmation link to " + email + ". Click it to finish creating your account." : "Account created.");
+          else location.hash = "#/following";
+        };
+        if (rs) A.reset(email).then(done); else if (up) A.signUp(email, pw, document.getElementById("awants").checked).then(done); else A.signIn(email, pw).then(done);
+      });
+    }
+    draw();
+  }
+  function cfgLive() { return !!(window.CT_CONFIG && window.CT_CONFIG.emailsLive); }
+
   // ---------- about ----------
   function contactLinks() {
     var cfg = window.CT_CONFIG || {}, out = [];
@@ -1121,7 +1195,7 @@
       '<div class="section"><h2>Where the data comes from</h2><p>Entry lists, draws and results come from the public ITF World Tennis Tour website and from Tennis Explorer (for Challengers and the ATP Tour). ATP rankings come from Tennis Explorer. The page refreshes twice a day, and a match can take a few hours to show up. Challenger and ATP entries appear once the draw is made.</p></div>' +
       '<div class="section"><h2>How accurate is it?</h2><p>It is built automatically, so some players may be missing, listed at an old school, or have a wrong country. Rosters are checked by hand when a change is reported.</p></div>' +
       '<div class="section"><h2>Privacy</h2><p>The site does not use cookies and does not ask for your name. ' + (cfg.goatcounter ? "Visits are counted with a privacy-friendly counter (GoatCounter) that records page views, not people. " : "") +
-      'The players and teams you follow are saved only in your own browser on this device.</p></div>' +
+      (window.CT_CONFIG && window.CT_CONFIG.supabaseUrl ? 'Accounts are optional. If you create one, we store your email, a protected password and the players and teams you follow, only to run your account and send the emails you choose. We never sell or share this, and every email has an unsubscribe link. Without an account, the players and teams you follow are saved only in your own browser. Signing in keeps a login token in your browser.' : 'The players and teams you follow are saved only in your own browser on this device.') + '</p></div>' +
       '<div class="section"><h2>Not official</h2><p>This is an independent fan project. It is not affiliated with the ITF, the ATP, the ITA or the NCAA, and the data belongs to its sources.</p></div>';
   }
 
@@ -1146,6 +1220,7 @@
     else if (page === "country") pageCountry(arg);
     else if (page === "ranking") pageRanking();
     else if (page === "about") pageAbout();
+    else if (page === "account") pageAccount();
     else if (page === "week") pageHome();
     else pageRecap();
     if (keepScroll !== true) window.scrollTo(0, 0);
@@ -1204,6 +1279,8 @@
       DATA.draws = r[5]; DATA.ranks = r[6]; DATA.rankHistory = (r[7] && r[7].snapshots) || {}; DATA.points = r[8] || {}; DATA.overrides = r[9] || {};
       index();
       setupSearch();
+      if (window.CTAccount) window.CTAccount.init(function () { updateAcctNav(); var pg = location.hash.replace(/^#\/?/, "").split("/")[0]; if (pg === "account" || pg === "following") route(true); });
+      updateAcctNav();
       if (DATA.meta && DATA.meta.updated) {
         var d = new Date(DATA.meta.updated);
         document.getElementById("updated").textContent = "Last updated " + d.toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + ".";
