@@ -20,8 +20,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
-KEY = os.environ.get("SUPABASE_SERVICE_KEY", "")
-RESEND = os.environ.get("RESEND_API_KEY", "")
+KEY = "".join(os.environ.get("SUPABASE_SERVICE_KEY", "").split())
+RESEND = "".join(os.environ.get("RESEND_API_KEY", "").split())
 SITE = os.environ.get("SITE_URL", "https://collegetennisontour.com").rstrip("/")
 MODE = os.environ.get("MODE", "both")
 DRY = os.environ.get("DRY_RUN", "") == "1"
