@@ -1,0 +1,58 @@
+name: Send emails
+
+on:
+  workflow_run:
+    workflows: ["Update data and publish site"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "alerts, weekly or both"
+        default: "both"
+      force_weekly:
+        description: "1 = send the weekly email even if today is not Monday"
+        default: ""
+      dry_run:
+        description: "1 = print what would be sent, send nothing"
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: send-emails
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SUPABASE_URL: https://cdobtablmnobwngkooys.supabase.co
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      SITE_URL: https://collegetennisontour.com
+      MODE: ${{ github.event.inputs.mode || 'both' }}
+      FORCE_WEEKLY: ${{ github.event.inputs.force_weekly }}
+      DRY_RUN: ${{ github.event.inputs.dry_run }}
+    steps:
+      - name: Are the email keys set up?
+        id: keys
+        run: |
+          if [ -z "$SUPABASE_SERVICE_KEY" ] || [ -z "$RESEND_API_KEY" ]; then
+            echo "Email keys are not set yet, nothing to do."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.keys.outputs.go == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - if: steps.keys.outputs.go == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: steps.keys.outputs.go == 'true'
+        run: python notify/notify.py
