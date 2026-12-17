@@ -145,7 +145,7 @@ def main():
     # accounts (confirmed emails only), through a database function that only the secret key may call
     s, d = sb("POST", "/rest/v1/rpc/notify_users", {})
     if s != 200 or not isinstance(d, list):
-        sys.exit("Could not list users: %s %s" % (s, d))
+        sys.exit("Could not list users: %s %s (key type: %s)" % (s, d, KEY[:10]))
     emails = {u["id"]: u["email"] for u in d}
     prefs = {r["user_id"]: r for r in sb_all("email_prefs", "user_id,weekly,alerts")}
 
