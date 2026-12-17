@@ -6,7 +6,7 @@
   var app = document.getElementById("main");
   var homeTab = null;
   var tourFilter = "all";
-  var countryFilter = "", countryScope = false;   // the country filter only applies on the Results page
+  var countryFilter = "", countryScope = false, collapseEvents = false;   // the country filter only applies on the Results page
   var homeView = "both";
   var FILTERS = [["all", "All"], ["M15", "M15"], ["M25", "M25"], ["challenger", "Challengers"], ["atp", "ATP Tour"]];
   function passes(t) {
@@ -294,7 +294,7 @@
     var cur = ids.filter(function (id) { return !DATA.playerById[id].alumni; }), alu = ids.filter(function (id) { return DATA.playerById[id].alumni; });
     var rows = cur.map(rowFor).join("") + (alu.length ? (cur.length ? '<li class="row row--label">Former college tennis players</li>' : "") + alu.map(rowFor).join("") : "");
     if (noHead) return '<section class="event"><ul class="rows">' + rows + "</ul></section>";
-    return '<details class="event"' + (t.status === "current" ? " open" : "") + '><summary class="event__head"><h3>' + tournamentLink(t) + "</h3>" + statusTag(t) +
+    return '<details class="event"' + (t.status === "current" && !collapseEvents ? " open" : "") + '><summary class="event__head"><h3>' + tournamentLink(t) + "</h3>" + statusTag(t) +
       '<div class="event__meta"><span>' + esc(fmtRange(t.start, t.end)) + "</span><span>" + esc(catLabel(t)) + "</span>" +
       (t.country ? "<span>" + esc(t.country) + "</span>" : "") + "<span>" + (cur.length ? plural(cur.length, "current player") : "") + (cur.length && alu.length ? " · " : "") + (alu.length ? plural(alu.length, "former player") : "") + "</span></div></summary>" +
       '<ul class="rows">' + rows + "</ul></details>";
@@ -546,7 +546,7 @@
       { id: "upcoming", label: "Next up", list: nxt, none: "No entry lists are published yet for roster players. Lists usually appear about two weeks before an event." },
       { id: "past", label: "Last two weeks", list: past, none: "No finished events in the last two weeks include roster players." }
     ];
-    countryScope = true;
+    countryScope = true; collapseEvents = true;
     function hasPlayers(t) { return eventBlock(t, null, false, false, homeView) !== ""; }
     if (!homeTab) homeTab = tabs.filter(function (t) { return t.list.some(hasPlayers); })[0];
     homeTab = homeTab ? tabs.filter(function (t) { return t.id === homeTab.id; })[0] : tabs[0];
@@ -564,7 +564,7 @@
       return '<button role="tab" data-tab="' + t.id + '" aria-selected="' + (t.id === homeTab.id) + '">' + t.label + "</button>";
     }).join("") + "</div>";
     var blocks = homeTab.list.map(function (t) { return eventBlock(t, null, false, false, homeView); }).join("");
-    countryScope = false;
+    countryScope = false; collapseEvents = false;
     html += blocks || empty(countryFilter ? "No players from " + esc(countryFilter) + " in this list." : homeTab.none);
     app.innerHTML = html;
     bindFilters();
