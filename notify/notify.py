@@ -142,11 +142,11 @@ def main():
     tours = {t["id"]: t for t in load("tournaments.json")}
     matches = load("matches.json")
 
-    # accounts
-    s, d = http("GET", URL + "/auth/v1/admin/users?page=1&per_page=1000", auth_headers())
-    if s != 200:
+    # accounts (confirmed emails only), through a database function that only the secret key may call
+    s, d = sb("POST", "/rest/v1/rpc/notify_users", {})
+    if s != 200 or not isinstance(d, list):
         sys.exit("Could not list users: %s %s" % (s, d))
-    emails = {u["id"]: u["email"] for u in d.get("users", []) if u.get("email") and u.get("email_confirmed_at")}
+    emails = {u["id"]: u["email"] for u in d}
     prefs = {r["user_id"]: r for r in sb_all("email_prefs", "user_id,weekly,alerts")}
 
     # ---------- follow updates ----------
