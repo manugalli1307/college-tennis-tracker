@@ -5,5 +5,7 @@ window.CT_CONFIG = {
   // GoatCounter site code (the part before .goatcounter.com). Empty = no visitor counting.
   goatcounter: "collegetennisontour",
   // How people reach you with corrections, for example "https://instagram.com/yourname" or "mailto:you@example.com". Empty = no contact line.
-  contact: "mailto:collegetennisontour@gmail.com"
+  contact: "mailto:collegetennisontour@gmail.com",
+  // Instagram profile link, for example "https://instagram.com/yourhandle". Empty = not shown.
+  instagram: ""
 };

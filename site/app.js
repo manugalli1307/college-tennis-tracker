@@ -1102,14 +1102,24 @@
   }
 
   // ---------- about ----------
+  function contactLinks() {
+    var cfg = window.CT_CONFIG || {}, out = [];
+    if (cfg.contact) out.push('<a href="' + esc(cfg.contact) + '" rel="noopener">' + esc(cfg.contact.replace(/^mailto:/, "")) + "</a>");
+    if (cfg.instagram) out.push('<a href="' + esc(cfg.instagram) + '" rel="noopener" target="_blank">Instagram</a>');
+    return out;
+  }
+  function fillFooter() {
+    var el = document.getElementById("footcontact"), c = contactLinks();
+    if (el) el.innerHTML = c.length ? " · Contact: " + c.join(" · ") : "";
+  }
   function pageAbout() {
-    var cfg = window.CT_CONFIG || {}, contact = cfg.contact
-      ? '<p>Found a mistake or a missing player? <a href="' + esc(cfg.contact) + '" rel="noopener">Tell me here</a> and I will fix it.</p>' : "";
+    var cfg = window.CT_CONFIG || {}, links = contactLinks(),
+      contact = links.length ? '<div class="section" id="contact"><h2>Contact</h2><p>Found a mistake or a missing player, or have an idea? Reach out and I will fix it: ' + links.join(" · ") + "</p></div>" : "";
     app.innerHTML = "<h1>About</h1>" +
-      '<p class="lede">College Tennis on Tour follows men\'s college tennis players once they step onto the pro tour: ITF M15 and M25 events, ATP Challengers and the ATP Tour.</p>' +
+      '<p class="lede">College Tennis on Tour follows men\'s college tennis players once they step onto the pro tour: ITF M15 and M25 events, ATP Challengers and the ATP Tour.</p>' + contact +
       '<div class="section"><h2>Who is included</h2><p>Current players from the top 30 Division I men\'s teams, plus any college player from another school who holds an ATP ranking. Former college players who hold an ATP ranking are kept on their own pages, grouped by the school they played for last.</p></div>' +
       '<div class="section"><h2>Where the data comes from</h2><p>Entry lists, draws and results come from the public ITF World Tennis Tour website and from Tennis Explorer (for Challengers and the ATP Tour). ATP rankings come from Tennis Explorer. The page refreshes twice a day, and a match can take a few hours to show up. Challenger and ATP entries appear once the draw is made.</p></div>' +
-      '<div class="section"><h2>How accurate is it?</h2><p>It is built automatically, so some players may be missing, listed at an old school, or have a wrong country. Rosters are checked by hand when a change is reported.</p>' + contact + "</div>" +
+      '<div class="section"><h2>How accurate is it?</h2><p>It is built automatically, so some players may be missing, listed at an old school, or have a wrong country. Rosters are checked by hand when a change is reported.</p></div>' +
       '<div class="section"><h2>Privacy</h2><p>The site does not use cookies and does not ask for your name. ' + (cfg.goatcounter ? "Visits are counted with a privacy-friendly counter (GoatCounter) that records page views, not people. " : "") +
       'The players and teams you follow are saved only in your own browser on this device.</p></div>' +
       '<div class="section"><h2>Not official</h2><p>This is an independent fan project. It is not affiliated with the ITF, the ATP, the ITA or the NCAA, and the data belongs to its sources.</p></div>';
@@ -1118,6 +1128,7 @@
   // ---------- router ----------
   function route(keepScroll) {
     if (!DATA.players) return;
+    fillFooter();
     var h = location.hash.replace(/^#\/?/, "");
     var seg = h.split("/");
     var page = seg[0] || "home", arg = decodeURIComponent(seg.slice(1).join("/"));
