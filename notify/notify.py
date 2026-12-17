@@ -42,8 +42,16 @@ def http(method, url, headers=None, body=None):
         return e.code, e.read().decode()[:400]
 
 
+def auth_headers():
+    # New-style secret keys (sb_secret_...) go in the apikey header only; old JWT keys also go in Authorization.
+    h = {"apikey": KEY}
+    if not KEY.startswith("sb_"):
+        h["Authorization"] = "Bearer " + KEY
+    return h
+
+
 def sb(method, path, body=None, prefer=None):
-    h = {"apikey": KEY, "Authorization": "Bearer " + KEY, "Content-Type": "application/json"}
+    h = dict(auth_headers(), **{"Content-Type": "application/json"})
     if prefer:
         h["Prefer"] = prefer
     return http(method, URL + path, h, body)
@@ -52,7 +60,7 @@ def sb(method, path, body=None, prefer=None):
 def sb_all(table, select="*", extra=""):
     out, start = [], 0
     while True:
-        h = {"apikey": KEY, "Authorization": "Bearer " + KEY, "Range": "%d-%d" % (start, start + 999)}
+        h = dict(auth_headers(), Range="%d-%d" % (start, start + 999))
         s, d = http("GET", "%s/rest/v1/%s?select=%s%s" % (URL, table, select, extra), h)
         if s not in (200, 206) or not isinstance(d, list):
             sys.exit("Could not read %s: %s %s" % (table, s, d))
@@ -135,7 +143,7 @@ def main():
     matches = load("matches.json")
 
     # accounts
-    s, d = http("GET", URL + "/auth/v1/admin/users?page=1&per_page=1000", {"apikey": KEY, "Authorization": "Bearer " + KEY})
+    s, d = http("GET", URL + "/auth/v1/admin/users?page=1&per_page=1000", auth_headers())
     if s != 200:
         sys.exit("Could not list users: %s %s" % (s, d))
     emails = {u["id"]: u["email"] for u in d.get("users", []) if u.get("email") and u.get("email_confirmed_at")}
