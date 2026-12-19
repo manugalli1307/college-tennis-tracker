@@ -102704,24 +102704,20 @@
    "name": "Ryan Peniston",
    "country": "GBR",
    "seed": "5",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-memphis-ryan-peniston"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "1",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "2",
+    "6"
    ]
   ],
   "live": false
@@ -103668,24 +103664,20 @@
    "name": "Vignesh Gogineni",
    "country": "USA",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-yale-vignesh-gogineni"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "3",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "0",
+    "6"
    ]
   ],
   "live": true
@@ -103698,7 +103690,7 @@
    "name": "Maximilian Marterer",
    "country": "GER",
    "seed": "5",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -103709,6 +103701,43 @@
    "roster": [
     "alumni-university-of-texas-at-austin-pierre-yves-bailly"
    ]
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "3",
+    "6"
+   ],
+   [
+    "6",
+    "4"
+   ],
+   [
+    "7",
+    "5"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-sgp-2026-006",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Vignesh Gogineni",
+   "country": "USA",
+   "seed": "3",
+   "winner": false,
+   "roster": [
+    "alumni-yale-vignesh-gogineni"
+   ]
+  },
+  "p2": {
+   "name": "Maximilian Marterer",
+   "country": "GER",
+   "seed": "5",
+   "winner": false,
+   "roster": []
   },
   "winner": 0,
   "sets": [
@@ -104491,6 +104520,39 @@
    "name": "Kasra Rahmani",
    "country": "IRI",
    "seed": "8",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Cesar Bouchelaghem",
+   "country": "FRA",
+   "seed": "6",
+   "winner": true,
+   "roster": [
+    "alumni-washington-cesar-bouchelaghem"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "2",
+    "6"
+   ],
+   [
+    "0",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-tun-2026-053",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Lorenzo Carboni",
+   "country": "ITA",
+   "seed": "7",
    "winner": false,
    "roster": []
   },
@@ -105655,7 +105717,7 @@
    "name": "Isaac Becroft",
    "country": "NZL",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-oklahoma-state-isaac-becroft"
    ]
@@ -105669,19 +105731,19 @@
     "university-of-illinois-at-urbana-champaign-hayden-jones"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6(5)",
+    "7"
    ],
    [
-    "",
-    ""
+    "6",
+    "2"
    ],
    [
-    "",
-    ""
+    "6",
+    "4"
    ]
   ],
   "live": false
@@ -105696,6 +105758,41 @@
    "seed": "4",
    "winner": false,
    "roster": []
+  },
+  "p2": {
+   "name": "Chen Dong",
+   "country": "AUS",
+   "seed": "6",
+   "winner": true,
+   "roster": [
+    "alumni-lsu-chen-dong"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "3",
+    "6"
+   ],
+   [
+    "2",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-nzl-2026-003",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Isaac Becroft",
+   "country": "NZL",
+   "seed": "1",
+   "winner": false,
+   "roster": [
+    "alumni-oklahoma-state-isaac-becroft"
+   ]
   },
   "p2": {
    "name": "Chen Dong",
