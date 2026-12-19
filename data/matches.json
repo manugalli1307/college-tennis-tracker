@@ -104113,22 +104113,22 @@
    "name": "Noah Lopez",
    "country": "SUI",
    "seed": "6",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "0",
+    "6"
    ],
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
+    "4",
+    "6"
    ]
   ],
   "live": false
@@ -104141,7 +104141,7 @@
    "name": "Juan Ignacio Gallego",
    "country": "ARG",
    "seed": "7",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -104153,19 +104153,15 @@
     "alumni-clemson-manuel-plunger"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "0"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "7",
+    "6(1)"
    ]
   ],
   "live": false
@@ -104874,7 +104870,7 @@
    "name": "Arthur Nagel",
    "country": "FRA",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -104886,19 +104882,15 @@
     "alumni-vanderbilt-nathan-cox"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "2"
    ]
   ],
   "live": false
@@ -104911,7 +104903,7 @@
    "name": "Ivan Gakhov",
    "country": "",
    "seed": "4",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -104923,19 +104915,15 @@
     "louisville-walid-ahouda"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "4"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": false
@@ -104955,10 +104943,47 @@
    "name": "Garrett Johns",
    "country": "USA",
    "seed": "3",
+   "winner": true,
+   "roster": [
+    "alumni-duke-garrett-johns"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "6",
+    "4"
+   ],
+   [
+    "4",
+    "6"
+   ],
+   [
+    "0",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-dom-2026-003",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Garrett Johns",
+   "country": "USA",
+   "seed": "3",
    "winner": false,
    "roster": [
     "alumni-duke-garrett-johns"
    ]
+  },
+  "p2": {
+   "name": "Alexander Weis",
+   "country": "ITA",
+   "seed": "5",
+   "winner": false,
+   "roster": []
   },
   "winner": 0,
   "sets": [

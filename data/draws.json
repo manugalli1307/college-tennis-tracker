@@ -238333,22 +238333,22 @@
     "name": "Francisco Gay",
     "country": "ARG",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "5",
+     "7"
     ],
     [
-     "",
-     ""
+     "6",
+     "4"
     ],
     [
-     "",
-     ""
+     "6(4)",
+     "7"
     ]
    ],
    "live": false
@@ -238428,8 +238428,8 @@
    "draw": "Main Draw",
    "round": "Semi-finals",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Francisco Gay",
+    "country": "ARG",
     "seed": "",
     "winner": false,
     "roster": []
@@ -240257,22 +240257,22 @@
     "name": "Noah Lopez",
     "country": "SUI",
     "seed": "6",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "0",
+     "6"
     ],
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
+     "4",
+     "6"
     ]
    ],
    "live": false
@@ -240285,7 +240285,7 @@
     "name": "Gabriele Crivellaro",
     "country": "ITA",
     "seed": "3",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -240295,19 +240295,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "4"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "2"
     ]
    ],
    "live": false
@@ -240351,7 +240347,7 @@
     "name": "Juan Ignacio Gallego",
     "country": "ARG",
     "seed": "7",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -240362,6 +240358,37 @@
     "roster": [
      "alumni-clemson-manuel-plunger"
     ]
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "0"
+    ],
+    [
+     "7",
+     "6(1)"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-per-2026-003",
+   "draw": "Main Draw",
+   "round": "Semi-finals",
+   "p1": {
+    "name": "Noah Lopez",
+    "country": "SUI",
+    "seed": "6",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Gabriele Crivellaro",
+    "country": "ITA",
+    "seed": "3",
+    "winner": false,
+    "roster": []
    },
    "winner": 0,
    "sets": [
@@ -240392,9 +240419,9 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
-    "seed": "",
+    "name": "Juan Ignacio Gallego",
+    "country": "ARG",
+    "seed": "7",
     "winner": false,
     "roster": []
    },
@@ -242213,7 +242240,7 @@
     "name": "Arthur Nagel",
     "country": "FRA",
     "seed": "1",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -242225,19 +242252,15 @@
      "alumni-vanderbilt-nathan-cox"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "2"
     ]
    ],
    "live": false
@@ -242250,7 +242273,7 @@
     "name": "Ivan Gakhov",
     "country": "",
     "seed": "4",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -242262,19 +242285,15 @@
      "louisville-walid-ahouda"
     ]
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "4"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "3"
     ]
    ],
    "live": false
@@ -242294,10 +242313,76 @@
     "name": "Garrett Johns",
     "country": "USA",
     "seed": "3",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-duke-garrett-johns"
     ]
+   },
+   "winner": 2,
+   "sets": [
+    [
+     "6",
+     "4"
+    ],
+    [
+     "4",
+     "6"
+    ],
+    [
+     "0",
+     "6"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-dom-2026-003",
+   "draw": "Main Draw",
+   "round": "Quarter-finals",
+   "p1": {
+    "name": "Alexander Weis",
+    "country": "ITA",
+    "seed": "5",
+    "winner": true,
+    "roster": []
+   },
+   "p2": {
+    "name": "Nikita Mashtakov",
+    "country": "UKR",
+    "seed": "2",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "7",
+     "5"
+    ],
+    [
+     "6",
+     "4"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-dom-2026-003",
+   "draw": "Main Draw",
+   "round": "Semi-finals",
+   "p1": {
+    "name": "Arthur Nagel",
+    "country": "FRA",
+    "seed": "1",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Ivan Gakhov",
+    "country": "",
+    "seed": "4",
+    "winner": false,
+    "roster": []
    },
    "winner": 0,
    "sets": [
@@ -242319,18 +242404,20 @@
   {
    "tournament": "m-itf-dom-2026-003",
    "draw": "Main Draw",
-   "round": "Quarter-finals",
+   "round": "Semi-finals",
    "p1": {
+    "name": "Garrett Johns",
+    "country": "USA",
+    "seed": "3",
+    "winner": false,
+    "roster": [
+     "alumni-duke-garrett-johns"
+    ]
+   },
+   "p2": {
     "name": "Alexander Weis",
     "country": "ITA",
     "seed": "5",
-    "winner": false,
-    "roster": []
-   },
-   "p2": {
-    "name": "Nikita Mashtakov",
-    "country": "UKR",
-    "seed": "2",
     "winner": false,
     "roster": []
    },
