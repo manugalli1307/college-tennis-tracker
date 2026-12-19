@@ -12,5 +12,5 @@ window.CT_CONFIG = {
   supabaseUrl: "https://cdobtablmnobwngkooys.supabase.co",
   supabaseKey: "sb_publishable_o9BC7d989Xa_QDbHjLTV9w_jcKiLISI",
   // Set true once the weekly and follow emails are actually being sent.
-  emailsLive: false
+  emailsLive: true
 };
